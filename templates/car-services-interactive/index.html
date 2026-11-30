@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Prime Auto Care | Car Detailing &amp; Auto Care, Priced in 30 Seconds</title>
+<meta content="Get your exact detailing price in 30 seconds and book a time online." name="description"/>
+<meta content="noindex,nofollow" name="robots"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;family=Barlow:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--p:#d62828;--pd:#a11d1d;--a:#facc15;--bg:#ffffff;--bg2:#f3f4f6;--ink:#111317;--muted:#4b5563;--line:#e5e7eb;--r:10px;--hf:'Archivo Black',sans-serif;--bf:'Roboto',sans-serif;--hw:400;--ls:-0.01em;--sc1:#dfe6ee;--sc2:#c3ccd6;--on-a:#111317}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--bf);color:var(--ink);background:var(--bg);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{font-family:var(--hf);font-weight:var(--hw);letter-spacing:var(--ls);line-height:1.06;text-wrap:balance}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding-left:24px;padding-right:24px}
+section{position:relative}
+.pad{padding-top:96px;padding-bottom:96px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--pd);margin-bottom:14px}
+.eyebrow:before{content:"";width:18px;height:3px;border-radius:2px;background:var(--a)}
+.h2{font-size:clamp(32px,4vw,52px)}
+.lede{color:var(--muted);font-size:18px;max-width:600px;margin-top:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px;border-radius:999px;font:700 16px var(--bf);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:18px;height:18px}
+.btn-ink{background:var(--ink);color:#fff}.btn-ink:hover{box-shadow:0 10px 24px -10px var(--ink)}
+.btn-a{background:var(--a);color:var(--on-a)}
+.btn-line{border-color:var(--line);background:#fff;color:var(--ink)}
+.dark{background:var(--ink);color:#fff}.dark .lede{color:rgba(255,255,255,.7)}.dark .eyebrow{color:var(--a)}
+/* header */
+header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:18px;height:70px}
+.brand{display:flex;align-items:center;gap:10px;font:var(--hw) 21px var(--hf);letter-spacing:var(--ls);text-decoration:none}
+.brand .mk{width:36px;height:36px;border-radius:10px;background:var(--p);color:#fff;display:grid;place-items:center}.brand .mk svg{width:20px;height:20px}
+nav ul{display:flex;gap:26px;list-style:none}nav a{text-decoration:none;font-weight:600;font-size:15px}nav a:hover{color:var(--pd)}
+.hr{display:flex;align-items:center;gap:14px}.hr .ph{text-decoration:none;font-weight:700;font-size:15px;display:flex;gap:8px;align-items:center}.hr .ph svg{width:18px;height:18px;color:var(--pd)}
+@media(max-width:940px){nav{display:none}}@media(max-width:560px){.hr .ph span{display:none}.hr .btn{display:none}.brand{font-size:18px}.hr .ph{width:44px;height:44px;border:1px solid var(--line);border-radius:12px;justify-content:center}}
+.preview-flag{background:#fff7d6;color:#6b5100;text-align:center;font-size:13px;padding:6px 12px;font-weight:600}
+/* hero with scroll wipe */
+.hero{height:190vh}
+.hero-stick{position:sticky;top:70px;min-height:calc(100vh - 70px);display:flex;align-items:center;padding:36px 0}
+.hero-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:52px;align-items:center;width:100%}
+.rating{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--muted);font-weight:600}.stars{color:#f5b301;letter-spacing:1px}
+.hero h1{font-size:clamp(40px,5.6vw,78px);margin-top:16px}
+.hero h1 mark{background:linear-gradient(transparent 62%,color-mix(in srgb,var(--a) 55%,transparent) 0);color:inherit;padding:0 .05em}
+.hero .sub{font-size:19px;color:var(--muted);margin-top:20px;max-width:520px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.ticks{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:26px;font-size:14px;font-weight:600}.ticks span{display:flex;gap:7px;align-items:center}.ticks svg{width:16px;height:16px;color:var(--pd)}
+.stage{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/3.4;box-shadow:0 40px 80px -40px rgba(0,0,0,.45);background:var(--bg2)}
+.stage .scene{position:absolute;inset:0;width:100%;height:100%}
+.wiper{position:absolute;top:0;bottom:0;width:4px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.08),0 0 22px rgba(255,255,255,.9);left:0;transform:translateX(-2px);pointer-events:none}
+.wiper i{position:absolute;top:22%;left:50%;transform:translate(-50%,0);width:26px;height:110px;border-radius:13px;background:var(--a);box-shadow:0 8px 18px -6px rgba(0,0,0,.4)}
+.badge{position:absolute;right:22px;bottom:22px;width:118px;height:118px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;text-align:center;box-shadow:0 18px 36px -14px rgba(0,0,0,.5)}
+.badge svg{position:absolute;inset:6px;width:calc(100% - 12px);height:calc(100% - 12px);transform:rotate(-90deg)}
+.badge b{font:800 30px/1 var(--hf);display:block}.badge small{font-size:12px;opacity:.75}
+.scrollhint{position:absolute;left:22px;bottom:22px;background:rgba(255,255,255,.92);color:var(--ink);font-size:13px;font-weight:700;border-radius:999px;padding:8px 14px}
+@media(max-width:900px){.hero{height:auto}.hero-stick{position:relative;top:0;min-height:0}.hero-grid{grid-template-columns:1fr;gap:30px}.badge{width:92px;height:92px}.badge b{font-size:24px}}
+/* props */
+.prop{position:absolute;width:86px;height:86px;border-radius:26px;background:#fff;box-shadow:0 26px 40px -22px rgba(0,0,0,.45);display:grid;place-items:center;z-index:2;pointer-events:none;will-change:transform}
+.prop svg{width:52px;height:52px}
+@media(max-width:900px){.prop{display:none}}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid rgba(255,255,255,.12)}
+.stats div{padding:30px 24px;border-right:1px solid rgba(255,255,255,.12)}.stats div:last-child{border-right:0}
+.stats b{font:var(--hw) clamp(32px,3.6vw,46px)/1 var(--hf);display:block;color:var(--a)}.stats span{font-size:14px;color:rgba(255,255,255,.72);display:block;margin-top:8px}
+@media(max-width:760px){.stats{grid-template-columns:1fr 1fr}.stats div:nth-child(2){border-right:0}.stats div{border-bottom:1px solid rgba(255,255,255,.12)}}
+/* calculator */
+.calc{display:grid;grid-template-columns:1.35fr .9fr;gap:28px;margin-top:44px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px}
+.dark .panel{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.14)}
+.steps-top{display:flex;gap:8px;margin-bottom:24px}.steps-top span{flex:1;height:5px;border-radius:3px;background:var(--line)}.steps-top span.on{background:var(--a)}
+.dark .steps-top span{background:rgba(255,255,255,.15)}.dark .steps-top span.on{background:var(--a)}
+.grp+.grp{margin-top:26px}
+.grp>label,.glabel{display:block;font-weight:700;font-size:15px;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{border:1.5px solid var(--line);background:var(--bg);border-radius:16px;padding:12px 16px;cursor:pointer;text-align:left;font:600 15px var(--bf);color:var(--ink);min-height:48px;transition:border-color .15s,background .15s,transform .15s}
+.chip small{display:block;font-weight:500;color:var(--muted);font-size:13px;margin-top:2px}
+.chip:hover{transform:translateY(-1px)}
+.chip[aria-pressed=true]{border-color:var(--ink);background:var(--a);color:var(--on-a)}.chip[aria-pressed=true] small{color:inherit;opacity:.8}
+.dark .chip{background:transparent;border-color:rgba(255,255,255,.2);color:#fff}.dark .chip small{color:rgba(255,255,255,.6)}
+.dark .chip[aria-pressed=true]{background:var(--a);border-color:var(--a);color:var(--on-a)}
+.steppers{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.stepper{display:flex;align-items:center;justify-content:space-between;gap:10px;border:1.5px solid var(--line);border-radius:16px;padding:8px 8px 8px 16px;background:var(--bg)}
+.dark .stepper{background:transparent;border-color:rgba(255,255,255,.2)}
+.stepper span{font-weight:600;font-size:15px}.stepper span small{display:block;color:var(--muted);font-weight:500;font-size:12px}
+.stepper .ctl{display:flex;align-items:center;gap:6px}
+.stepper button{width:40px;height:40px;border-radius:12px;border:0;background:var(--ink);color:#fff;font-size:20px;cursor:pointer}.dark .stepper button{background:#fff;color:var(--ink)}
+.stepper button:disabled{opacity:.3;cursor:default}
+.stepper output{min-width:28px;text-align:center;font-weight:800;font-size:18px}
+.extras{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ex{display:flex;align-items:center;gap:12px;border:1.5px solid var(--line);border-radius:16px;padding:12px 14px;cursor:pointer;background:var(--bg);font-weight:600;font-size:15px}
+.dark .ex{background:transparent;border-color:rgba(255,255,255,.2)}
+.ex input{appearance:none;width:22px;height:22px;border-radius:7px;border:2px solid var(--muted);flex:none;display:grid;place-items:center;cursor:pointer}
+.ex input:checked{background:var(--a);border-color:var(--a)}.ex input:checked:after{content:"";width:6px;height:11px;border:solid var(--on-a);border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.ex .pr{margin-left:auto;color:var(--muted);font-size:14px;white-space:nowrap}
+.ex:has(input:checked){border-color:var(--ink)}.dark .ex:has(input:checked){border-color:var(--a)}
+@media(max-width:620px){.extras{grid-template-columns:1fr}}
+.slider{display:grid;gap:10px}
+.slider .top{display:flex;justify-content:space-between;font-weight:700}
+.slider .top output{font:800 20px var(--hf);color:var(--a)}
+input[type=range]{width:100%;accent-color:var(--a);height:28px}
+.quote{position:sticky;top:96px;background:var(--ink);color:#fff;border-radius:24px;padding:28px;overflow:hidden}
+.dark .quote{background:#fff;color:var(--ink)}
+.quote .lab{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.65}
+.quote .price{font:800 clamp(48px,6vw,68px)/1 var(--hf);letter-spacing:-.03em;margin-top:10px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.quote .price.rng{font-size:clamp(34px,3.6vw,46px)}
+.quote .price small{font:600 16px var(--bf);opacity:.7;letter-spacing:0}
+.quote .meta{font-size:14px;opacity:.75;margin-top:8px;min-height:22px}
+.quote ul{list-style:none;margin-top:20px;border-top:1px solid rgba(255,255,255,.15);padding-top:16px;display:grid;gap:8px;font-size:14px}
+.dark .quote ul{border-color:var(--line)}
+.quote li{display:flex;justify-content:space-between;gap:12px}.quote li span:last-child{white-space:nowrap;font-weight:700}
+.quote .btn{width:100%;margin-top:22px}
+.quote .fine{font-size:12px;opacity:.6;margin-top:12px}
+.bump{animation:bump .35s}@keyframes bump{40%{transform:scale(1.06)}}
+@media(max-width:900px){.calc{grid-template-columns:1fr}.quote{position:relative;top:0}}
+/* booking */
+.book{margin-top:28px;display:none}.book.on{display:block}
+.days{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x mandatory}
+.day{flex:none;scroll-snap-align:start;width:76px;border:1.5px solid var(--line);border-radius:16px;padding:10px 0;text-align:center;background:var(--bg);cursor:pointer;font:600 13px var(--bf);color:var(--ink)}
+.day b{display:block;font:800 22px var(--hf)}.day[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.slots{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.slot{border:1.5px solid var(--line);border-radius:12px;padding:10px 16px;background:var(--bg);cursor:pointer;font:600 15px var(--bf);color:var(--ink)}
+.slot[aria-pressed=true]{background:var(--a);border-color:var(--a);color:var(--on-a)}
+.slot:disabled{opacity:.35;text-decoration:line-through;cursor:default}
+.confirm{margin-top:20px;padding:18px;border-radius:16px;background:color-mix(in srgb,var(--a) 15%,#fff);font-weight:600;display:none}.confirm.on{display:block}
+/* mobile price bar */
+.pbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;background:var(--ink);color:#fff;border-radius:18px;padding:12px 12px 12px 18px;display:none;align-items:center;justify-content:space-between;gap:12px;box-shadow:0 18px 40px -16px rgba(0,0,0,.6);transform:translateY(140%);transition:transform .3s}
+.pbar.show{transform:none}.pbar b{font:800 24px var(--hf)}.pbar small{display:block;font-size:12px;opacity:.7}
+@media(max-width:900px){.pbar{display:flex}}
+/* table */
+.tbl{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:start;margin-top:40px}
+.rows{background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden}
+.row{display:grid;grid-template-columns:1fr auto;gap:14px;padding:18px 24px;border-bottom:1px solid var(--line);align-items:center}.row:last-child{border:0}
+.row b{font-size:17px}.row small{display:block;color:var(--muted);font-size:14px}.row .pp{font:800 24px var(--hf);color:var(--pd);white-space:nowrap}
+.guar{background:var(--a);color:var(--on-a);border-radius:24px;padding:28px}.guar .seal{width:74px;height:74px;border-radius:50%;background:var(--ink);color:var(--a);display:grid;place-items:center;margin-bottom:18px}.guar .seal svg{width:34px;height:34px}
+.guar h3{font-size:26px}.guar p{margin-top:10px;opacity:.85}
+@media(max-width:900px){.tbl{grid-template-columns:1fr}}
+/* process */
+.proc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:44px;counter-reset:s}
+.proc div{border-top:3px solid var(--line);padding-top:20px;transition:border-color .4s}
+.proc div.seen{border-color:var(--a)}
+.proc b{font:var(--hw) 40px var(--hf);color:var(--a);display:block}.proc h3{font-size:21px;margin-top:8px}.proc p{color:var(--muted);font-size:15px;margin-top:8px}
+@media(max-width:900px){.proc{grid-template-columns:1fr 1fr}}@media(max-width:520px){.proc{grid-template-columns:1fr}}
+/* compare */
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:40px}
+.cmp>div{border-radius:24px;padding:28px}
+.cmp .us{background:var(--ink);color:#fff}.cmp .them{background:#fff;border:1px solid var(--line)}
+.cmp h3{font-size:22px;margin-bottom:16px}
+.cmp ul{list-style:none;display:grid;gap:12px}.cmp li{display:flex;gap:12px;align-items:flex-start;font-size:16px}
+.cmp li i{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:14px}
+.cmp .us i{background:var(--a);color:var(--on-a)}.cmp .them i{background:var(--bg2);color:var(--muted)}.cmp .them li{color:var(--muted)}
+@media(max-width:800px){.cmp{grid-template-columns:1fr}}
+/* faq */
+.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:start}
+details{border-bottom:1px solid var(--line);padding:20px 0}details summary{list-style:none;cursor:pointer;font-weight:700;font-size:18px;display:flex;justify-content:space-between;gap:16px}
+details summary::-webkit-details-marker{display:none}details summary:after{content:"+";font-size:26px;line-height:1;color:var(--pd);transition:transform .2s}details[open] summary:after{transform:rotate(45deg)}
+details p{color:var(--muted);margin-top:10px}
+@media(max-width:900px){.faq{grid-template-columns:1fr}}
+/* final */
+.final{text-align:center;overflow:hidden}.final h2{font-size:clamp(38px,5.4vw,72px)}.final h2 mark{background:none;color:var(--a)}
+.final .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+footer{background:var(--ink);color:rgba(255,255,255,.7);padding:40px 0 30px;border-top:1px solid rgba(255,255,255,.12);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}footer a{text-decoration:none}footer b{color:#fff}
+@media(max-width:900px){footer{padding-bottom:100px}}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+<style id="art">:root{--p:#d4232c;--pd:#b01b23;--a:#ff3d3d;--on-a:#fff;--on-p:#fff;--bg:#ffffff;--bg2:#f1f0ed;--ink:#0d0f11;--muted:#585d63;--line:#e2e1dd;--r:2px;--rb:2px;--hf:'Barlow Condensed',sans-serif;--bf:'Barlow',sans-serif;--hw:700;--ls:0;--mkf:700 19px/1 'Barlow Condensed',sans-serif;--stage-ar:3/2}
+/* ---- Clearwork art-direction layer ---- */
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--bf);background:var(--bg);color:var(--ink);font-size:17px;line-height:1.62}
+h1,h2,h3,h4{font-family:var(--hf);font-weight:var(--hw);letter-spacing:var(--ls);text-wrap:balance}
+p{text-wrap:pretty}
+section{padding-top:clamp(64px,8.5vw,116px);padding-bottom:clamp(64px,8.5vw,116px)}
+.wrap{max-width:1240px}
+.eyebrow{display:flex;align-items:center;gap:12px;text-transform:none;letter-spacing:0;font-size:15px;font-weight:600;color:var(--pd);margin-bottom:16px}
+.eyebrow::before{content:"";flex:none;width:30px;height:2px;background:currentColor}
+.h2{font-size:clamp(34px,4.6vw,60px);line-height:1.02}
+.lede{font-size:clamp(17px,1.5vw,19px);max-width:600px;margin-top:18px}
+.btn{border-radius:var(--rb);font-weight:600;padding:16px 28px;letter-spacing:.01em}
+.btn-p{background:var(--p);color:var(--on-p)}.btn-p:hover{background:var(--pd)}
+.media{border-radius:var(--r);overflow:hidden;background:var(--bg2)}
+.media img{width:100%;height:100%;object-fit:cover;display:block}
+.brand .mk{width:auto;min-width:40px;height:40px;padding:0 10px;border-radius:var(--rb);background:var(--ink);color:var(--bg);font:var(--mkf);letter-spacing:.02em}
+header{border-bottom:1px solid var(--line)}
+.topbar{background:var(--ink);letter-spacing:.01em}
+nav a{font-weight:500}
+/* full-bleed photo hero */
+.hero.hp{position:relative;isolation:isolate;overflow:hidden;background:#0b0c0d;color:#fff;min-height:min(88vh,880px);display:flex;align-items:flex-end;padding-top:clamp(120px,16vh,180px);padding-bottom:clamp(56px,8vh,96px)}
+.hero.hp>.wrap{width:100%}
+.hero.hp .hero-grid{grid-template-columns:minmax(0,760px)}
+.hp-bg{position:absolute;inset:0;z-index:-1}
+.hp-bg img{width:100%;height:100%;object-fit:cover;object-position:var(--pos,50% 50%);transform:scale(1.06);animation:hpz 16s cubic-bezier(.2,.6,.2,1) forwards}
+.hp-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,8,9,var(--s1,.78)) 0%,rgba(8,8,9,var(--s2,.5)) 42%,rgba(8,8,9,0) 78%),linear-gradient(0deg,rgba(8,8,9,.62) 0%,rgba(8,8,9,0) 52%)}
+@keyframes hpz{to{transform:scale(1)}}
+.hero.hp h1{font-size:clamp(46px,7vw,100px);line-height:.96;color:#fff}
+.hero.hp .sub{color:rgba(255,255,255,.86);max-width:560px}
+.hero.hp .eyebrow{color:#fff}.hero.hp .eyebrow::before{background:var(--a)}
+.hero.hp .btn-o{color:#fff;border-color:rgba(255,255,255,.55)}.hero.hp .btn-o:hover{background:rgba(255,255,255,.1)}
+.hero.hp .chips{color:rgba(255,255,255,.9)}
+.hp-credit{position:absolute;right:16px;bottom:12px;font-size:12px;color:rgba(255,255,255,.55)}
+@media(max-width:700px){.hero.hp{min-height:auto;padding-top:220px}.hp-bg::after{background:linear-gradient(0deg,rgba(8,8,9,.92) 0%,rgba(8,8,9,.7) 55%,rgba(8,8,9,.15) 100%)}}
+/* page header with photo */
+.phead.hp{position:relative;isolation:isolate;overflow:hidden;background:#0b0c0d;color:#fff;padding-top:clamp(110px,14vw,190px);padding-bottom:clamp(44px,6vw,72px)}
+.phead.hp h1{color:#fff;font-size:clamp(40px,5.6vw,76px);line-height:1}
+.phead.hp .lede,.phead.hp .crumbs,.phead.hp .crumbs a{color:rgba(255,255,255,.82)}
+/* cards */
+.card{background:transparent;border:0;border-radius:0;overflow:visible}
+.card .media{aspect-ratio:4/3;border-radius:var(--r)}
+.card .media img{transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.card:hover .media img{transform:scale(1.045)}
+.card .body{padding:22px 0 0;gap:10px}
+.card h3{font-size:clamp(23px,2vw,28px);line-height:1.1}
+.card ul{border-top:1px solid var(--line);padding-top:12px;margin-top:4px}
+.card li:before{width:12px;height:2px;border-radius:0;margin-top:13px;background:var(--p)}
+.card .more{color:var(--ink);border-bottom:2px solid var(--p);align-self:flex-start;padding:0 0 2px;margin-top:10px}
+/* editorial gallery */
+.gal{grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:clamp(130px,15vw,220px);gap:12px}
+.gal figure{aspect-ratio:auto;grid-column:span 2;border-radius:var(--r)}
+.gal figure:nth-of-type(6n+1){grid-column:span 4;grid-row:span 2}
+.gal figure .media{height:100%;border-radius:0}
+.gal figure::after{content:attr(data-cap);position:absolute;left:0;right:0;bottom:0;padding:34px 16px 14px;background:linear-gradient(transparent,rgba(0,0,0,.62));color:#fff;font-size:14px;font-weight:600;opacity:0;transition:opacity .3s}
+.gal figure:hover::after,.gal figure:focus-visible::after{opacity:1}
+@media(max-width:700px){.gal{grid-template-columns:1fr 1fr;grid-auto-rows:150px;gap:8px}.gal figure,.gal figure:nth-of-type(6n+1){grid-column:span 1;grid-row:span 1}.gal figure::after{opacity:1}}
+.lb .media{width:min(1100px,92vw);aspect-ratio:3/2;border-radius:var(--r)}
+/* split / about */
+.split .media{aspect-ratio:4/5;border-radius:var(--r)}
+.split .media img{object-position:50% 28%}
+.card .media.portrait{aspect-ratio:4/5}.media.portrait img{object-position:50% 22%}
+.split{gap:clamp(36px,6vw,96px)}
+/* cta band with photo */
+.final.hp .hp-bg::after{background:rgba(8,8,9,.66)}
+.ctaband.hp,.final.hp{position:relative;isolation:isolate;overflow:hidden;background:#0b0c0d;padding-top:clamp(90px,11vw,150px);padding-bottom:clamp(90px,11vw,150px)}
+.ctaband.hp .hp-bg::after{background:rgba(8,8,9,.62)}
+.ctaband h2{font-size:clamp(34px,4.6vw,62px);line-height:1}
+/* interactive stage with real photos */
+.stage{border-radius:var(--r);aspect-ratio:var(--stage-ar,3/2);box-shadow:0 60px 100px -60px rgba(0,0,0,.55);background:#111}
+.stage img.scene{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--stage-pos,50% 50%)}
+.wiper{width:3px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.15),0 0 28px rgba(255,255,255,.8)}
+.wiper i{width:34px;height:34px;border-radius:50%;top:50%;transform:translate(-50%,-50%);background:#fff;box-shadow:0 10px 24px -8px rgba(0,0,0,.6)}
+.wiper i::before{content:"";position:absolute;inset:11px 9px;border-left:2px solid var(--ink);border-right:2px solid var(--ink)}
+.scrollhint{border-radius:var(--rb);background:rgba(10,10,10,.72);color:#fff;backdrop-filter:blur(6px)}
+.badge{background:rgba(12,12,12,.82);backdrop-filter:blur(6px)}
+.hero-grid{grid-template-columns:minmax(0,.86fr) minmax(0,1.3fr)}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.prop{display:none!important}
+.hero h1 mark{background:none;color:var(--hl,var(--p));padding:0}
+.hero:has(#stage){background:var(--hero-bg,var(--ink));color:#fff}
+.hero:has(#stage) .sub{color:rgba(255,255,255,.74)}
+.hero:has(#stage) h1{font-size:clamp(44px,5.2vw,84px);line-height:.98}
+.hero:has(#stage) .btn-line{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}
+.hero:has(#stage) .btn-ink{background:var(--p);color:var(--on-p);border-color:var(--p)}
+.hero:has(#stage) .rating,.hero:has(#stage) .ticks{color:rgba(255,255,255,.85)}
+.hero:has(#stage) .stage{box-shadow:0 40px 90px -40px rgba(0,0,0,.9)}
+.badge{top:20px;right:20px;bottom:auto}
+.points i,.ci i{background:var(--bg2)!important;color:var(--ink)!important;border-radius:var(--rb)!important}
+.truststrip span[style*='border-radius:12px']{background:var(--bg2)!important;color:var(--ink)!important;border-radius:var(--rb)!important}
+@media(max-width:560px){.brand{white-space:nowrap;font-size:19px}}
+.photo-note{font-size:13px;color:var(--muted);margin-top:14px}
+@media(prefers-reduced-motion:reduce){.hp-bg img{animation:none;transform:none}}
+
+h1,.h2,.ctaband h2,.phead h1,.card h3,.final h2{text-transform:uppercase}
+.h2{letter-spacing:.002em}
+.hero.hp h1 em{font-style:normal;color:var(--a)}
+.hero:not(.hp) h1{font-size:clamp(46px,6.2vw,92px);line-height:.95}
+.alert{background:var(--p);color:#fff}.alert .btn-w{color:var(--ink)}
+.brand .mk{background:var(--p);color:#fff}
+.dark{background:#0d0f11}
+.stats b{font-family:var(--hf);font-size:clamp(44px,5vw,68px)}
+.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.dark .chip[aria-pressed=true]{background:var(--p);border-color:var(--p)}
+</style></head>
+<body>
+<div class="preview-flag">Website preview by Clearwork Studio · not yet live</div>
+<header><div class="wrap bar">
+<a class="brand" href="#top"><span class="mk">PA</span>Prime Auto Care</a>
+<nav aria-label="Main"><ul><li><a href="#price">Get a price</a></li><li><a href="#pricing">Packages</a></li><li><a href="#fleet">Fleets</a></li><li><a href="#how">How it works</a></li><li><a href="#faq">FAQ</a></li></ul></nav>
+<div class="hr"><a class="ph" href="tel:+15556184402"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg><span>(555) 618-4402</span></a><a class="btn btn-ink" href="#price">See my price</a></div>
+</div></header>
+<main id="top">
+<section class="hero" id="hero"><div class="hero-stick"><div class="wrap hero-grid">
+<div>
+<div class="rating"><span aria-label="5 stars" class="stars">★★★★★</span> 5.0 from Google reviews</div>
+<h1>Car detailing, <mark>priced in 30 seconds.</mark></h1>
+<p class="sub">Pick your car and package, see your exact price, and book a time. No phone tag, no surprises.</p>
+<div class="ctas"><a class="btn btn-ink" href="#price">See my price <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a><a class="btn btn-line" href="#fleet">Fleet &amp; business</a></div>
+<div class="ticks"><span><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></svg>Exact price before you book</span><span><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></svg>Pick-up available</span><span><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></svg>Satisfaction guarantee</span></div>
+</div>
+<div class="stage" id="stage">
+<img alt="A red sports coupe, shown muddy and then freshly detailed" class="scene" src="../img/car/car-wipe.jpg"/><img alt="" aria-hidden="true" class="scene dirt" src="../img/car/car-wipe-dirty.jpg"/>
+<div class="wiper" id="wiper"><i></i></div>
+<div aria-live="off" class="badge"><svg viewbox="0 0 100 100"><circle cx="50" cy="50" fill="none" r="46" stroke="rgba(255,255,255,.15)" stroke-width="6"></circle><circle cx="50" cy="50" fill="none" id="ring" r="46" stroke="var(--a)" stroke-dasharray="289" stroke-dashoffset="289" stroke-linecap="round" stroke-width="6"></circle></svg><div><b id="pct">0%</b><small>cleaner</small></div></div>
+<div class="scrollhint" id="hint">Scroll to see the difference ↓</div>
+</div>
+</div></div></section>
+<section class="dark"><div class="wrap stats"><div><b data-count="3200" data-pre="" data-suf="+">3200+</b><span>cars detailed</span></div><div><b data-count="4.9" data-pre="" data-suf="">4.9</b><span>average Google rating</span></div><div><b data-count="30" data-pre="" data-suf=" sec">30 sec</b><span>to get your price</span></div><div><b data-count="12" data-pre="" data-suf="">12</b><span>years in business</span></div></div></section>
+<section class="pad" id="price"><div class="wrap">
+
+<span class="eyebrow">Price &amp; book</span><h2 class="h2">Your exact price, <br/>then pick a time.</h2><p class="lede">Choose your vehicle, package and extras. The price updates as you go.</p>
+<div class="calc" data-calc='{"booking": {"confirm_button": "Request this booking", "label": "Pick a day and time", "open": [1, 2, 3, 4, 5, 6], "pick_prompt": "Choose a time below", "slots": ["8:00 AM", "9:30 AM", "11:00 AM", "1:00 PM", "2:30 PM"], "success": "Booked! We\u0027ll text you a confirmation."}, "button": "Pick a time", "eyebrow": "Price \u0026 book", "fine": "Final price confirmed at drop-off. No hidden fees.", "groups": [{"label": "Your vehicle", "options": [{"label": "Sedan / coupe", "mult": 1}, {"label": "SUV / crossover", "mult": 1.2, "sub": "+20%"}, {"label": "Truck / van", "mult": 1.35, "sub": "+35%"}], "type": "choice"}, {"default": 2, "label": "Package", "options": [{"label": "Exterior wash", "minutes": 60, "price": 79, "sub": "Hand wash \u0026 wax"}, {"label": "Interior detail", "minutes": 120, "price": 149, "sub": "Deep clean inside"}, {"label": "Full detail", "minutes": 210, "price": 229, "sub": "Inside \u0026 out"}, {"label": "Ceramic coating", "minutes": 360, "price": 599, "sub": "Lasts up to 2 years"}], "type": "choice"}, {"label": "Extras", "options": [{"label": "Pet hair removal", "minutes": 30, "price": 40}, {"label": "Engine bay clean", "minutes": 30, "price": 50}, {"label": "Headlight restoration", "minutes": 40, "price": 60}, {"label": "Odor removal", "minutes": 30, "price": 45}], "type": "extras"}], "intro": "Choose your vehicle, package and extras. The price updates as you go.", "per": "one time", "price_label": "Your detail price", "show_time": true, "title": "Your exact price, \u003cbr\u003ethen pick a time."}' id="calc1">
+<div class="panel">
+<div aria-hidden="true" class="steps-top"><span></span><span></span><span></span><span></span></div>
+<div class="grp" data-g="0">
+<span class="glabel">Your vehicle</span>
+<div aria-label="Your vehicle" class="chips" role="group"><button aria-pressed="true" class="chip" data-o="0" type="button">Sedan / coupe</button><button aria-pressed="false" class="chip" data-o="1" type="button">SUV / crossover<small>+20%</small></button><button aria-pressed="false" class="chip" data-o="2" type="button">Truck / van<small>+35%</small></button></div>
+</div>
+<div class="grp" data-g="1">
+<span class="glabel">Package</span>
+<div aria-label="Package" class="chips" role="group"><button aria-pressed="false" class="chip" data-o="0" type="button">Exterior wash<small>Hand wash &amp; wax</small></button><button aria-pressed="false" class="chip" data-o="1" type="button">Interior detail<small>Deep clean inside</small></button><button aria-pressed="true" class="chip" data-o="2" type="button">Full detail<small>Inside &amp; out</small></button><button aria-pressed="false" class="chip" data-o="3" type="button">Ceramic coating<small>Lasts up to 2 years</small></button></div>
+</div>
+<div class="grp" data-g="2">
+<span class="glabel">Extras</span>
+<div class="extras"><label class="ex"><input data-o="0" type="checkbox"/><span>Pet hair removal</span><span class="pr">+$40</span></label><label class="ex"><input data-o="1" type="checkbox"/><span>Engine bay clean</span><span class="pr">+$50</span></label><label class="ex"><input data-o="2" type="checkbox"/><span>Headlight restoration</span><span class="pr">+$60</span></label><label class="ex"><input data-o="3" type="checkbox"/><span>Odor removal</span><span class="pr">+$45</span></label></div>
+</div>
+<div class="book" data-book="">
+<span class="glabel">Pick a day and time</span>
+<div aria-label="Choose a day" class="days" role="group"></div>
+<div aria-label="Choose a time" class="slots" role="group"></div>
+<div class="confirm" role="status"></div>
+</div>
+</div>
+<aside aria-live="polite" class="quote">
+<div class="lab">Your detail price</div>
+<div class="price"><span data-price="">$0</span><small>one time</small></div>
+<div class="meta" data-meta=""></div>
+<ul data-lines=""></ul>
+<button class="btn btn-a" data-go="" type="button">Pick a time</button>
+<p class="fine">Final price confirmed at drop-off. No hidden fees.</p>
+</aside>
+</div>
+</div></section>
+<section class="pad" id="pricing" style="background:var(--bg2)"><div class="wrap">
+
+<span class="eyebrow">Packages</span><h2 class="h2">Simple, honest pricing.</h2><p class="lede">Starting prices for a sedan. SUVs and trucks are priced in the calculator above.</p>
+<div class="tbl reveal"><div class="rows"><div class="row"><div><b>Exterior wash</b><small>Hand wash, wheels, tire shine, spray wax</small></div><span class="pp">$79</span></div><div class="row"><div><b>Interior detail</b><small>Vacuum, shampoo, leather, glass, vents</small></div><span class="pp">$149</span></div><div class="row"><div><b>Full detail</b><small>Everything inside and out</small></div><span class="pp">$229</span></div><div class="row"><div><b>Ceramic coating</b><small>Paint protection that lasts up to 2 years</small></div><span class="pp">$599</span></div></div>
+<div class="guar"><div class="seal"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg></div><h3>Love it, or we redo it.</h3><p>If something isn't right, tell us within 48 hours and we'll fix it free.</p></div></div>
+</div></section>
+<section class="pad dark" id="fleet"><div class="wrap">
+
+<span class="eyebrow">Fleet &amp; business</span><h2 class="h2">Company vehicles, <br/>kept spotless.</h2><p class="lede">Contractors, dealerships and delivery fleets. Set your fleet size and how often, and see your monthly price.</p>
+<div class="calc" data-calc='{"anchor": "fleet", "button": "Book a free fleet visit", "discounts": [{"min": 10, "pct": 0.1}, {"min": 25, "pct": 0.15}], "eyebrow": "Fleet \u0026 business", "fine": "Volume discounts applied automatically.", "groups": [{"label": "Service", "options": [{"label": "Exterior wash", "per_qty": true, "price": 55}, {"label": "Wash + interior", "per_qty": true, "price": 95}, {"label": "Full detail", "per_qty": true, "price": 170}], "type": "choice"}, {"default": 8, "hint": "Number of vehicles", "label": "Fleet size", "max": 50, "min": 2, "role": "qty", "step": 1, "type": "slider", "unit": "vehicles"}, {"label": "How often", "options": [{"label": "Monthly", "mult": 1}, {"label": "Every 2 weeks", "mult": 1.8}, {"label": "Weekly", "mult": 3.4}], "type": "choice"}], "intro": "Contractors, dealerships and delivery fleets. Set your fleet size and how often, and see your monthly price.", "per": "/ month", "price_label": "Estimated monthly price", "qty_label": "vehicles", "qty_unit_short": "/vehicle", "title": "Company vehicles, \u003cbr\u003ekept spotless."}' id="calc2">
+<div class="panel">
+<div aria-hidden="true" class="steps-top"><span></span><span></span><span></span></div>
+<div class="grp" data-g="0">
+<span class="glabel">Service</span>
+<div aria-label="Service" class="chips" role="group"><button aria-pressed="true" class="chip" data-o="0" type="button">Exterior wash</button><button aria-pressed="false" class="chip" data-o="1" type="button">Wash + interior</button><button aria-pressed="false" class="chip" data-o="2" type="button">Full detail</button></div>
+</div>
+<div class="grp" data-g="1">
+<span class="glabel">Fleet size</span>
+<div class="slider"><div class="top"><span>Number of vehicles</span><output>8 vehicles</output></div><input aria-label="Fleet size" max="50" min="2" step="1" type="range" value="8"/></div>
+</div>
+<div class="grp" data-g="2">
+<span class="glabel">How often</span>
+<div aria-label="How often" class="chips" role="group"><button aria-pressed="true" class="chip" data-o="0" type="button">Monthly</button><button aria-pressed="false" class="chip" data-o="1" type="button">Every 2 weeks</button><button aria-pressed="false" class="chip" data-o="2" type="button">Weekly</button></div>
+</div>
+</div>
+<aside aria-live="polite" class="quote">
+<div class="lab">Estimated monthly price</div>
+<div class="price"><span data-price="">$0</span><small>/ month</small></div>
+<div class="meta" data-meta=""></div>
+<ul data-lines=""></ul>
+<button class="btn btn-a" data-go="" type="button">Book a free fleet visit</button>
+<p class="fine">Volume discounts applied automatically.</p>
+</aside>
+</div>
+</div></section>
+<section class="pad" id="how"><div class="wrap">
+<span class="eyebrow">How it works</span><h2 class="h2">Booked in a minute. Done in an afternoon.</h2>
+<div class="proc"><div class="reveal"><b>01</b><h3>Get your price</h3><p>Choose your car, package and extras above.</p></div><div class="reveal"><b>02</b><h3>Pick a time</h3><p>Grab an open slot that works for you.</p></div><div class="reveal"><b>03</b><h3>Drop off or we pick up</h3><p>Bring it in, or we'll pick it up nearby.</p></div><div class="reveal"><b>04</b><h3>Drive away clean</h3><p>We text you when it's ready.</p></div></div>
+</div></section>
+<section class="pad" style="background:var(--bg2)"><div class="wrap">
+<span class="eyebrow">The difference</span><h2 class="h2">What you get that the <br/>cheap car wash doesn't.</h2>
+<div class="cmp reveal"><div class="us"><h3>Prime Auto Care</h3><ul><li><i>✓</i>Hand washed, never brushes that scratch paint</li><li><i>✓</i>Inside cleaned seat by seat</li><li><i>✓</i>Exact price before you book</li><li><i>✓</i>Fix-it-free guarantee</li></ul></div>
+<div class="them"><h3>Typical drive-through wash</h3><ul><li><i>✕</i>Spinning brushes and swirl marks</li><li><i>✕</i>Interior barely touched</li><li><i>✕</i>Upsells at the window</li><li><i>✕</i>No guarantee</li></ul></div></div>
+</div></section>
+<section class="pad" id="faq"><div class="wrap faq">
+<div><span class="eyebrow">Questions</span><h2 class="h2">Before you book.</h2><p class="lede">Still unsure? Call us at <a href="tel:+15556184402"><b>(555) 618-4402</b></a>.</p></div>
+<div><details><summary>How long does a full detail take?</summary><p>Most full details take 3 to 4 hours. The calculator shows an estimate for your choices.</p></details><details><summary>Do you pick up the car?</summary><p>Yes, within a few miles of the shop. Ask when you book.</p></details><details><summary>Is the price really final?</summary><p>Yes, unless the car needs something we couldn't see, like heavy staining. We'll always ask before doing extra work.</p></details><details><summary>Do I need to remove my things?</summary><p>Please take out valuables. We'll handle the rest.</p></details></div>
+</div></section>
+<section class="pad dark final hp"><div class="hp-bg"><img alt="" decoding="async" loading="lazy" src="../img/car/car-g1.jpg"/></div><div class="wrap">
+<h2>Your price is <mark>30 seconds</mark> away.</h2><p class="lede" style="margin:16px auto 0">Pick your package, see the price, and book a time that suits you.</p>
+<div class="ctas"><a class="btn btn-a" href="#price">See my price <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a><a class="btn btn-line" href="tel:+15556184402" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.3)"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg>(555) 618-4402</a></div>
+</div></section>
+</main>
+<footer><div class="wrap"><div><b>Prime Auto Care</b><br/>300 Route 9, Marlborough, MA 01752</div><div>Mon–Fri: 8am–6pm<br/>Sat: 8am–2pm<br/>Sun: Closed<br/></div><div><a href="tel:+15556184402">(555) 618-4402</a><br/><a href="mailto:service@primeauto.example">service@primeauto.example</a><br/>© 2026 Prime Auto Care</div></div></footer>
+<div class="pbar" id="pbar"><div><small>Your detail price</small><b id="pbarPrice">$0</b></div><a class="btn btn-a" href="#calc1" id="pbarGo" style="padding:12px 18px">Pick a time</a></div>
+<script>
+{
+const PREVIEW = true;
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const money = n => '$' + Math.round(n).toLocaleString('en-US');
+
+/* ---------- hero wipe ---------- */
+const hero = document.getElementById('hero'), stage = document.getElementById('stage'), wiper = document.getElementById('wiper'),
+      pct = document.getElementById('pct'), ring = document.getElementById('ring'), hint = document.getElementById('hint');
+const dirt = stage.querySelectorAll('.dirt'), clean = stage.querySelectorAll('.clean');
+let autoP = null;
+function setWipe(p){
+  p = Math.max(0, Math.min(1, p));
+  const x = (p * 100).toFixed(2);
+  dirt.forEach(el => el.style.clipPath = `inset(0 0 0 ${x}%)`);
+  clean.forEach(el => el.style.clipPath = `inset(0 ${100 - x}% 0 0)`);
+  wiper.style.left = x + '%'; wiper.style.opacity = (p > .02 && p < .98) ? 1 : 0;
+  pct.textContent = Math.round(p * 100) + '%';
+  ring.style.strokeDashoffset = 289 - 289 * p;
+  hint.style.opacity = p > .05 ? 0 : 1;
+}
+function heroProgress(){
+  if (innerWidth <= 900) {               // phones: wipe as the picture scrolls through view
+    const r = stage.getBoundingClientRect();
+    return (innerHeight * .85 - r.top) / (innerHeight * .7);
+  }
+  const r = hero.getBoundingClientRect();
+  return -r.top / (hero.offsetHeight - innerHeight * .9);
+}
+if (reduce) setWipe(1);
+
+/* ---------- floating props ---------- */
+const props = [...document.querySelectorAll('.prop')].map(el => ({el, s: parseFloat(el.dataset.speed), rot: (el.style.transform.match(/-?\d+/) || [0])[0]}));
+
+let ticking = false;
+function onScroll(){
+  if (ticking) return; ticking = true;
+  requestAnimationFrame(() => {
+    if (!reduce) setWipe(heroProgress());
+    props.forEach(p => { const r = p.el.parentElement.getBoundingClientRect(); const y = (r.top + r.height / 2 - innerHeight / 2) * p.s;
+      p.el.style.transform = `translateY(${y.toFixed(1)}px) rotate(${(+p.rot + y * .08).toFixed(1)}deg)`; });
+    updateBar(); ticking = false;
+  });
+}
+addEventListener('scroll', onScroll, {passive: true}); addEventListener('resize', onScroll);
+
+/* ---------- reveal + count-up ---------- */
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return; const el = e.target; io.unobserve(el);
+  if (el.dataset.count) {
+    const end = +el.dataset.count, pre = el.dataset.pre, suf = el.dataset.suf, t0 = performance.now(), dur = reduce ? 0 : 1400;
+    const step = now => { const k = dur ? Math.min(1, (now - t0) / dur) : 1, v = end * (1 - Math.pow(1 - k, 3));
+      el.textContent = pre + (end % 1 ? v.toFixed(1) : Math.round(v).toLocaleString('en-US')) + suf; if (k < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  } else el.classList.add('in', 'seen');
+}), {threshold: .3});
+document.querySelectorAll('[data-count], .reveal, .proc div').forEach(el => io.observe(el));
+
+/* ---------- calculators ---------- */
+const calcs = {};
+document.querySelectorAll('.calc').forEach(root => {
+  const C = JSON.parse(root.dataset.calc);
+  const st = C.groups.map(g => g.type === 'choice' ? (g.default || 0) : g.type === 'steppers' ? g.items.map(s => s.default)
+                       : g.type === 'extras' ? g.options.map(o => !!o.on) : g.default);
+  const touched = new Set();
+  const priceEl = root.querySelector('[data-price]'), metaEl = root.querySelector('[data-meta]'), linesEl = root.querySelector('[data-lines]'),
+        bars = root.querySelectorAll('.steps-top span'), go = root.querySelector('[data-go]'), book = root.querySelector('[data-book]');
+  let lastTotal = 0, picked = {day: null, slot: null};
+
+  function compute(){
+    const qtyG = C.groups.findIndex(g => g.role === 'qty');
+    const qty = qtyG >= 0 ? +st[qtyG] : 1;
+    let sum = C.base || 0, mult = 1, mins = 0; const lines = [];
+    C.groups.forEach((g, i) => {
+      if (g.type === 'choice') { const o = g.options[st[i]]; mult *= (o.mult || 1); mins += (o.minutes || 0);
+        if (o.price) { const v = o.price * (o.per_qty ? qty : 1); sum += v; lines.push([o.label + (o.per_qty ? ` × ${qty}` : ''), v]); }
+        else if (o.mult && o.mult !== 1) lines.push([o.label, null, o.mult]); }
+      if (g.type === 'steppers') g.items.forEach((s, k) => { const n = st[i][k]; if (!n) return;
+        const v = s.first != null ? s.first + Math.max(0, n - 1) * s.each : n * s.each; sum += v; mins += (s.minutes || 0) * n;
+        if (v) lines.push([`${s.label} × ${n}`, v]); });
+      if (g.type === 'extras') g.options.forEach((o, k) => { if (!st[i][k]) return; const v = o.price * (o.per_qty ? qty : 1); sum += v; mins += (o.minutes || 0);
+        lines.push([o.label, v]); });
+      if (g.type === 'slider' && g.role !== 'qty' && g.per_unit) { const v = (+st[i]) * g.per_unit; sum += v; lines.push([`${st[i]} ${g.unit}`, v]); }
+    });
+    let total = sum * mult;
+    let disc = 0; (C.discounts || []).forEach(d => { if (qty >= d.min) disc = d.pct; });
+    if (disc) { lines.push([`${Math.round(disc * 100)}% volume discount`, -total * disc]); total *= (1 - disc); }
+    if (C.minimum && total < C.minimum) total = C.minimum;
+    return {total: Math.round(total / 5) * 5, lines, mins, qty, mult};
+  }
+  function render(){
+    const r = compute();
+    const r100 = n => Math.round(n / 100) * 100;
+    priceEl.textContent = C.range ? `${money(r100(r.total * (1 - C.range)))}–${money(r100(r.total * (1 + C.range))).slice(1)}` : money(r.total);
+    if (C.range) priceEl.parentElement.classList.add('rng');
+    if (r.total !== lastTotal) { priceEl.parentElement.classList.remove('bump'); void priceEl.offsetWidth; priceEl.parentElement.classList.add('bump'); lastTotal = r.total; }
+    const meta = [];
+    if (C.show_time && r.mins) { const h = Math.floor(r.mins / 60), m = r.mins % 60; meta.push(`About ${h ? h + ' h ' : ''}${m ? m + ' min' : ''}`.trim()); }
+    if (C.qty_label && r.qty) meta.push(`${r.qty} ${C.qty_label}`);
+    if (C.meta) meta.push(C.meta);
+    metaEl.textContent = meta.join(' · ');
+    linesEl.innerHTML = '';
+    r.lines.forEach(([l, v, m]) => { const li = document.createElement('li'); const a = document.createElement('span'), b2 = document.createElement('span');
+      a.textContent = l; b2.textContent = v == null ? `× ${m}` : (v < 0 ? '−' : '') + money(Math.abs(v)); li.append(a, b2); linesEl.append(li); });
+    bars.forEach((s, i) => s.classList.toggle('on', i < C.groups.length ? touched.has(i) || i === 0 : !!picked.slot));
+    if (root.id === 'calc1') { document.getElementById('pbarPrice').textContent = priceEl.textContent; }
+    calcs[root.id] = r;
+  }
+  root.querySelectorAll('.grp').forEach(gEl => {
+    const i = +gEl.dataset.g, g = C.groups[i];
+    if (g.type === 'choice') gEl.querySelectorAll('.chip').forEach(btn => btn.addEventListener('click', () => {
+      st[i] = +btn.dataset.o; touched.add(i); gEl.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', x === btn)); render(); }));
+    if (g.type === 'steppers') gEl.querySelectorAll('.stepper').forEach(sEl => { const k = +sEl.dataset.s, s = g.items[k], out = sEl.querySelector('output');
+      const sync = () => { out.textContent = st[i][k]; sEl.querySelector('[data-d="-1"]').disabled = st[i][k] <= s.min; sEl.querySelector('[data-d="1"]').disabled = st[i][k] >= s.max; };
+      sEl.querySelectorAll('button').forEach(btn => btn.addEventListener('click', () => { st[i][k] = Math.max(s.min, Math.min(s.max, st[i][k] + +btn.dataset.d)); touched.add(i); sync(); render(); }));
+      sync(); });
+    if (g.type === 'extras') gEl.querySelectorAll('input').forEach(inp => inp.addEventListener('change', () => { st[i][+inp.dataset.o] = inp.checked; touched.add(i); render(); }));
+    if (g.type === 'slider') { const inp = gEl.querySelector('input'), out = gEl.querySelector('output');
+      inp.addEventListener('input', () => { st[i] = +inp.value; out.textContent = `${inp.value} ${g.unit}`; touched.add(i); render(); }); }
+  });
+
+  /* booking */
+  if (book) {
+    const B = C.booking, daysEl = book.querySelector('.days'), slotsEl = book.querySelector('.slots'), conf = book.querySelector('.confirm');
+    const names = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'], mons = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+    const d0 = new Date(); d0.setHours(0,0,0,0); const days = [];
+    for (let k = (B.lead_days || 1); days.length < 10 && k < 40; k++) { const d = new Date(d0); d.setDate(d0.getDate() + k); if (B.open.includes(d.getDay())) days.push(d); }
+    days.forEach((d, k) => { const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'day'; btn.setAttribute('aria-pressed', 'false');
+      btn.innerHTML = `${names[d.getDay()]}<b>${d.getDate()}</b>${mons[d.getMonth()]}`;
+      btn.addEventListener('click', () => { picked.day = d; picked.slot = null; daysEl.querySelectorAll('.day').forEach(x => x.setAttribute('aria-pressed', x === btn)); drawSlots(k); conf.classList.remove('on'); render(); });
+      daysEl.append(btn); });
+    function drawSlots(k){ slotsEl.innerHTML = '';
+      B.slots.forEach((s, j) => { const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'slot'; btn.textContent = s; btn.setAttribute('aria-pressed', 'false');
+        if ((k * 7 + j * 3) % 5 === 0) { btn.disabled = true; btn.setAttribute('aria-label', s + ' (booked)'); }
+        btn.addEventListener('click', () => { picked.slot = s; slotsEl.querySelectorAll('.slot').forEach(x => x.setAttribute('aria-pressed', x === btn)); go.textContent = B.confirm_button; render(); });
+        slotsEl.append(btn); }); }
+    go.addEventListener('click', () => {
+      if (!book.classList.contains('on')) { book.classList.add('on'); go.textContent = B.pick_prompt; daysEl.querySelector('.day').click(); book.scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'center'}); return; }
+      if (!picked.slot) { slotsEl.querySelector('.slot:not(:disabled)').focus(); return; }
+      const r = calcs[root.id], d = picked.day;
+      conf.textContent = `${names[d.getDay()]} ${mons[d.getMonth()]} ${d.getDate()} at ${picked.slot}: ${priceEl.textContent}. ` +
+        (PREVIEW ? 'This is a preview, so nothing was booked. On the live site this goes straight to the business.' : B.success);
+      conf.classList.add('on');
+    });
+  } else {
+    go.addEventListener('click', () => { const p = root.querySelector('.fine'); p.textContent = PREVIEW ? 'This is a preview. On the live site this sends your quote to the business, and they call you back.' : C.success; p.style.opacity = 1; });
+  }
+  render();
+});
+
+/* ---------- mobile price bar ---------- */
+const pbar = document.getElementById('pbar'), c1 = document.getElementById('calc1');
+function updateBar(){ const r = c1.getBoundingClientRect(); pbar.classList.toggle('show', r.top < innerHeight * .6 && r.bottom > innerHeight * .4); }
+document.getElementById('pbarGo').addEventListener('click', e => { e.preventDefault(); c1.querySelector('[data-go]').click(); });
+onScroll();
+}
+</script>
+</body>
+</html>
