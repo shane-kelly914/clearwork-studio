@@ -292,7 +292,63 @@ footer .brand .mk{color:#fff;border-color:#fff}
 .chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
 .dark .chip[aria-pressed=true]{background:var(--a);border-color:var(--a);color:var(--on-a)}
 .card h3{font-size:clamp(28px,2.4vw,34px)}
-</style></head>
+</style><style id="cw-upgrade">
+/* ---- Clearwork Signature upgrade: blueprint look + motion ---- */
+:root{--ease:cubic-bezier(.22,1,.36,1);--bpl:color-mix(in srgb,var(--p) 9%,transparent)}
+.bp{position:relative;isolation:isolate}
+.bp::before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(var(--bpl) 1px,transparent 1px),linear-gradient(90deg,var(--bpl) 1px,transparent 1px),linear-gradient(color-mix(in srgb,var(--p) 4%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--p) 4%,transparent) 1px,transparent 1px);background-size:120px 120px,120px 120px,24px 24px,24px 24px;-webkit-mask-image:linear-gradient(180deg,transparent,#000 18%,#000 82%,transparent);mask-image:linear-gradient(180deg,transparent,#000 18%,#000 82%,transparent)}
+.dim{position:absolute;z-index:-1;font:600 11px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.08em;color:color-mix(in srgb,var(--p) 45%,transparent);display:flex;align-items:center;gap:8px;white-space:nowrap;pointer-events:none}
+.dim::before,.dim::after{content:"";height:1px;width:46px;background:currentColor;opacity:.6}
+.dim.v{writing-mode:vertical-rl;transform:rotate(180deg)}.dim.v::before,.dim.v::after{width:1px;height:46px}
+@media(max-width:800px){.dim{display:none}}
+/* hero headline: words rise in */
+.hero h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em;margin-bottom:-.08em}
+.hero h1 .w>span{display:inline-block;transform:translateY(105%);transition:transform 1s var(--ease)}
+.ready .hero h1 .w>span{transform:none}
+.hero .sub,.hero .ctas,.hero .eyebrow,.hero ul{opacity:0;transform:translateY(16px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.ready .hero .eyebrow{transition-delay:.05s}.ready .hero .sub{transition-delay:.45s}.ready .hero .ctas{transition-delay:.6s}.ready .hero ul{transition-delay:.75s}
+.ready .hero .sub,.ready .hero .ctas,.ready .hero .eyebrow,.ready .hero ul{opacity:1;transform:none}
+.hp-bg img{animation:kb 18s ease-out both}@keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}
+/* reveal on scroll */
+[data-r]{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+[data-r].in{opacity:1;transform:none}
+/* stats strip */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin-top:40px}
+.stats div{border-top:2px solid var(--ink);padding-top:14px}
+.stats b{display:block;font-family:var(--hf);font-weight:800;font-size:clamp(40px,5vw,64px);letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
+.stats b small{font-size:.45em;color:var(--pd);margin-left:4px}
+.stats b i{font-style:normal}
+.stats div>span{display:block;margin-top:8px;color:var(--muted);font-size:15px}
+@media(max-width:700px){.stats{grid-template-columns:1fr}}
+/* reviews marquee */
+.rv.mq{display:flex;gap:20px;width:max-content;animation:mq 46s linear infinite}
+.rvw{overflow:hidden;margin-top:36px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.rvw:hover .rv.mq{animation-play-state:paused}
+.rv.mq figure{width:min(380px,80vw);flex:none}
+@keyframes mq{to{transform:translateX(calc(-50% - 10px))}}
+.gbadge{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--ink);border-radius:999px;padding:6px 14px 6px 8px;font-size:14px;font-weight:600;margin-left:10px;vertical-align:middle}
+.gbadge svg{width:18px;height:18px}
+/* big closing CTA */
+.finale{background:var(--bg2);text-align:left;overflow:hidden}
+.finale h2{font-size:clamp(48px,9vw,132px);letter-spacing:-.045em;line-height:.92}
+.finale h2 em{font-style:normal;color:var(--p)}
+.finale p{color:var(--muted);font-size:19px;margin-top:22px;max-width:560px}
+.finale .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+/* mobile call bar appears after the hero */
+@media(max-width:800px){.callbar{transform:translateY(110%);transition:transform .45s var(--ease)}.callbar.show{transform:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}[data-r],.hero .sub,.hero .ctas,.hero .eyebrow,.hero ul,.hero h1 .w>span{opacity:1!important;transform:none!important}}
+</style>
+<style id="cw-look">
+/* Beauty: editorial, soft, arch-shaped photos */
+#gallery .gal img,#gallery .media,#about .media{border-radius:999px 999px var(--r) var(--r)!important;overflow:hidden}
+#about .media img{border-radius:inherit}
+.menu-sec h3{font-style:italic}
+.sig{position:absolute;right:4%;top:24px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(90px,14vw,200px);line-height:1;color:color-mix(in srgb,var(--p) 9%,transparent);pointer-events:none;z-index:-1}
+#services,#about{position:relative;isolation:isolate;overflow:hidden}
+.finale h2{font-family:'Cormorant Garamond',serif;font-weight:500;letter-spacing:-.02em}
+.finale h2 em{font-style:italic}
+</style>
+</head>
 <body>
 <div class="preview-flag">Website preview by Clearwork Studio · not yet live</div>
 <header><div class="wrap bar">
@@ -324,7 +380,7 @@ footer .brand .mk{color:#fff;border-color:#fff}
 </div>
 <style>@media(max-width:900px){.truststrip{grid-template-columns:1fr 1fr!important}}</style>
 </div></section>
-<section id="services"><div class="wrap">
+<section id="services"><span aria-hidden="true" class="sig">menu</span><div class="wrap">
 <span class="eyebrow">Services &amp; prices</span><h2 class="h2">Our menu</h2><p class="lede">Prices are starting points. Your stylist will confirm the final price at your consultation.</p>
 <div class="menu-cols">
 <div class="menu-sec"><h3>Cuts &amp; styling</h3>
@@ -353,12 +409,12 @@ footer .brand .mk{color:#fff;border-color:#fff}
 <figure aria-label="Enlarge photo: Men's fade" data-cap="Men's fade" data-tag="cuts"><div class="media"><img alt="Men's fade" decoding="async" loading="lazy" src="../img/beauty/beauty-fade.jpg"/></div></figure>
 </div>
 </div></section>
-<section id="about"><div class="wrap">
+<section id="about"><span aria-hidden="true" class="sig">luna</span><div class="wrap">
 <div class="split">
 <div>
 <span class="eyebrow">Our studio</span>
 <h2 class="h2">A calm place to take care of yourself</h2>
-<p class="lede">We opened Luna to be the salon we always wanted: unhurried, welcoming and honest about what your hair needs. Every visit starts with a conversation, never a rush.</p>
+<p class="lede">We opened Luna to be the salon we always wanted: unhurried, welcoming and honest about what your hair needs. Every visit starts with a conversation, never a rush.</p><div class="stats" data-r=""><div><b><i data-count="5.0" data-dec="1">5.0</i><small>★</small></b><span>average Google rating</span></div><div><b><i data-count="5">5</i><small>days</small></b><span>a week, Tuesday to Saturday</span></div><div><b><i data-count="24">24</i><small>/7</small></b><span>online booking</span></div></div>
 <div class="points"><div><i><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11z"></path></svg></i><div><b>We listen first</b><p>Every service starts with a consultation.</p></div></div><div><i><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9z"></path></svg></i><div><b>Quality products</b><p>Professional color and care your hair will thank you for.</p></div></div><div><i><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><rect height="18" rx="2" width="18" x="3" y="4"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg></i><div><b>Easy booking</b><p>Book online anytime, or message us on WhatsApp.</p></div></div></div>
 </div>
 <div><div class="media"><img alt="Inside the salon" decoding="async" loading="lazy" src="../img/beauty/beauty-salon.jpg"/></div></div>
@@ -367,7 +423,7 @@ footer .brand .mk{color:#fff;border-color:#fff}
 <section class="reviews" id="reviews"><div class="wrap">
 <span class="eyebrow">Reviews</span>
 <h2 class="h2">What our customers say</h2>
-<p style="margin-top:12px;font-size:18px"><span aria-label="5 stars" class="stars">★★★★★</span> <b>5.0</b> on Google</p>
+<p style="margin-top:12px;font-size:18px"><span aria-label="5 stars" class="stars">★★★★★</span> <b>5.0</b> on Google<span class="gbadge"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.6 12.3c0-.8-.1-1.5-.2-2.2H12v4.2h6a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.2-4.7 3.2-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.4-2.7l-3.6-2.7c-1 .7-2.3 1.1-3.8 1.1-2.9 0-5.4-2-6.3-4.6H2v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.7 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2a11 11 0 0 0 0 9.8l3.7-2.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2 7.1l3.7 2.8C6.6 7.3 9.1 5.4 12 5.4z"/></svg>Google reviews</span></p>
 <div class="rv"><figure><span aria-label="5 stars" class="stars">★★★★★</span><blockquote>“Paste a real 5-star review from the client's Google or Booksy profile here.”</blockquote><figcaption>Customer name<small>Google review</small></figcaption></figure><figure><span aria-label="5 stars" class="stars">★★★★★</span><blockquote>“Second real review. Pick ones that mention a stylist by name or a great result.”</blockquote><figcaption>Customer name<small>Google review</small></figcaption></figure><figure><span aria-label="5 stars" class="stars">★★★★★</span><blockquote>“Third real review. Never invent reviews; use the client's own.”</blockquote><figcaption>Customer name<small>Google review</small></figcaption></figure></div>
 <a class="btn btn-w" href="#" rel="noopener" style="margin-top:32px" target="_blank">Read more reviews</a>
 </div></section>
@@ -382,6 +438,12 @@ footer .brand .mk{color:#fff;border-color:#fff}
 <a class="ci" href="https://www.google.com/maps/search/?api=1&amp;query=120%20Main%20Street%2C%20Lowell%2C%20MA%2001852" rel="noopener" target="_blank"><i><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M12 22s-7-6.1-7-12a7 7 0 0 1 14 0c0 5.9-7 12-7 12z"></path><circle cx="12" cy="10" r="2.5"></circle></svg></i><div><b>Visit us</b><span>120 Main Street, Lowell, MA 01852</span></div></a>
 </div>
 </div>
+</div></section>
+<section class="finale"><div class="wrap">
+<span class="eyebrow">Your chair is waiting</span>
+<h2 data-r="">Hair that feels<br/>like <em>you.</em></h2>
+<p data-r="">Every visit starts with a consultation, never a rush. Book online anytime or send us a message.</p>
+<div class="ctas" data-r=""><a class="btn btn-p" href="#">Book an appointment</a><a class="btn btn-o" href="https://wa.me/16179971322" rel="noopener" style="color:var(--ink)" target="_blank">Message us</a></div>
 </div></section>
 </main>
 <footer><div class="wrap">
@@ -424,6 +486,23 @@ footer .brand .mk{color:#fff;border-color:#fff}
  document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
  var sx=null;lb.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});lb.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)step(dx<0?1:-1);sx=null});
  [].forEach.call(document.querySelectorAll('.filters button'),function(btn){btn.addEventListener('click',function(){[].forEach.call(document.querySelectorAll('.filters button'),function(x){x.setAttribute('aria-pressed',x===btn)});var t=btn.dataset.f;figs.forEach(function(f){f.hidden=!(t==='all'||f.dataset.tag===t)})})});
+})();
+</script>
+<script id="cw-upgrade-js">
+(function(){
+ var h=document.querySelector('.hero h1');
+ if(h){var walk=function(n){[].slice.call(n.childNodes).forEach(function(c){if(c.nodeType===3){var f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(function(t){if(!t)return;if(/^\s+$/.test(t)){f.appendChild(document.createTextNode(t));return}var w=document.createElement('span');w.className='w';var i=document.createElement('span');i.textContent=t;w.appendChild(i);f.appendChild(w)});c.parentNode.replaceChild(f,c)}else walk(c)})};walk(h);[].forEach.call(h.querySelectorAll('.w>span'),function(x,i){x.style.transitionDelay=(.1+i*.07)+'s'})}
+ requestAnimationFrame(function(){requestAnimationFrame(function(){document.body.classList.add('ready')})});
+ var sel='main section:not(.hero) .h2, main section:not(.hero) .lede, main section:not(.hero) .eyebrow, .media, .points>div, .truststrip>div, .contact-grid>*, .gal figure';
+ [].forEach.call(document.querySelectorAll(sel),function(e,i){if(!e.hasAttribute('data-r'))e.setAttribute('data-r','')});
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var el=e.target,sib=[].slice.call(el.parentNode.children).filter(function(x){return x.hasAttribute('data-r')});el.style.transitionDelay=Math.min(sib.indexOf(el),5)*.08+'s';el.classList.add('in');io.unobserve(el);
+  [].forEach.call(el.querySelectorAll('[data-count]'),count)}})},{rootMargin:'0px 0px -8% 0px'});
+ [].forEach.call(document.querySelectorAll('[data-r]'),function(e){io.observe(e)});
+ function count(el){var to=parseFloat(el.dataset.count),d=+(el.dataset.dec||0),t0=null,from=to/2;function f(t){if(!t0)t0=t;var k=Math.min(1,(t-t0)/1400),e=1-Math.pow(1-k,3);el.textContent=(from+(to-from)*e).toFixed(d);if(k<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+ var rv=document.querySelector('.rv');
+ if(rv&&rv.children.length){var w=document.createElement('div');w.className='rvw';rv.parentNode.insertBefore(w,rv);w.appendChild(rv);[].slice.call(rv.children).forEach(function(c){var k=c.cloneNode(true);k.setAttribute('aria-hidden','true');rv.appendChild(k)});rv.classList.add('mq');rv.style.marginTop='0'}
+ var cb=document.querySelector('.callbar'),hero=document.querySelector('.hero');
+ if(cb&&hero){new IntersectionObserver(function(es){cb.classList.toggle('show',!es[0].isIntersecting)}).observe(hero)}
 })();
 </script>
 </body>
