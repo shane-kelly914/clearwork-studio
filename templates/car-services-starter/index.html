@@ -528,7 +528,7 @@ h1,.h2,.ctaband h2,.phead h1,.card h3,.final h2{text-transform:uppercase}
 (function(){
  var h=document.querySelector('.hero h1');
  if(h){var walk=function(n){[].slice.call(n.childNodes).forEach(function(c){if(c.nodeType===3){var f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(function(t){if(!t)return;if(/^\s+$/.test(t)){f.appendChild(document.createTextNode(t));return}var w=document.createElement('span');w.className='w';var i=document.createElement('span');i.textContent=t;w.appendChild(i);f.appendChild(w)});c.parentNode.replaceChild(f,c)}else walk(c)})};walk(h);[].forEach.call(h.querySelectorAll('.w>span'),function(x,i){x.style.transitionDelay=(.1+i*.07)+'s'})}
- requestAnimationFrame(function(){requestAnimationFrame(function(){document.body.classList.add('ready')})});
+ requestAnimationFrame(function(){requestAnimationFrame(function(){document.body.classList.add('ready')})});setTimeout(function(){document.body.classList.add('ready')},400);
  var sel='main section:not(.hero) .h2, main section:not(.hero) .lede, main section:not(.hero) .eyebrow, .media, .points>div, .truststrip>div, .contact-grid>*, .gal figure';
  [].forEach.call(document.querySelectorAll(sel),function(e,i){if(!e.hasAttribute('data-r'))e.setAttribute('data-r','')});
  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var el=e.target,sib=[].slice.call(el.parentNode.children).filter(function(x){return x.hasAttribute('data-r')});el.style.transitionDelay=Math.min(sib.indexOf(el),5)*.08+'s';el.classList.add('in');io.unobserve(el);
