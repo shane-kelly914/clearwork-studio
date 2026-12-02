@@ -81,8 +81,8 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between;h
 .hero .eyebrow{display:inline-flex;gap:10px;align-items:center;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:13px;color:var(--muted);background:#fff}
 .hero .eyebrow b{color:var(--ok,#157f4a);font-weight:600}
 .dot{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.18)}
-h1.split{font:800 clamp(44px,7.2vw,112px)/.94 var(--display);letter-spacing:-.055em;margin:28px 0 0;text-transform:none}
-h1.split .line{display:block;overflow:hidden;padding-bottom:.06em}
+h1.split{font:800 min(104px,calc((100vw - 2 * var(--pad)) / 13.4))/.98 var(--display);letter-spacing:-.055em;margin:28px 0 0;text-transform:none}
+h1.split .line{display:block;overflow:hidden;padding-bottom:.06em;white-space:nowrap}
 .ch{display:inline-block;transform:translateY(110%) rotate(6deg);opacity:0;filter:blur(6px)}
 .ready .ch{transform:none;opacity:1;filter:none;transition:transform 1s var(--ease),opacity .6s ease,filter .8s ease}
 .hero-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:end;margin-top:40px}
@@ -305,6 +305,8 @@ footer a:hover{color:var(--fg)}
 }
 @media (max-width:560px){
   .hide-sm{display:none}
+  h1.split{font-size:44px}
+  h1.split .line{white-space:normal}
   header.top .hright .btn{display:none}
   .hero{padding-top:118px}
   .s1{grid-template-columns:1fr;gap:10px;padding:5%}
@@ -364,8 +366,7 @@ footer a:hover{color:var(--fg)}
     <span class="eyebrow fade-up"><span class="dot"></span>Now booking free previews<span class="hide-sm"> · <span data-ready></span></span></span>
     <h1 class="split" aria-label="We build your site first. You pay if you love it.">
       <span class="line" data-split>We build your site first.</span>
-      <span class="line" data-split>You pay if you</span>
-      <span class="line o" data-split>love it.</span>
+      <span class="line" data-split data-o="2">You pay if you love it.</span>
     </h1>
     <div class="hero-grid">
       <div class="fade-up" style="transition-delay:.5s">
@@ -585,6 +586,7 @@ document.querySelectorAll("[data-split]").forEach((line, li) => {
   let i = 0;
   text.split(" ").forEach((word, wi, arr) => {
     const w = document.createElement("span"); w.style.whiteSpace = "nowrap"; w.style.display = "inline-block";
+    if (line.dataset.o && wi >= arr.length - +line.dataset.o) w.className = "o";
     [...word].forEach(c => { const s = document.createElement("span"); s.className = "ch"; s.textContent = c; s.style.transitionDelay = (li * 0.12 + i++ * 0.022) + "s"; w.appendChild(s); });
     line.appendChild(w);
     if (wi < arr.length - 1) line.appendChild(document.createTextNode(" "));
