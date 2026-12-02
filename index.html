@@ -3,831 +3,724 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Clearwork Studio</title>
-<meta name="description" content="Clearwork Studio builds custom websites, platforms, CRMs and apps for business owners. Secure by default and registered in your name. Book a free 30-minute intro call.">
-<meta property="og:title" content="Clearwork Studio">
-<meta property="og:description" content="Custom websites built for your business, not a template.">
+<title>Clearwork Studio · Websites for small businesses</title>
+<meta name="description" content="We build your website first. You only pay if you love it. Websites for small businesses from $499.">
+<link rel="canonical" href="https://clearworkstudiohq.com/">
+<meta property="og:title" content="Clearwork Studio · We build your site first">
+<meta property="og:description" content="Websites for small businesses. We build your site first, and you only pay if you love it.">
 <meta property="og:url" content="https://clearworkstudiohq.com">
+<meta property="og:type" content="website">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='0,0 64,0 64,36 100,36 100,100 0,100' fill='%23ff7a2f'/%3E%3Crect x='74' y='0' width='26' height='26' fill='%231a0d04'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap">
 <style>
-/* Layout: light single-product landing (Ignite-style) — sticky blurred nav, timeline strip, split hero with live demo, bento grid, process accordion, engagement cards, FAQ, globe CTA */
 :root{
-  color-scheme:light;
-  --bg:#ffffff;
-  --bg-2:#f7f2ec;
-  --surface:#fbf8f4;
-  --line:#e8e0d6;
-  --fg:#1a1714;
-  --muted:#5f574e;
-  --accent:#ff7a2f;
-  --accent-2:#ffb24a;
-  --accent-text:#c2410c;
-  --accent-ink:#1a0d04;
-  --ok:#157f4a;
+  --bg:#ffffff; --bg-2:#f7f2ec; --surface:#fbf8f4; --line:#e8e0d6;
+  --fg:#1a1714; --muted:#5f574e; --accent:#ff7a2f; --accent-text:#c2410c; --ink:#1a0d04;
   --display:"Sora",ui-sans-serif,system-ui,sans-serif;
   --body:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
-  --mono:var(--body);
-  --wrap:1160px;
-  --r:14px;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --pad:max(20px,4vw);
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--bg)}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
 a{color:inherit}
-h1,h2,h3{font-family:var(--display);line-height:1.08;margin:0;text-wrap:balance;letter-spacing:-.02em}
-p{margin:0}
-.wrap{max-width:var(--wrap);margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
-.eyebrow{font:600 14px/1.2 var(--body);color:var(--accent-text)}
-.sec{padding-block:clamp(72px,10vw,120px)}
-.sec-head{display:grid;gap:14px;max-width:680px;margin-bottom:48px}
-.sec-head h2{font-size:clamp(30px,4.4vw,48px)}
-.sec-head p{color:var(--muted);font-size:18px}
-:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+button{font:inherit;color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 var(--pad)}
+.caps{font:600 12px/1.2 var(--body);letter-spacing:.22em;text-transform:uppercase}
+.muted{color:var(--muted)}
+.o{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 
-/* buttons */
-.btn{display:inline-flex;align-items:center;gap:10px;font:600 15px/1 var(--body);padding:15px 22px;border-radius:999px;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
-.btn-primary{background:var(--accent);color:var(--accent-ink);box-shadow:0 0 0 0 rgba(255,122,47,.5)}
-.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 34px -8px rgba(255,122,47,.7)}
-.btn-ghost{border-color:var(--line);color:var(--fg);background:var(--bg)}
-.btn-ghost:hover{border-color:var(--muted)}
-.btn svg{width:16px;height:16px}
+/* ---------- header ---------- */
+header.top{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s ease,border-color .3s ease;border-bottom:1px solid transparent}
+header.top.solid{background:rgba(255,255,255,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;max-width:none}
+.logo{display:flex;align-items:center;gap:10px;font:700 18px var(--display);text-decoration:none;letter-spacing:-.01em}
+.logo svg{width:26px;height:26px}
+.tagline{position:absolute;left:50%;transform:translateX(-50%);color:var(--muted)}
+.hright{display:flex;align-items:center;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:10px;border-radius:999px;padding:14px 24px;font:600 15px/1 var(--body);text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .2s var(--ease),background .2s ease,color .2s ease,border-color .2s ease}
+.btn svg{width:16px;height:16px;transition:transform .2s var(--ease)}
+.btn:hover svg{transform:translateX(4px)}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#ef6a1f}
+.btn-dark{background:var(--fg);color:#fff}
+.btn-dark:hover{background:#000}
+.btn-line{border-color:var(--fg);background:transparent}
+.btn-line:hover{background:var(--fg);color:#fff}
+.btn-sm{padding:11px 18px;font-size:14px}
+.menu-btn{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;display:grid;place-items:center;cursor:pointer}
+.menu-btn span{display:block;width:18px;height:2px;background:var(--fg);position:relative}
+.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--fg)}
+.menu-btn span::before{top:-6px}.menu-btn span::after{top:6px}
 
-/* strip */
-.strip{position:relative;z-index:51;background:#fff1e6;border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
-.strip .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;justify-content:center;padding-block:10px;font-size:13.5px;color:var(--fg)}
-.strip b{font-family:var(--mono);font-weight:500;color:var(--accent-text)}
-.strip a{color:var(--accent-text);text-underline-offset:3px}
+/* full-screen menu */
+.menu{position:fixed;inset:0;z-index:80;background:#1a1714;color:#f7f2ec;display:flex;flex-direction:column;clip-path:circle(0% at calc(100% - 44px) 36px);transition:clip-path .8s var(--ease);visibility:hidden}
+.menu.open{clip-path:circle(150% at calc(100% - 44px) 36px);visibility:visible}
+.menu .mhead{display:flex;justify-content:space-between;align-items:center;height:72px;padding:0 var(--pad);border-bottom:1px solid rgba(247,242,236,.15)}
+.menu .close{width:46px;height:46px;border-radius:50%;border:1px solid rgba(247,242,236,.3);background:transparent;color:#f7f2ec;font-size:22px;cursor:pointer}
+.menu .mbody{flex:1;display:grid;grid-template-columns:1fr 1px 1.2fr;gap:0 5vw;align-items:center;padding:4vh var(--pad)}
+.menu .mlinks a{display:block;font:700 clamp(36px,5vw,64px)/1.12 var(--display);letter-spacing:-.03em;text-decoration:none;color:#f7f2ec;opacity:0;transform:translateY(30px);transition:color .2s ease}
+.menu .mlinks a:hover{color:var(--accent)}
+.menu.open .mlinks a{opacity:1;transform:none;transition:opacity .6s var(--ease),transform .8s var(--ease),color .2s ease}
+.menu.open .mlinks a:nth-child(2){transition-delay:.06s}.menu.open .mlinks a:nth-child(3){transition-delay:.12s}.menu.open .mlinks a:nth-child(4){transition-delay:.18s}.menu.open .mlinks a:nth-child(5){transition-delay:.24s}
+.menu .vline{width:1px;height:60%;background:rgba(247,242,236,.15);align-self:center}
+.menu .mcta{text-align:center;text-decoration:none;color:#f7f2ec}
+.menu .mcta .big{display:block;font:800 clamp(48px,7.5vw,112px)/.95 var(--display);letter-spacing:-.04em;color:var(--accent);margin:18px 0;transition:letter-spacing .4s var(--ease)}
+.menu .mcta:hover .big{letter-spacing:-.02em}
+.menu .mfoot{padding:24px var(--pad);border-top:1px solid rgba(247,242,236,.15);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:14px;color:rgba(247,242,236,.6)}
+.menu .mfoot a{text-decoration:none}
 
-/* nav */
-.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
-.nav.scrolled{background:rgba(255,255,255,.85);backdrop-filter:blur(14px);border-color:var(--line)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:16px}
-.logo{display:flex;align-items:center;gap:10px;font:700 17px var(--display);text-decoration:none;letter-spacing:-.01em}
-.logo-mark{width:28px;height:28px;flex:none;display:block}
-.nav-links{display:flex;gap:28px;font-size:14.5px}
-.nav-links a{text-decoration:none;color:var(--muted);transition:color .2s}
-.nav-links a:hover,.nav-links a.active{color:var(--fg)}
-.nav .btn{padding:11px 18px;font-size:14px}
-.menu-btn{display:none;background:none;border:1px solid var(--line);color:var(--fg);border-radius:10px;width:42px;height:42px;cursor:pointer}
-.mobile-menu{display:none;border-top:1px solid var(--line);background:var(--bg)}
-.mobile-menu .wrap{display:grid;gap:4px;padding-block:12px 20px}
-.mobile-menu a:not(.btn){padding:12px 0;text-decoration:none;color:var(--muted);border-bottom:1px solid var(--line)}
-.mobile-menu .btn{justify-content:center;margin-top:12px}
-@media (max-width:880px){.nav-links,.nav .wrap>.btn{display:none}.menu-btn{display:grid;place-items:center}.mobile-menu.open{display:block}}
+/* ---------- hero ---------- */
+.hero{padding:140px 0 60px;position:relative;background:radial-gradient(80% 60% at 70% 30%,#fff3ea 0%,rgba(255,255,255,0) 70%)}
+.hero .eyebrow{display:inline-flex;gap:10px;align-items:center;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:13px;color:var(--muted);background:#fff}
+.hero .eyebrow b{color:var(--ok,#157f4a);font-weight:600}
+.dot{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.18)}
+h1.split{font:800 clamp(44px,7.2vw,112px)/.94 var(--display);letter-spacing:-.055em;margin:28px 0 0;text-transform:none}
+h1.split .line{display:block;overflow:hidden;padding-bottom:.06em}
+.ch{display:inline-block;transform:translateY(110%) rotate(6deg);opacity:0;filter:blur(6px)}
+.ready .ch{transform:none;opacity:1;filter:none;transition:transform 1s var(--ease),opacity .6s ease,filter .8s ease}
+.hero-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:end;margin-top:40px}
+.hero p.lede{font-size:clamp(18px,1.5vw,21px);color:var(--muted);max-width:34em;margin:0 0 30px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px;font-size:14px;color:var(--muted)}
+.trust span::before{content:"✓";color:var(--accent);font-weight:700;margin-right:7px}
+.fade-up{opacity:0;transform:translateY(24px)}
+.ready .fade-up{opacity:1;transform:none;transition:opacity .9s ease,transform 1s var(--ease)}
 
-/* hero */
-.hero{position:relative;padding-block:clamp(56px,8vw,96px) clamp(64px,8vw,100px);overflow:hidden}
-.hero::before{content:"";position:absolute;inset:-20% -10% auto auto;width:780px;height:780px;background:radial-gradient(circle,rgba(255,122,47,.14),transparent 62%);pointer-events:none}
-.hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;opacity:.35;mask-image:radial-gradient(ellipse at 30% 20%,#000 10%,transparent 65%);pointer-events:none}
-.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
-.hero-copy{display:grid;gap:26px;min-width:0}
-.pill{justify-self:start;display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 8px;border:1px solid var(--line);border-radius:999px;background:var(--bg-2);font-size:13px;color:var(--muted)}
-.pill span{background:rgba(95,211,154,.14);color:var(--ok);font:600 12px var(--body);padding:4px 9px;border-radius:999px}
-.hero h1{font-size:clamp(40px,6.4vw,76px);font-weight:800}
-.hero h1 em{font-style:normal;background:linear-gradient(100deg,#e2560a,var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero .lede{font-size:clamp(17px,1.6vw,20px);color:var(--muted);max-width:56ch}
-.hero-ctas{display:flex;flex-wrap:wrap;gap:12px}
-.pillars{display:flex;flex-wrap:wrap;gap:8px 20px;font:500 14px var(--body);color:var(--muted)}
-.pillars i{font-style:normal;color:var(--accent-text);margin-right:4px}
-@media (max-width:960px){.hero-grid{grid-template-columns:1fr}}
+/* device mockup */
+.device{position:relative}
+.laptop{position:relative;border-radius:16px 16px 6px 6px;background:#1a1714;padding:12px 12px 16px;box-shadow:0 40px 80px -30px rgba(26,23,20,.45)}
+.laptop .screen{position:relative;aspect-ratio:16/10;border-radius:6px;overflow:hidden;background:#eee}
+.laptop .screen img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity 1s ease,transform 6s linear}
+.laptop .screen img.on{opacity:1;transform:scale(1)}
+.laptop::after{content:"";position:absolute;left:-6%;right:-6%;bottom:-14px;height:14px;background:linear-gradient(#d9d3cb,#b9b1a8);border-radius:0 0 18px 18px}
+.phone{position:absolute;right:-18px;bottom:-40px;width:26%;border-radius:22px;background:#1a1714;padding:7px;box-shadow:0 30px 60px -20px rgba(26,23,20,.5)}
+.phone .screen{aspect-ratio:9/19;border-radius:16px;overflow:hidden;position:relative;background:#eee}
+.phone .screen img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center;opacity:0;transition:opacity 1s ease}
+.phone .screen img.on{opacity:1}
+.badge-float{position:absolute;left:-22px;top:18%;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 16px;box-shadow:0 20px 40px -20px rgba(26,23,20,.3);font-size:13px;animation:bob 6s ease-in-out infinite}
+.badge-float b{display:block;font:700 15px var(--display)}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
 
-/* gap finder demo */
-.demo{background:linear-gradient(180deg,var(--surface),var(--bg-2));border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 70px -36px rgba(26,23,20,.28),0 0 0 1px rgba(255,122,47,.06);overflow:hidden;min-width:0}
-.demo-bar{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid var(--line);font:500 12px var(--mono);color:var(--muted)}
-.demo-bar .dots{display:flex;gap:6px;margin-right:6px}
-.demo-bar .dots i{width:10px;height:10px;border-radius:50%;background:var(--line)}
-.demo-body{padding:20px;display:grid;gap:18px}
-.demo-q{font:600 19px/1.3 var(--display)}
-.demo-q small{display:block;font:400 13px var(--body);color:var(--muted);margin-top:4px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{font:500 13px var(--body);padding:9px 13px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--muted);cursor:pointer;transition:all .18s}
-.chip:hover{color:var(--fg);border-color:var(--muted)}
-.chip[aria-pressed="true"]{background:rgba(255,122,47,.14);border-color:var(--accent);color:var(--fg)}
-.result{border:1px solid var(--line);border-radius:14px;background:var(--bg);padding:16px;display:grid;gap:14px}
-.result-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
-.result-label{font:500 13px var(--body);color:var(--muted)}
-.result-build{font:700 22px var(--display);margin-top:4px}
-.badge{font:600 13px var(--body);padding:6px 11px;border-radius:999px;background:rgba(95,211,154,.12);color:var(--ok);white-space:nowrap}
-.feat{list-style:none;margin:0;padding:0;display:grid;gap:7px;font-size:14px}
-.feat li{display:flex;gap:10px;align-items:flex-start}
-.feat li::before{content:"";flex:none;width:6px;height:6px;margin-top:8px;border-radius:2px;background:var(--accent)}
-.meter{display:grid;gap:6px}
-.meter-row{display:flex;justify-content:space-between;font:500 12px var(--mono);color:var(--muted)}
-.meter-row b{color:var(--fg);font-weight:500}
-.meter-track{height:6px;border-radius:99px;background:var(--line);overflow:hidden}
-.meter-fill{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--accent),var(--accent-2));transition:width .6s cubic-bezier(.2,.8,.2,1)}
-.demo-foot{font-size:12.5px;color:var(--muted)}
-.demo-foot a{color:var(--accent-text)}
+/* marquee */
+.marquee{border-block:1px solid var(--line);overflow:hidden;padding:18px 0;margin-top:90px;background:#fff}
+.marquee .track{display:flex;gap:44px;width:max-content;animation:mq 40s linear infinite;font:600 clamp(18px,2vw,24px) var(--display);letter-spacing:-.02em;white-space:nowrap}
+.marquee .track span::after{content:"✦";color:var(--accent);margin-left:44px}
+@keyframes mq{to{transform:translateX(-50%)}}
 
-/* marquee band */
-.band{border-block:1px solid var(--line);background:var(--bg-2);overflow:hidden}
-.band-track{display:flex;gap:48px;padding-block:20px;width:max-content;animation:slide 38s linear infinite;font:600 15px var(--display);color:var(--muted);white-space:nowrap}
-.band-track span{display:inline-flex;align-items:center;gap:48px}
-.band-track span::after{content:"✦";color:var(--accent);font-size:12px}
-@keyframes slide{to{transform:translateX(-50%)}}
+/* statement */
+.statement{padding:22vh 0;text-align:center;position:relative}
+.statement .caps{color:var(--muted)}
+.statement p{font:500 clamp(28px,4vw,58px)/1.22 var(--display);letter-spacing:-.035em;max-width:20em;margin:28px auto 0}
+.statement .w{display:inline-block;will-change:transform,opacity}
+.statement strong{font-weight:800;color:var(--accent)}
 
-/* bento */
-.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
-.tile{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:28px;display:grid;gap:14px;align-content:start;overflow:hidden;transition:border-color .25s,transform .25s;min-width:0}
-.tile:hover{border-color:rgba(255,122,47,.45);transform:translateY(-3px)}
-.tile .ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(255,122,47,.12);color:var(--accent-text)}
-.tile .ico svg{width:22px;height:22px}
-.tile h3{font-size:24px}
-.tile p{color:var(--muted)}
-.tile .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
-.tile .tags span{font:500 11.5px var(--mono);color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:4px 8px}
-.t-a{grid-column:span 4}.t-b{grid-column:span 2}.t-c{grid-column:span 3}.t-d{grid-column:span 3}
-.t-a::after{content:"";position:absolute;right:-60px;bottom:-60px;width:260px;height:260px;background:radial-gradient(circle,rgba(255,122,47,.18),transparent 65%)}
-.kit{grid-column:span 6;background:var(--bg-2);display:grid;grid-template-columns:repeat(4,1fr);gap:0;padding:0}
-.kit div{padding:24px;border-right:1px solid var(--line);display:grid;gap:6px}
-.kit div:last-child{border-right:0}
-.kit b{font:600 16px var(--display)}
-.kit small{color:var(--muted);font-size:14px}
-.kit .eyebrow{font-size:13px}
-@media (max-width:900px){.t-a,.t-b,.t-c,.t-d{grid-column:span 6}.kit{grid-template-columns:1fr 1fr}.kit div:nth-child(2){border-right:0}.kit div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
-@media (max-width:520px){.kit{grid-template-columns:1fr}.kit div{border-right:0;border-bottom:1px solid var(--line)}.kit div:last-child{border-bottom:0}}
+/* stacked work panels */
+.work-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;padding-bottom:40px}
+.h2{font:800 clamp(38px,5.6vw,84px)/.98 var(--display);letter-spacing:-.045em;margin:14px 0 0}
+.stack{position:relative}
+.panel{position:sticky;top:0;height:100vh;min-height:620px;overflow:hidden;display:flex;align-items:center;color:#fff;transform-origin:50% 0}
+.panel .bgimg{position:absolute;inset:0;background:var(--tint,#1a1714)}
+.panel .inner{position:relative;z-index:2;width:100%;display:grid;grid-template-columns:1fr 1.25fr;gap:5vw;align-items:center;padding:0 var(--pad);max-width:1440px;margin:0 auto}
+.panel .num{font:600 13px var(--body);letter-spacing:.22em;opacity:.7}
+.panel h3{font:800 clamp(40px,6.2vw,96px)/.92 var(--display);letter-spacing:-.05em;margin:16px 0 18px;text-transform:uppercase}
+.panel p{font-size:18px;opacity:.85;max-width:24em;margin:0}
+.panel .tag{display:inline-block;margin-top:24px;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:8px 14px;font-size:13px}
+.panel .shot{border-radius:14px;overflow:hidden;box-shadow:0 50px 100px -30px rgba(0,0,0,.6);border:1px solid rgba(255,255,255,.12);transform:rotate(-2deg);transition:transform .8s var(--ease)}
+.panel:hover .shot{transform:rotate(0) scale(1.01)}
+.panel .shot .bar{height:28px;background:#f2efea;display:flex;gap:6px;align-items:center;padding:0 12px}
+.panel .shot .bar i{width:9px;height:9px;border-radius:50%;background:#d6cfc6}
+.panel .shot img{width:100%}
+.panel .shade{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none;z-index:3}
+.work-foot{padding:70px 0 0;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.disclaimer{font-size:13px;color:var(--muted);max-width:40em}
 
-/* sample work */
-.work-top{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:32px}
-.work-top .sec-head{margin-bottom:0}
-.work-nav{display:flex;gap:10px}
-.work-nav button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--fg);display:grid;place-items:center;cursor:pointer;transition:border-color .2s,opacity .2s}
-.work-nav button:hover{border-color:var(--muted)}
-.work-nav button:disabled{opacity:.35;cursor:default}
-.work-nav svg{width:18px;height:18px}
-.work{display:grid;grid-auto-flow:column;grid-auto-columns:min(560px,82%);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:max(20px,calc((100vw - var(--wrap))/2 + 20px));padding:4px max(20px,calc((100vw - var(--wrap))/2 + 20px)) 18px;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
-.shot{display:grid;gap:12px;margin:0;align-content:start;scroll-snap-align:start;min-width:0}
-.shot .frame{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--surface);box-shadow:0 20px 40px -30px rgba(26,23,20,.35);transition:transform .25s}
-.shot:hover .frame{transform:translateY(-3px)}
-.shot .bar{display:flex;gap:6px;padding:10px 12px;border-bottom:1px solid var(--line);background:var(--bg)}
-.shot .bar i{width:9px;height:9px;border-radius:50%;background:var(--line)}
-.shot img{display:block;width:100%;height:auto;aspect-ratio:16/10}
-.shot figcaption{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
-.shot figcaption b{font:600 16px var(--display)}
-.shot figcaption span{font-size:14px;color:var(--muted)}
-.work-note{margin-top:14px;font-size:14px;color:var(--muted)}
-@media (prefers-reduced-motion:reduce){.shot .frame{transition:none}.shot:hover .frame{transform:none}}
-@media (max-width:600px){.work-nav{display:none}}
+/* scroll story */
+.story{position:relative;height:420vh;background:var(--bg-2);margin-top:120px}
+.story .sticky{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;align-items:center}
+.story .grid{display:grid;grid-template-columns:auto 1fr 1.15fr;gap:4vw;align-items:center;width:100%;max-width:1440px;margin:0 auto;padding:0 var(--pad)}
+.prog{display:flex;flex-direction:column;gap:10px;align-self:center}
+.prog i{display:block;width:3px;height:44px;border-radius:3px;background:rgba(26,23,20,.12);position:relative;overflow:hidden}
+.prog i b{position:absolute;left:0;top:0;width:100%;height:0;background:var(--accent)}
+.stepnum{font:600 13px var(--body);letter-spacing:.22em;color:var(--accent-text)}
+.steptitle{font:800 clamp(40px,5.4vw,84px)/.95 var(--display);letter-spacing:-.05em;margin:14px 0 20px;min-height:2em;text-transform:uppercase}
+.steptitle .ch2{display:inline-block;transition:transform .7s var(--ease),opacity .5s ease,filter .5s ease}
+.steptitle .ch2.out{opacity:0;filter:blur(4px)}
+.stepcopy{font-size:19px;color:var(--muted);max-width:26em;min-height:6em;transition:opacity .4s ease}
+.stepcopy.hide{opacity:0}
+.story .when{margin-top:18px;display:inline-flex;gap:8px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 15px;font-size:14px}
+.browser{background:#fff;border-radius:16px;box-shadow:0 40px 90px -30px rgba(26,23,20,.35);overflow:hidden;border:1px solid var(--line);position:relative}
+.browser .bar{height:34px;background:#f2efea;display:flex;align-items:center;gap:7px;padding:0 14px}
+.browser .bar i{width:10px;height:10px;border-radius:50%;background:#d6cfc6}
+.browser .bar span{margin-left:14px;font-size:12px;color:var(--muted);background:#fff;border-radius:6px;padding:3px 12px}
+.canvas{position:relative;aspect-ratio:16/10.4;overflow:hidden}
+.stage{position:absolute;inset:0;opacity:0;transition:opacity .7s ease,transform .9s var(--ease);transform:scale(.98)}
+.stage.on{opacity:1;transform:none}
+/* stage 1: research */
+.s1{padding:7%;display:grid;grid-template-columns:1fr 1fr;gap:5%;background:#fff}
+.note{border:1.5px dashed #cfc6bb;border-radius:12px;padding:16px;font-size:14px;color:var(--muted)}
+.note b{display:block;color:var(--fg);font:700 15px var(--display);margin-bottom:6px}
+.note .pill{display:inline-block;background:var(--bg-2);border-radius:999px;padding:3px 10px;margin:4px 4px 0 0;font-size:12px}
+/* stage 2: build (wireframe -> design) */
+.s2{background:#fff;padding:5%}
+.wf{position:absolute;inset:5%;display:grid;grid-template-rows:auto 1fr auto;gap:14px}
+.wf .nav,.wf .hero2,.wf .cards div{border:1.5px solid #e2dbd2;border-radius:10px;background:#faf7f3;position:relative;overflow:hidden}
+.wf .nav{height:34px}
+.wf .hero2{display:grid;grid-template-columns:1.2fr 1fr}
+.wf .hero2 .txt{padding:8%}
+.wf .ln{height:14px;border-radius:6px;background:#e9e2d9;margin:10px 0}
+.wf .ln.b{height:30px;width:90%}.wf .ln.s{width:60%}
+.wf .btnx{width:40%;height:30px;border-radius:999px;background:#e9e2d9;margin-top:16px}
+.wf .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;height:70px}
+.wf .paint{position:absolute;inset:0;background-size:cover;background-position:center;clip-path:inset(0 100% 0 0);transition:clip-path 1.2s var(--ease)}
+.s2.on .wf .paint{clip-path:inset(0 0 0 0);transition-delay:.5s}
+/* stage 3: video call */
+.s3{background:#141210;display:grid;grid-template-columns:1fr 26%;gap:10px;padding:10px}
+.s3 .share{border-radius:10px;overflow:hidden;position:relative;background-size:cover;background-position:top center}
+.s3 .share::after{content:"Shane is presenting";position:absolute;left:10px;top:10px;background:rgba(0,0,0,.6);color:#fff;font-size:11px;border-radius:6px;padding:4px 8px}
+.s3 .tiles{display:grid;grid-template-rows:repeat(3,1fr);gap:10px}
+.s3 .tile{border-radius:10px;background:#2a2622;display:grid;place-items:center;color:#f7f2ec;font:700 22px var(--display);position:relative}
+.s3 .tile small{position:absolute;left:8px;bottom:6px;font:500 10px var(--body);opacity:.7}
+.s3 .tile.talk{outline:2px solid var(--accent)}
+.s3 .timer{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);background:#fff;border-radius:999px;padding:6px 14px;font-size:12px;font-weight:600}
+/* stage 4: live */
+.s4{background-size:cover;background-position:top center}
+.s4 .live{position:absolute;right:16px;top:16px;background:#fff;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:600;display:flex;gap:8px;align-items:center;box-shadow:0 10px 30px -10px rgba(0,0,0,.4)}
+.s4 .paid{position:absolute;left:16px;bottom:16px;background:var(--fg);color:#fff;border-radius:12px;padding:12px 16px;font-size:13px;box-shadow:0 10px 30px -10px rgba(0,0,0,.4);transform:translateY(20px);opacity:0;transition:all .8s var(--ease) .4s}
+.s4.on .paid{transform:none;opacity:1}
+.s4 .paid b{display:block;font:700 15px var(--display)}
 
-/* audience */
-.aud{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.aud-card{border:1px solid var(--line);border-radius:18px;padding:28px;background:linear-gradient(180deg,var(--surface),transparent);display:grid;gap:14px;align-content:start}
-.aud-card .who{font:600 14px var(--body);color:var(--accent-text)}
-.aud-card h3{font-size:21px;line-height:1.25}
-.aud-card p{color:var(--muted);font-size:15px}
-@media (max-width:900px){.aud{grid-template-columns:1fr}}
+/* pricing bento */
+.pricing{padding-top:150px;padding-bottom:40px}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);gap:14px;margin-top:50px}
+.tile{border-radius:22px;padding:30px;position:relative;overflow:hidden;min-height:300px;display:flex;flex-direction:column;transition:background .35s cubic-bezier(.4,0,.2,1),color .35s cubic-bezier(.4,0,.2,1),transform .35s var(--ease)}
+.tile:hover{transform:translateY(-4px)}
+.tile .label{font:600 12px/1 var(--body);letter-spacing:.2em;text-transform:uppercase;opacity:.75}
+.tile h3{font:800 clamp(30px,3vw,44px)/1 var(--display);letter-spacing:-.04em;margin:14px 0 4px}
+.tile .price{font:800 clamp(52px,6vw,88px)/1 var(--display);letter-spacing:-.05em;margin-top:auto;padding-top:24px}
+.tile .price small{font:600 18px var(--body);letter-spacing:0;opacity:.7}
+.tile ul{list-style:none;padding:0;margin:16px 0 0;font-size:15px}
+.tile li{padding:7px 0;border-top:1px solid currentColor;border-color:rgba(0,0,0,.08)}
+.t-sig{grid-column:span 5;background:var(--accent);color:#fff}
+.t-sig li{border-color:rgba(255,255,255,.25)}
+.t-sig:hover{background:#fff;color:var(--fg);box-shadow:inset 0 0 0 2px var(--accent)}
+.t-sig:hover li{border-color:rgba(0,0,0,.08)}
+.t-pro{grid-column:span 7;background:var(--fg);color:#f7f2ec}
+.t-pro li{border-color:rgba(247,242,236,.15)}
+.t-pro:hover{background:#2c2620}
+.t-pro .price{color:var(--accent)}
+.t-add{grid-column:span 7;background:#dfe9e1;color:#1d3a2a;min-height:240px}
+.t-add:hover{background:#1d3a2a;color:#dfe9e1}
+.t-care{grid-column:span 12;background:var(--bg-2);color:var(--fg);min-height:200px}
+.t-care:hover{background:var(--fg);color:#f7f2ec}
+.tile .shape{position:absolute;right:-30px;top:-30px;width:180px;height:180px;opacity:.16;pointer-events:none;transition:transform .8s var(--ease)}
+.tile:hover .shape{transform:rotate(18deg) scale(1.1)}
+.tile .mini{font-size:14px;opacity:.8;margin:0}
+.rec{position:absolute;right:24px;top:24px;background:var(--accent);color:#fff;border-radius:999px;padding:6px 12px;font-size:12px;font-weight:600}
+.price-note{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:22px;font-size:14px;color:var(--muted)}
+.price-note a{color:var(--fg)}
 
-/* process accordion */
-.proc{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
-.proc-side{position:sticky;top:110px;display:grid;gap:20px}
-.proc-side .sec-head{margin:0}
-.clock{border:1px solid var(--line);border-radius:16px;padding:20px;background:var(--surface);display:grid;gap:12px}
-.clock-row{display:flex;justify-content:space-between;gap:12px;font-size:14px}
-.clock-row span{color:var(--muted)}
-.clock-row b{font:500 14px var(--mono);font-variant-numeric:tabular-nums;color:var(--fg)}
-.clock-row b.hl{color:var(--accent-text)}
-.acc{display:grid;gap:12px}
-.step{border:1px solid var(--line);border-radius:16px;background:var(--surface);overflow:hidden;transition:border-color .2s}
-.step.open{border-color:rgba(255,122,47,.5)}
-.step button{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:auto 1fr auto auto;gap:16px;align-items:center;padding:20px 22px;cursor:pointer}
-.step button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;border-radius:16px}
-.step .n{font:500 13px var(--mono);color:var(--accent-text);width:28px}
-.step h3{font-size:18px;letter-spacing:-.01em}
-.step .dur{font:500 12px var(--mono);color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:5px 10px;white-space:nowrap}
-.step .chev{width:18px;height:18px;color:var(--muted);transition:transform .25s}
-.step.open .chev{transform:rotate(180deg)}
-.step .panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}
-.step.open .panel{grid-template-rows:1fr}
-.panel>div{overflow:hidden}
-.panel-in{padding:0 22px 22px 66px;display:grid;gap:14px;color:var(--muted)}
-.panel-in ul{margin:0;padding-left:18px;display:grid;gap:6px}
-@media (max-width:900px){.proc{grid-template-columns:1fr}.proc-side{position:static}}
-@media (max-width:560px){.step button{grid-template-columns:auto 1fr auto;gap:12px}.step .dur{grid-column:2;grid-row:2;justify-self:start}.panel-in{padding-left:22px}}
+/* who */
+.who{padding-top:130px;padding-bottom:40px}
+.who-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:50px;border-top:1px solid var(--fg)}
+.who-card{padding:34px 30px 34px 0;border-right:1px solid var(--line)}
+.who-card+.who-card{padding-left:30px}
+.who-card:last-child{border-right:0}
+.who-card .n{font:600 13px var(--body);letter-spacing:.2em;color:var(--accent-text)}
+.who-card h3{font:700 26px/1.15 var(--display);letter-spacing:-.03em;margin:14px 0 10px}
+.who-card p{margin:0;color:var(--muted)}
 
-/* engagement */
-.toggle{display:inline-flex;padding:4px;border:1px solid var(--line);border-radius:999px;background:var(--bg-2);margin-bottom:28px}
-.toggle button{all:unset;cursor:pointer;padding:9px 18px;border-radius:999px;font:500 14px var(--body);color:var(--muted);transition:all .2s}
-.toggle button[aria-selected="true"]{background:var(--fg);color:var(--bg)}
-.toggle button:focus-visible{outline:2px solid var(--accent)}
-.plans{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.plan{border:1px solid var(--line);border-radius:20px;padding:32px;background:var(--surface);display:grid;gap:18px;align-content:start;transition:opacity .3s,border-color .3s}
-.plan.feature{border-color:rgba(255,122,47,.55);background:linear-gradient(160deg,rgba(255,122,47,.10),var(--surface) 55%)}
-.plan.dim{opacity:.5}
-.plan .tier{display:flex;justify-content:space-between;align-items:center;gap:10px}
-.plan .tier span{font:600 14px var(--body);color:var(--accent-text)}
-.plan h3{font-size:28px}
-.plan .when{font:500 14px var(--mono);color:var(--muted)}
-.plan .feat{font-size:15px}
-.note{margin-top:20px;font-size:14px;color:var(--muted);max-width:70ch}
-@media (max-width:800px){.plans{grid-template-columns:1fr}}
+/* also build */
+.also{margin-top:110px;border-radius:26px;background:var(--fg);color:#f7f2ec;padding:48px;display:grid;grid-template-columns:1fr 1.4fr;gap:40px;align-items:center}
+.also h3{font:800 clamp(30px,3.4vw,48px)/1 var(--display);letter-spacing:-.04em;margin:12px 0 0}
+.also .items{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.also .item{border:1px solid rgba(247,242,236,.15);border-radius:16px;padding:20px;transition:border-color .2s ease,background .2s ease}
+.also .item:hover{border-color:var(--accent);background:rgba(255,122,47,.06)}
+.also .item b{display:block;font:700 18px var(--display);margin-bottom:6px}
+.also .item span{font-size:14px;opacity:.7}
+.also .cta{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;border-top:1px solid rgba(247,242,236,.15);padding-top:24px;font-size:15px;opacity:.9}
+.also .cta a{color:var(--accent);font-weight:600;text-decoration:none}
 
 /* faq */
-.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
-.faq details{border-bottom:1px solid var(--line)}
-.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:22px 0;font:600 17px var(--display)}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";color:var(--accent-text);font:400 24px/1 var(--body);transition:transform .2s}
-.faq details[open] summary::after{transform:rotate(45deg)}
-.faq details p{padding:0 0 22px;color:var(--muted);max-width:62ch}
-@media (max-width:900px){.faq{grid-template-columns:1fr;gap:12px}}
+.faq{padding-top:130px;padding-bottom:40px;display:grid;grid-template-columns:1fr 1.6fr;gap:6vw}
+details{border-top:1px solid var(--line)}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:24px 0;font:600 clamp(18px,1.6vw,21px)/1.3 var(--display);letter-spacing:-.02em}
+summary::-webkit-details-marker{display:none}
+summary .pm{flex:none;width:30px;height:30px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:transform .35s var(--ease),background .2s ease}
+details[open] summary .pm{transform:rotate(45deg);background:var(--accent);border-color:var(--accent);color:#fff}
+details p{margin:0 0 24px;color:var(--muted);max-width:40em}
 
-/* cta */
-.cta{position:relative;border:1px solid var(--line);border-radius:28px;overflow:hidden;background:radial-gradient(ellipse at 80% 50%,rgba(255,122,47,.18),transparent 60%),var(--bg-2);display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:20px}
-.cta-copy{padding:clamp(32px,5vw,64px);display:grid;gap:22px}
-.cta h2{font-size:clamp(32px,4.6vw,54px)}
-.cta p{color:var(--muted);font-size:18px;max-width:46ch}
-.cta-meta{display:flex;flex-wrap:wrap;gap:8px 20px;font:500 13px var(--mono);color:var(--muted)}
-.cta-meta span::before{content:"✓ ";color:var(--ok)}
-.globe-wrap{position:relative;aspect-ratio:1;max-width:100%;width:100%}
-#globe{width:100%;height:100%;display:block}
-@media (max-width:860px){.cta{grid-template-columns:1fr}.globe-wrap{max-width:360px;justify-self:center;margin-top:-20px;margin-bottom:-40px}}
+/* final cta */
+.final{padding:22vh 0 18vh;text-align:center;border-top:1px solid var(--line);margin-top:120px}
+.final a{text-decoration:none;display:inline-block}
+.final .big{display:block;font:800 clamp(64px,13vw,210px)/.86 var(--display);letter-spacing:-.06em;margin:20px 0;transition:color .3s ease,letter-spacing .5s var(--ease)}
+.final a:hover .big{color:var(--accent);letter-spacing:-.045em}
+.final .sub{color:var(--muted);font-size:18px;max-width:30em;margin:26px auto 34px}
+.final .trust{justify-content:center}
 
-footer{border-top:1px solid var(--line);margin-top:clamp(72px,10vw,120px)}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;padding-block:32px;font-size:14px;color:var(--muted)}
-footer nav{display:flex;flex-wrap:wrap;gap:20px}
+footer{border-top:1px solid var(--line);padding:30px 0 40px;font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;max-width:none}
+footer nav{display:flex;gap:22px;flex-wrap:wrap}
 footer a{text-decoration:none}
 footer a:hover{color:var(--fg)}
 
-/* lead form dialog */
-.lead{width:min(520px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto;padding:0;border:1px solid var(--line);border-radius:20px;background:var(--surface);color:var(--fg);box-shadow:0 30px 70px -24px rgba(26,23,20,.3)}
-.lead::backdrop{background:rgba(26,23,20,.45);backdrop-filter:blur(4px)}
-.lead form{display:grid;gap:18px;padding:28px}
-.lead-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
-.lead h2{font-size:26px}
-.lead-sub{color:var(--muted);font-size:15px;margin-top:6px}
-.lead-x{all:unset;cursor:pointer;width:44px;height:44px;margin:-10px -10px 0 0;display:grid;place-items:center;border-radius:10px;color:var(--muted);flex:none}
-.lead-x:hover{color:var(--fg);background:var(--bg-2)}
-.lead-x svg{width:20px;height:20px}
-.field{display:grid;gap:7px}
-.field label{font:500 13px var(--body);color:var(--fg)}
-.field label small{color:var(--muted);font-weight:400}
-.field input,.field textarea{font:400 15px var(--body);color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:13px 14px;min-height:48px;width:100%;box-sizing:border-box}
-.field textarea{min-height:110px;resize:vertical}
-.field input:focus,.field textarea:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
-.field [aria-invalid="true"]{border-color:var(--accent)}
-.lead .btn{justify-content:center;width:100%}
-.lead-note{font-size:13px;color:var(--muted);text-align:center}
-.lead-done{display:none;padding:36px 28px;text-align:center;gap:14px}
-.lead.sent form{display:none}
-.lead.sent .lead-done{display:grid}
-.lead-done h2{font-size:24px}
-.lead-done p{color:var(--muted)}
-.lead-done a{color:var(--accent-text)}
+/* reveals */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform 1s var(--ease)}
+.rv.in{opacity:1;transform:none}
 
-/* reveal: visible at rest, gentle lift when JS runs */
-.rv{transition:transform .7s cubic-bezier(.2,.8,.2,1),opacity .7s}
-.js .rv.pre{transform:translateY(18px);opacity:.001}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv.pre{transform:none;opacity:1}}
+/* cursor */
+.cursor{position:fixed;left:0;top:0;width:12px;height:12px;border-radius:50%;background:var(--accent);pointer-events:none;z-index:100;transform:translate(-50%,-50%);transition:width .25s var(--ease),height .25s var(--ease),background .25s ease,opacity .2s ease;mix-blend-mode:multiply;opacity:0}
+.cursor.big{width:54px;height:54px;background:rgba(255,122,47,.25)}
+@media (hover:none),(pointer:coarse){.cursor{display:none}}
+
+/* responsive */
+@media (max-width:980px){
+  .tagline{display:none}
+  .hero-grid{grid-template-columns:1fr;gap:60px}
+  .phone{right:-6px;width:28%}
+  .badge-float{left:-6px}
+  .panel .inner{grid-template-columns:1fr;gap:30px;padding-top:40px}
+  .panel .shot{transform:none}
+  .story .grid{grid-template-columns:1fr;gap:18px;align-content:center}
+  .prog{flex-direction:row;position:absolute;top:84px;left:var(--pad)}
+  .prog i{width:44px;height:3px}
+  .steptitle{min-height:0;margin:8px 0 10px;font-size:clamp(32px,9vw,48px)}
+  .stepcopy{min-height:4.6em;font-size:16px}
+  .story .when{display:none}
+  .bento .tile{grid-column:span 12}
+  .who-grid{grid-template-columns:1fr}
+  .who-card,.who-card+.who-card{padding:26px 0;border-right:0;border-bottom:1px solid var(--line)}
+  .also{grid-template-columns:1fr;padding:32px 24px}
+  .also .items{grid-template-columns:1fr}
+  .faq{grid-template-columns:1fr}
+  .menu .mbody{grid-template-columns:1fr;gap:40px;align-content:center}
+  .menu .vline{display:none}
+}
+@media (max-width:560px){
+  .hide-sm{display:none}
+  header.top .hright .btn{display:none}
+  .hero{padding-top:118px}
+  .s1{grid-template-columns:1fr;gap:10px;padding:5%}
+  .s1 .note:nth-child(n+3){display:none}
+  .note{padding:10px;font-size:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .ch,.fade-up,.rv{opacity:1!important;transform:none!important;filter:none!important}
+}
 </style>
 </head>
 <body>
+<div class="cursor" aria-hidden="true"></div>
 
-<div class="strip">
+<header class="top" id="top">
   <div class="wrap">
-    <span>Book an intro call today → see your test model by <b id="ready-by">Friday, Nov 13</b></span>
-    <a href="#" data-calendly target="_blank" rel="noopener">Pick a time</a>
-  </div>
-</div>
-
-<header class="nav" id="nav">
-  <div class="wrap">
-    <a class="logo" href="#top"><svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true"><polygon points="0,0 64,0 64,36 100,36 100,100 0,100" fill="#ff7a2f"/><rect x="74" y="0" width="26" height="26" fill="#1a0d04"/></svg>Clearwork Studio</a>
-    <nav class="nav-links" aria-label="Sections">
-      <a href="#build">What I build</a>
-      <a href="#work">Work</a>
-      <a href="#who">Who it's for</a>
-      <a href="#process">How it works</a>
-      <a href="#engage">Working together</a>
-      <a href="#faq">FAQ</a>
-    </nav>
-    <a class="btn btn-primary" href="#" data-calendly target="_blank" rel="noopener">Schedule a call</a>
-    <button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
-  </div>
-  <div class="mobile-menu" id="mobile-menu">
-    <div class="wrap">
-      <a href="#build">What I build</a>
-      <a href="#work">Work</a>
-      <a href="#who">Who it's for</a>
-      <a href="#process">How it works</a>
-      <a href="#engage">Working together</a>
-      <a href="#faq">FAQ</a>
-      <a class="btn btn-primary" href="#" data-calendly target="_blank" rel="noopener">Schedule a free 30-min call</a>
+    <a class="logo" href="#top" aria-label="Clearwork Studio home"><svg viewBox="0 0 100 100" aria-hidden="true"><polygon points="0,0 64,0 64,36 100,36 100,100 0,100" fill="#ff7a2f"/><rect x="74" y="0" width="26" height="26" fill="#1a0d04"/></svg>Clearwork Studio</a>
+    <span class="tagline caps">We build your site first · You pay if you love it</span>
+    <div class="hright">
+      <a class="btn btn-dark btn-sm" href="#" data-book>Get your free preview</a>
+      <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span></button>
     </div>
   </div>
 </header>
 
-<main id="top">
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
-        <div class="pill"><span>Now booking</span>Free 30-minute intro calls</div>
-        <h1>Websites built <em>for your business</em>, not a template.</h1>
-        <p class="lede">Custom websites designed and built from the ground up around how your business actually runs. Secure by default, registered in your name, and supported for as long as you need. When you're ready for more, I build platforms, CRMs and apps too.</p>
-        <div class="hero-ctas">
-          <button type="button" class="btn btn-primary" id="open-lead" aria-haspopup="dialog">Schedule a call
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-          <a class="btn btn-ghost" href="#process">See how it works</a>
-        </div>
-        <div class="pillars"><span><i>✓</i>Registered in your name</span><span><i>✓</i>Secure by default</span><span><i>✓</i>Changes within 2 business days</span></div>
-      </div>
+<nav class="menu" id="menu" aria-label="Menu" aria-hidden="true">
+  <div class="mhead">
+    <a class="logo" href="#top" style="color:#f7f2ec"><svg viewBox="0 0 100 100" aria-hidden="true"><polygon points="0,0 64,0 64,36 100,36 100,100 0,100" fill="#ff7a2f"/><rect x="74" y="0" width="26" height="26" fill="#f7f2ec"/></svg>Clearwork Studio</a>
+    <button class="close" aria-label="Close menu">×</button>
+  </div>
+  <div class="mbody">
+    <div class="mlinks">
+      <a href="#work">Work</a>
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a href="/templates/">Templates</a>
+    </div>
+    <div class="vline"></div>
+    <a class="mcta" href="#" data-book>
+      <span class="caps" style="opacity:.6">Start with a</span>
+      <span class="big">FREE<br>PREVIEW</span>
+      <span class="caps" style="opacity:.6">No payment needed</span>
+    </a>
+  </div>
+  <div class="mfoot">
+    <span>Boston, MA · <a href="mailto:clearworkstudiollc@gmail.com">clearworkstudiollc@gmail.com</a></span>
+    <a href="/terms/">Terms</a>
+  </div>
+</nav>
 
-      <div class="demo rv" aria-label="What's holding your business back?">
-        <div class="demo-body">
-          <div class="demo-q">What's holding your business back?<small>Tap everything that applies.</small></div>
-          <div class="chips" id="chips"></div>
-          <div class="result" aria-live="polite">
-            <div class="result-top">
-              <div><div class="result-label">What I'd build</div><div class="result-build" id="r-build">Website</div></div>
-              <div class="badge" id="r-time">First look in 2–3 days</div>
+<main>
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow fade-up"><span class="dot"></span>Now booking free previews<span class="hide-sm"> · <span data-ready></span></span></span>
+    <h1 class="split" aria-label="We build your site first. You pay if you love it.">
+      <span class="line" data-split>We build your site first.</span>
+      <span class="line" data-split>You pay if you</span>
+      <span class="line o" data-split>love it.</span>
+    </h1>
+    <div class="hero-grid">
+      <div class="fade-up" style="transition-delay:.5s">
+        <p class="lede">Clearwork Studio builds clean, modern websites for small businesses. We design a preview of your new site before you spend a cent, walk you through it on a 15-minute call, and launch it if you love it.</p>
+        <div class="ctas">
+          <a class="btn btn-primary" href="#" data-book>See your free preview <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+          <a class="btn btn-line" href="#pricing">See pricing</a>
+        </div>
+        <div class="trust"><span>Sites from $499</span><span>You own your site & domain</span><span>No contracts</span></div>
+      </div>
+      <div class="device fade-up" style="transition-delay:.7s" aria-hidden="true">
+        <div class="laptop"><div class="screen" data-rotate>
+          <img src="/work/thistlewood.jpg" alt="" class="on"><img src="/work/corbel.jpg" alt=""><img src="/work/brightfield.jpg" alt=""><img src="/work/northgable.jpg" alt="">
+        </div></div>
+        <div class="phone"><div class="screen" data-rotate>
+          <img src="/work/m-thistlewood.jpg" alt="" class="on"><img src="/work/m-corbel.jpg" alt=""><img src="/work/m-brightfield.jpg" alt=""><img src="/work/m-northgable.jpg" alt="">
+        </div></div>
+        <div class="badge-float"><span class="muted">Preview ready</span><b>In 2–3 days</b></div>
+      </div>
+    </div>
+  </div>
+  <div class="marquee" aria-hidden="true"><div class="track">
+    <span>Get found on Google</span><span>Tap to call</span><span>Looks great on phones</span><span>Contact forms to your inbox</span><span>Built for local search</span><span>Fast & secure</span><span>Yours to own</span>
+    <span>Get found on Google</span><span>Tap to call</span><span>Looks great on phones</span><span>Contact forms to your inbox</span><span>Built for local search</span><span>Fast & secure</span><span>Yours to own</span>
+  </div></div>
+</section>
+
+<!-- STATEMENT -->
+<section class="statement" id="statement">
+  <div class="wrap">
+    <span class="caps">Why it matters</span>
+    <p data-scatter>Most customers look you up before they ever call. We make sure your business <strong>looks</strong> as good as your work, <strong>loads</strong> fast on any phone, and <strong>turns</strong> visitors into customers.</p>
+  </div>
+</section>
+
+<!-- WORK -->
+<section id="work">
+  <div class="wrap work-head">
+    <div class="rv"><span class="caps muted">Sample work</span><h2 class="h2">Sites that feel<br>custom-built.</h2></div>
+    <p class="rv muted" style="max-width:26em;margin:0">Every site starts from your business, your photos and your services. Here are a few sample designs for local trades.</p>
+  </div>
+  <div class="stack">
+    <article class="panel" style="--tint:#2f3a2c"><div class="bgimg"></div><div class="inner">
+      <div><span class="num">01 / 05</span><h3>Thistlewood</h3><p>A bright, photo-led site for a home remodeler, with a free quote button on every page.</p><span class="tag">Home remodeling</span></div>
+      <div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="/work/thistlewood.jpg" alt="Sample website for Thistlewood Remodeling" loading="lazy"></div>
+    </div><div class="shade"></div></article>
+    <article class="panel" style="--tint:#3a2a22"><div class="bgimg"></div><div class="inner">
+      <div><span class="num">02 / 05</span><h3>Corbel Homes</h3><p>A refined site for a custom home builder that leads with the finished work.</p><span class="tag">Custom home building</span></div>
+      <div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="/work/corbel.jpg" alt="Sample website for Corbel Custom Homes" loading="lazy"></div>
+    </div><div class="shade"></div></article>
+    <article class="panel" style="--tint:#123a3a"><div class="bgimg"></div><div class="inner">
+      <div><span class="num">03 / 05</span><h3>Brightfield</h3><p>A deep teal site for a solar installer, built around one clear quote button.</p><span class="tag">Solar installation</span></div>
+      <div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="/work/brightfield.jpg" alt="Sample website for Brightfield Solar" loading="lazy"></div>
+    </div><div class="shade"></div></article>
+    <article class="panel" style="--tint:#1f2933"><div class="bgimg"></div><div class="inner">
+      <div><span class="num">04 / 05</span><h3>Northgable</h3><p>A bold, confident site for a roofer, with free inspections front and center.</p><span class="tag">Roofing & repairs</span></div>
+      <div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="/work/northgable.jpg" alt="Sample website for Northgable Roofing" loading="lazy"></div>
+    </div><div class="shade"></div></article>
+    <article class="panel" style="--tint:#1a1714"><div class="bgimg"></div><div class="inner">
+      <div><span class="num">05 / 05</span><h3>Hartwell</h3><p>A dark, warm site for a kitchen and bath remodeler that lets the photos do the selling.</p><span class="tag">Kitchen & bath remodeling</span></div>
+      <div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="/work/hartwell.jpg" alt="Sample website for Hartwell Renovations" loading="lazy"></div>
+    </div><div class="shade"></div></article>
+  </div>
+  <div class="wrap work-foot">
+    <p class="disclaimer">Sample designs for illustration. The businesses shown are fictional, and the photos are AI-generated or stock.</p>
+    <a class="btn btn-line" href="/templates/">Browse templates by industry <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+  </div>
+</section>
+
+<!-- HOW IT WORKS: scroll story -->
+<section class="story" id="how" aria-label="How it works">
+  <div class="sticky">
+    <div class="grid">
+      <div class="prog" aria-hidden="true"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div>
+      <div>
+        <span class="caps muted">How it works</span><br><br>
+        <span class="stepnum" data-stepnum>STEP 01</span>
+        <h2 class="steptitle" data-steptitle>We do the homework</h2>
+        <p class="stepcopy" data-stepcopy>We look at your business the way a customer would: your services, your reviews, your photos and what your competitors are doing.</p>
+        <span class="when">📅 Book today → preview call as soon as <b data-previewdate></b></span>
+      </div>
+      <div class="browser" aria-hidden="true">
+        <div class="bar"><i></i><i></i><i></i><span data-url>research · your-business</span></div>
+        <div class="canvas">
+          <div class="stage s1 on">
+            <div class="note"><b>Your services</b>Installs · Repairs · Maintenance<br><span class="pill">Most requested</span><span class="pill">Seasonal</span></div>
+            <div class="note"><b>Your reviews</b>★★★★★ "Fair pricing, great team."<br><span class="pill">Use on homepage</span></div>
+            <div class="note"><b>Your photos</b>Real jobs, real crew<br><span class="pill">Hero image</span><span class="pill">Gallery</span></div>
+            <div class="note"><b>Your customers</b>Search on phones, want a quick quote<br><span class="pill">Tap to call</span><span class="pill">Quote form</span></div>
+          </div>
+          <div class="stage s2">
+            <div class="wf">
+              <div class="nav"><div class="paint" style="background:#fff"></div></div>
+              <div class="hero2"><div class="txt"><div class="ln b"></div><div class="ln"></div><div class="ln s"></div><div class="btnx"></div></div><div></div><div class="paint" style="background-image:url(/work/larkspur.jpg)"></div></div>
+              <div class="cards"><div></div><div></div><div></div></div>
             </div>
-            <ul class="feat" id="r-feat"></ul>
-            <div class="meter">
-              <div class="meter-row"><span>Problems this would fix</span><b id="r-count">2 of 9</b></div>
-              <div class="meter-track"><div class="meter-fill" id="r-fill"></div></div>
-            </div>
+          </div>
+          <div class="stage s3">
+            <div class="share" style="background-image:url(/work/stonebrook.jpg)"></div>
+            <div class="tiles"><div class="tile talk">S<small>Shane</small></div><div class="tile">You<small>You</small></div><div class="tile">R<small>Your rep</small></div></div>
+            <span class="timer">● 15:00 video call</span>
+          </div>
+          <div class="stage s4" style="background-image:url(/work/stonebrook.jpg)">
+            <span class="live"><span class="dot"></span>Live</span>
+            <div class="paid"><b>You loved it. It's live.</b>Now customers can find you.</div>
           </div>
         </div>
       </div>
     </div>
-  </section>
-
-  <div class="band" aria-hidden="true">
-    <div class="band-track">
-      <span>Get found on Google</span><span>Tap to call</span><span>Online booking</span><span>Contact forms that reach your inbox</span><span>Take payments online</span><span>Looks great on phones</span><span>Customer portals</span><span>Client CRMs</span>
-      <span>Get found on Google</span><span>Tap to call</span><span>Online booking</span><span>Contact forms that reach your inbox</span><span>Take payments online</span><span>Looks great on phones</span><span>Customer portals</span><span>Client CRMs</span>
-    </div>
   </div>
+</section>
 
-  <section class="sec" id="build">
-    <div class="wrap">
-      <div class="sec-head rv">
-        <span class="eyebrow">What I build</span>
-        <h2>Built from the bottom up, for one business: yours.</h2>
-        <p>No templates bent into shape. Each tool starts from your workflow and is built to close a specific gap.</p>
-      </div>
-      <div class="bento">
-        <article class="tile t-a rv">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 4 5.6 4 9s-1.4 6.4-4 9c-2.6-2.6-4-5.6-4-9s1.4-6.4 4-9z"/></svg></div>
-          <h3>Websites</h3>
-          <p>A site that looks the part and does real work: tells customers who you are, gets you found, and turns visitors into calls, bookings and sales.</p>
-          <div class="tags"><span>Custom design</span><span>Mobile-friendly</span><span>Booking &amp; contact forms</span><span>Registered to you</span></div>
-        </article>
-        <article class="tile t-b rv">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="6" rx="1.5"/><rect x="3" y="11" width="8" height="10" rx="1.5"/><rect x="13" y="11" width="8" height="10" rx="1.5"/></svg></div>
-          <h3>Platforms</h3>
-          <p>Internal systems that bring your team, clients, files and processes into one place.</p>
-        </article>
-        <article class="tile t-c rv">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c.8-3.4 3.2-5 6-5s5.2 1.6 6 5"/><path d="M16 4.5a3 3 0 0 1 0 6M18 14.5c1.6.6 2.6 2.4 3 5.5"/></svg></div>
-          <h3>CRMs</h3>
-          <p>Track leads, deals and follow-ups in a system shaped around your pipeline, not someone else's.</p>
-        </article>
-        <article class="tile t-d rv">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></div>
-          <h3>Web &amp; mobile apps</h3>
-          <p>Booking, quoting and payment tools in the browser, plus iPhone and Android apps for your customers or your team.</p>
-        </article>
-        <div class="tile kit rv">
-          <div><span class="eyebrow">Business</span><b>Knows how you make money</b><small>Builds around revenue, clients and time.</small></div>
-          <div><span class="eyebrow">Technology</span><b>Modern, maintained stack</b><small>Fast, reliable, and easy to extend.</small></div>
-          <div><span class="eyebrow">Security</span><b>Protected from day one</b><small>Built by a cybersecurity analyst.</small></div>
-          <div><span class="eyebrow">AI</span><b>Prompt-engineered workflows</b><small>Automation where it saves real hours.</small></div>
-        </div>
-      </div>
-    </div>
-  </section>
+<!-- PRICING -->
+<section class="pricing wrap" id="pricing">
+  <div class="work-head" style="padding:0">
+    <div class="rv"><span class="caps muted">Pricing</span><h2 class="h2">Simple prices.<br>No surprises.</h2></div>
+    <p class="rv muted" style="max-width:26em;margin:0">You see your site before you pay anything. One-time price for the website, plus a monthly care plan that keeps it running.</p>
+  </div>
+  <div class="bento">
+    <article class="tile t-sig rv">
+      <svg class="shape" viewBox="0 0 100 100"><polygon points="0,0 64,0 64,36 100,36 100,100 0,100" fill="currentColor"/></svg>
+      <span class="label">Signature</span>
+      <h3>One page, done beautifully.</h3>
+      <ul><li>Custom one-page design</li><li>Your services, photos & reviews</li><li>Tap-to-call & contact form</li><li>Looks great on every phone</li></ul>
+      <div class="price">$499 <small>one-time</small></div>
+    </article>
+    <article class="tile t-pro rv" style="transition-delay:.08s">
+      <span class="rec">Most room to grow</span>
+      <svg class="shape" viewBox="0 0 100 100"><rect x="0" y="0" width="44" height="44" fill="currentColor"/><rect x="56" y="0" width="44" height="44" fill="currentColor"/><rect x="0" y="56" width="44" height="44" fill="currentColor"/><rect x="56" y="56" width="44" height="44" fill="currentColor"/></svg>
+      <span class="label">Pro</span>
+      <h3>A full site for a growing business.</h3>
+      <ul><li>Everything in Signature</li><li>A page for each service</li><li>Gallery, About and Contact pages</li><li>Built to rank for each service on Google</li></ul>
+      <div class="price">$899 <small>one-time</small></div>
+    </article>
+    <article class="tile t-care rv" style="transition-delay:.08s">
+      <span class="label">Care plan · included with every site</span>
+      <h3>We keep it running.</h3>
+      <p class="mini">Hosting, security, updates and small changes like new photos, prices or hours. Cancel anytime.</p>
+      <div class="price">$49 <small>/ month</small></div>
+    </article>
+  </div>
+  <div class="price-note"><span>No deposit. If you don't love your preview, you pay nothing.</span><a href="/terms/">Read our terms</a></div>
+</section>
 
-  <section class="sec" id="work" style="padding-top:0">
-    <div class="wrap">
-      <div class="work-top">
-        <div class="sec-head">
-        <span class="eyebrow">Sample work</span>
-        <h2>See what your site could look like.</h2>
-        <p>A few sample sites designed for local trades. Yours is built from scratch around your business, and you see it before you pay anything.</p>
-      </div>
-        <div class="work-nav">
-          <button type="button" id="work-prev" aria-label="Previous samples"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
-          <button type="button" id="work-next" aria-label="Next samples"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
-        </div>
-      </div>
+<!-- WHO -->
+<section class="who wrap">
+  <div class="rv"><span class="caps muted">Who it's for</span><h2 class="h2">Business owners who'd<br>rather run the business.</h2></div>
+  <div class="who-grid">
+    <div class="who-card rv"><span class="n">01</span><h3>No website yet</h3><p>Customers are searching for what you do, and finding someone else. We get you online, fast.</p></div>
+    <div class="who-card rv" style="transition-delay:.08s"><span class="n">02</span><h3>An outdated site</h3><p>Slow, hard to use on a phone, or not something you're proud of. We rebuild it to match the quality of your work.</p></div>
+    <div class="who-card rv" style="transition-delay:.16s"><span class="n">03</span><h3>Only on social media</h3><p>Instagram is great, but Google shows websites. A site brings in people who've never seen your posts.</p></div>
+  </div>
+  <div class="also rv">
+    <div><span class="caps" style="opacity:.6">We also build</span><h3>Need more than a website?</h3></div>
+    <div class="items">
+      <div class="item"><b>CRMs</b><span>Track leads, deals and follow-ups in one place.</span></div>
+      <div class="item"><b>Platforms</b><span>Bring your team, clients and files together.</span></div>
+      <div class="item"><b>Web & mobile apps</b><span>Booking, quoting and payment tools for your customers.</span></div>
     </div>
-    <div class="work" id="work-row" tabindex="0" aria-label="Sample websites, scroll sideways">
-        <figure class="shot">
-          <div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="work/thistlewood.jpg" width="1200" height="750" loading="lazy" alt="A photo-led website for a home remodeler, with a bright white oak kitchen and a free quote button"></div>
-          <figcaption><b>Thistlewood Remodeling</b><span>Home remodeling</span></figcaption>
-        </figure>
-        <figure class="shot">
-          <div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="work/corbel.jpg" width="1200" height="750" loading="lazy" alt="A refined website for a custom home builder, with a modern cedar home at dusk and a plan your build button"></div>
-          <figcaption><b>Corbel Custom Homes</b><span>Custom home building</span></figcaption>
-        </figure>
-        <figure class="shot">
-          <div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="work/brightfield.jpg" width="1200" height="750" loading="lazy" alt="A deep teal website for a solar installer, with solar panels at sunset and a lime quote button"></div>
-          <figcaption><b>Brightfield Solar</b><span>Solar installation</span></figcaption>
-        </figure>
-        <figure class="shot">
-          <div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="work/larkspur.jpg" width="1200" height="750" loading="lazy" alt="A white and orange website for a general contractor, with a bold Done right headline and a services list"></div>
-          <figcaption><b>Larkspur Builders</b><span>General contracting</span></figcaption>
-        </figure>
-        <figure class="shot">
-          <div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="work/northgable.jpg" width="1200" height="750" loading="lazy" alt="A website for a roofer with a bold condensed headline over a mountain landscape and a free inspection button"></div>
-          <figcaption><b>Northgable Roofing</b><span>Roofing &amp; repairs</span></figcaption>
-        </figure>
-        <figure class="shot">
-          <div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="work/hartwell.jpg" width="1200" height="750" loading="lazy" alt="A dark, warm website for a kitchen and bath remodeler, with a dark modern kitchen photo and a free estimate button"></div>
-          <figcaption><b>Hartwell Renovations</b><span>Kitchen &amp; bath remodeling</span></figcaption>
-        </figure>
-        <figure class="shot">
-          <div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="work/stonebrook.jpg" width="1200" height="750" loading="lazy" alt="A light, sage-green website for a fence installer, with a slatted wood fence photo and a free quote button"></div>
-          <figcaption><b>Stonebrook Fence Co.</b><span>Fence installation</span></figcaption>
-        </figure>
-    </div>
-    <div class="wrap">
-      <p class="work-note">Sample designs for illustration. The businesses shown are fictional, and the photos are AI-generated or stock.</p>
-    </div>
-  </section>
+    <div class="cta"><span>Custom tools are quoted after a short call about your business.</span><a href="#" data-book>Ask about custom tools →</a></div>
+  </div>
+</section>
 
-  <section class="sec" id="who" style="padding-top:0">
-    <div class="wrap">
-      <div class="sec-head rv">
-        <span class="eyebrow">Who it's for</span>
-        <h2>Business owners who'd rather run the business.</h2>
-      </div>
-      <div class="aud">
-        <article class="aud-card rv">
-          <span class="who">The established owner</span>
-          <h3>You value security and efficiency, and you need digital help.</h3>
-          <p>An internal platform, a better way to talk to your team or clients, or a web app that takes a manual process off your plate.</p>
-        </article>
-        <article class="aud-card rv">
-          <span class="who">The owner with the next idea</span>
-          <h3>You have more business ideas than hours in the day.</h3>
-          <p>You know what the next venture should be but don't have time to get it started. I'll build the foundation so it can launch.</p>
-        </article>
-        <article class="aud-card rv">
-          <span class="who">The aspiring entrepreneur</span>
-          <h3>You're building digital tools and a presence online.</h3>
-          <p>Start with tools that work and a presence that looks the part, without learning to code or hiring a full team.</p>
-        </article>
-      </div>
-    </div>
-  </section>
+<!-- FAQ -->
+<section class="faq wrap" id="faq">
+  <div class="rv"><span class="caps muted">FAQ</span><h2 class="h2">Questions,<br>answered.</h2></div>
+  <div class="rv">
+    <details open><summary>Do I pay anything upfront?<span class="pm">+</span></summary><p>No. We build a preview of your website first and walk you through it on a 15-minute video call. You only pay if you love it.</p></details>
+    <details><summary>What's the difference between Signature and Pro?<span class="pm">+</span></summary><p>Signature is a polished one-page site with everything a customer needs to find and contact you. Pro has separate pages for each service, a gallery and more room to grow.</p></details>
+    <details><summary>What does the $49/month care plan cover?<span class="pm">+</span></summary><p>Hosting, security, updates and small changes like new photos, prices or hours, all handled for you. Every site includes it, so your website never goes stale or offline.</p></details>
+    <details><summary>Can I cancel the care plan?<span class="pm">+</span></summary><p>Yes, anytime by email. Billing stops at the end of the month you've paid for, and we hand over your domain and a full copy of your site.</p></details>
+    <details><summary>Do I own my website?<span class="pm">+</span></summary><p>Yes. Once the website is paid for, your site and your domain are yours.</p></details>
+    <details><summary>How fast will I see my preview?<span class="pm">+</span></summary><p>Usually within 2–3 days of booking. We'll set up the video call for when it's ready.</p></details>
+    <details><summary>I already have Instagram. Do I need a website?<span class="pm">+</span></summary><p>Yes. When people search Google for your service, they find websites, not Instagram pages. A website makes you look established and brings in customers who never see your social media.</p></details>
+  </div>
+</section>
 
-  <section class="sec" id="process" style="padding-top:0">
-    <div class="wrap proc">
-      <div class="proc-side">
-        <div class="sec-head rv">
-          <span class="eyebrow">How it works</span>
-          <h2>From first call to working tool, fast.</h2>
-          <p>Five steps. You see a working test model within three days of our interview.</p>
-        </div>
-        <div class="clock rv" aria-label="Example timeline">
-          <div class="clock-row"><span>Interview</span><b id="t-int">Tue, Nov 10</b></div>
-          <div class="clock-row"><span>Test model ready</span><b class="hl" id="t-test">Thu, Nov 12 – Fri, Nov 13</b></div>
-          <div class="clock-row"><span>Completed working version</span><b class="hl" id="t-done">Mon, Nov 16</b></div>
-          <div class="clock-row"><span>Ongoing service</span><b>As long as you need</b></div>
-        </div>
-      </div>
-      <div class="acc" id="acc">
-        <div class="step open rv">
-          <button aria-expanded="true"><span class="n">01</span><h3>The interview</h3><span class="dur">30–60 min</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button>
-          <div class="panel"><div><div class="panel-in">
-            <p>You answer a specific set of questions designed to find what you need, what you don't need, and where the gaps are in your current operation.</p>
-            <ul><li>Where time and money leak today</li><li>What you already use and want to keep</li><li>What "working" looks like for you</li></ul>
-          </div></div></div>
-        </div>
-        <div class="step rv">
-          <button aria-expanded="false"><span class="n">02</span><h3>Your test model</h3><span class="dur">48–72 hrs</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button>
-          <div class="panel"><div><div class="panel-in">
-            <p>A working test model is developed within 48 to 72 hours. Something you can click through, not a slideshow.</p>
-          </div></div></div>
-        </div>
-        <div class="step rv">
-          <button aria-expanded="false"><span class="n">03</span><h3>Fine-tune together</h3><span class="dur">Collaborative</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button>
-          <div class="panel"><div><div class="panel-in">
-            <p>You work alongside a specialist to refine it and specify exactly what you need, so the tool, service or platform works the way you intend.</p>
-          </div></div></div>
-        </div>
-        <div class="step rv">
-          <button aria-expanded="false"><span class="n">04</span><h3>Configured and registered to you</h3><span class="dur">Handoff</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button>
-          <div class="panel"><div><div class="panel-in">
-            <p>The finished build is configured for your business and registered in your name. You own it.</p>
-          </div></div></div>
-        </div>
-        <div class="step rv">
-          <button aria-expanded="false"><span class="n">05</span><h3>Ongoing service</h3><span class="dur">As needed</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button>
-          <div class="panel"><div><div class="panel-in">
-            <p>Support continues for as long as you need it: fixes, updates and changes as your business grows.</p>
-          </div></div></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec" id="engage" style="padding-top:0">
-    <div class="wrap">
-      <div class="sec-head rv">
-        <span class="eyebrow">Working together</span>
-        <h2>One build. Ongoing care.</h2>
-        <p>Every engagement has two parts. Pricing depends on scope and is set after the intro call.</p>
-      </div>
-      <div class="toggle" role="tablist" aria-label="Engagement stage">
-        <button role="tab" aria-selected="true" data-show="both">Full picture</button>
-        <button role="tab" aria-selected="false" data-show="build">The build</button>
-        <button role="tab" aria-selected="false" data-show="care">Ongoing care</button>
-      </div>
-      <div class="plans">
-        <article class="plan rv" data-plan="build">
-          <div class="tier"><span>Part one</span></div>
-          <h3>The build</h3>
-          <div class="when">One-time setup fee</div>
-          <ul class="feat">
-            <li>Discovery interview</li>
-            <li>Test model in 48–72 hours</li>
-            <li>Fine-tuning sessions with a specialist</li>
-            <li>Configured and registered in your name</li>
-          </ul>
-        </article>
-        <article class="plan feature rv" data-plan="care">
-          <div class="tier"><span>Part two</span></div>
-          <h3>Ongoing care</h3>
-          <div class="when">Monthly, for as long as you need</div>
-          <ul class="feat">
-            <li>Bug fixes and updates handled for you</li>
-            <li>Requested changes made within 2 business days</li>
-            <li>Security kept current</li>
-            <li>Cancel when you no longer need it</li>
-          </ul>
-        </article>
-      </div>
-      <p class="note">Hosting and third-party service fees are billed to you directly by those providers, so you always hold the accounts.</p>
-    </div>
-  </section>
-
-  <section class="sec" id="faq" style="padding-top:0">
-    <div class="wrap faq">
-      <div class="sec-head rv" style="margin:0">
-        <span class="eyebrow">FAQ</span>
-        <h2>Questions, answered.</h2>
-      </div>
-      <div class="rv">
-        <details open><summary>What happens on the intro call?</summary><p>We talk for 30 minutes about your business and what's getting in the way. No strings attached and no payment needed. If there's a fit, the next step is the full interview.</p></details>
-        <details><summary>Do I need to know anything technical?</summary><p>No. You know your business; that's the part I need from you. I handle the technology, security and setup.</p></details>
-        <details><summary>Who owns what gets built?</summary><p>You do. The finished tool is configured for your business and registered in your name.</p></details>
-        <details><summary>How fast is the test model, really?</summary><p>48 to 72 hours after the interview. It's a working first version you can use and react to, which we then fine-tune together.</p></details>
-        <details><summary>How do you handle security?</summary><p>Security is built in from the start, not bolted on. I work as a cybersecurity analyst, so access control, data protection and safe defaults are part of every build.</p></details>
-        <details><summary>What if I only have an idea?</summary><p>That's a great place to start. The interview turns an idea into a clear list of what to build first, and the test model makes it real quickly.</p></details>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <div class="cta rv">
-        <div class="cta-copy">
-          <span class="eyebrow">Let's talk</span>
-          <h2>Tell me where the gaps are.</h2>
-          <p>Book a free 30-minute intro call. We'll look at your business together and see what would make the biggest difference.</p>
-          <div><a class="btn btn-primary" href="#" data-calendly target="_blank" rel="noopener">Schedule a call
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-          <div class="cta-meta"><span>30 minutes</span><span>No strings attached</span><span>No payment needed</span></div>
-        </div>
-        <div class="globe-wrap" aria-hidden="true"><canvas id="globe"></canvas></div>
-      </div>
-    </div>
-  </section>
+<!-- FINAL CTA -->
+<section class="final">
+  <div class="wrap">
+    <a href="#" data-book>
+      <span class="caps muted">Start with a</span>
+      <span class="big">FREE<br>PREVIEW</span>
+      <span class="caps muted">No payment needed</span>
+    </a>
+    <p class="sub">Book a quick call. We'll build a preview of your new website, and you decide if it's right for your business.</p>
+    <a class="btn btn-primary" href="#" data-book>Book your free preview <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+    <div class="trust" style="margin-top:26px"><span>No deposit</span><span>Pay only if you love it</span><span>Cancel care plan anytime</span></div>
+  </div>
+</section>
 </main>
-
-<dialog class="lead" id="lead" aria-labelledby="lead-title">
-  <form id="lead-form" novalidate>
-    <div class="lead-head">
-      <div>
-        <h2 id="lead-title">Schedule a call</h2>
-        <p class="lead-sub">Tell me a little about you and I'll reach out to set up a free 30-minute intro call.</p>
-      </div>
-      <button type="button" class="lead-x" id="lead-close" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
-    </div>
-    <div class="field">
-      <label for="lead-name">Your name</label>
-      <input id="lead-name" name="name" type="text" autocomplete="name" required>
-    </div>
-    <div class="field">
-      <label for="lead-biz">Type of business</label>
-      <input id="lead-biz" name="business" type="text" placeholder="e.g. dental office, landscaping, consulting" required>
-    </div>
-    <div class="field">
-      <label for="lead-contact">Email or phone</label>
-      <input id="lead-contact" name="contact" type="text" autocomplete="email" required>
-    </div>
-    <div class="field">
-      <label for="lead-info">Additional information <small>(optional)</small></label>
-      <textarea id="lead-info" name="info" placeholder="What you need, a good time to call, anything else"></textarea>
-    </div>
-    <input type="text" name="company_site" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
-    <button type="submit" class="btn btn-primary" id="lead-send">Send</button>
-    <p class="lead-note" id="lead-err" role="alert" hidden>Something went wrong sending that. Please email <a href="mailto:clearworkstudiollc@gmail.com">clearworkstudiollc@gmail.com</a> instead.</p>
-  </form>
-  <div class="lead-done" role="status">
-    <h2>Thanks, got it</h2>
-    <p>Your request is on its way to Clearwork Studio. I'll reach out soon to set up your free intro call.</p>
-    <button type="button" class="btn btn-ghost" id="lead-done-close">Close</button>
-  </div>
-</dialog>
 
 <footer>
   <div class="wrap">
-    <span>© <span id="yr">2026</span> Clearwork Studio · Boston, MA</span>
-    <nav><a href="#build">Services</a><a href="#process">Process</a><a href="#faq">FAQ</a><a href="#" data-calendly target="_blank" rel="noopener">Schedule a call</a><a href="/terms/">Terms</a></nav>
+    <span>© <span data-year></span> Clearwork Studio · Boston, MA · <a href="mailto:clearworkstudiollc@gmail.com">clearworkstudiollc@gmail.com</a></span>
+    <nav><a href="#work">Work</a><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="/templates/">Templates</a><a href="/terms/">Terms</a></nav>
   </div>
 </footer>
 
 <script>
-/* Replace with your Calendly 30-minute event link */
-const CALENDLY_URL = "https://calendar.app.google/XBR2LbSqMNvpE2jx6";
-document.querySelectorAll("[data-calendly]").forEach(a => a.href = CALENDLY_URL);
-document.documentElement.classList.add("js");
+(() => {
+const BOOK_URL = "https://calendar.app.google/XBR2LbSqMNvpE2jx6";
+document.querySelectorAll("[data-book]").forEach(a => { a.href = BOOK_URL; a.target = "_blank"; a.rel = "noopener"; });
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-/* dates */
-(function(){
-  const now = new Date();
-  const add = d => new Date(now.getTime() + d*864e5);
-  const f = (d,o) => d.toLocaleDateString("en-US", o);
-  const short = {weekday:"short",month:"short",day:"numeric"};
-  document.getElementById("ready-by").textContent = f(add(3),{weekday:"long",month:"short",day:"numeric"});
-  document.getElementById("t-int").textContent = f(now,short);
-  document.getElementById("t-test").textContent = f(add(2),short) + " – " + f(add(3),short);
-  document.getElementById("t-done").textContent = f(add(6),short);
-  document.getElementById("yr").textContent = now.getFullYear();
-})();
+/* dates: calculated from today, never stale */
+const fmt = d => d.toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" });
+const addDays = (d, n) => { const x = new Date(d); x.setDate(x.getDate() + n); return x; };
+const today = new Date();
+document.querySelectorAll("[data-previewdate]").forEach(el => el.textContent = fmt(addDays(today, 3)));
+document.querySelectorAll("[data-ready]").forEach(el => el.textContent = "preview by " + fmt(addDays(today, 3)));
+document.querySelectorAll("[data-year]").forEach(el => el.textContent = today.getFullYear());
 
-/* nav */
-const nav = document.getElementById("nav");
-const onScroll = () => nav.classList.toggle("scrolled", scrollY > 20);
-addEventListener("scroll", onScroll, {passive:true}); onScroll();
-const mb = document.getElementById("menu-btn"), mm = document.getElementById("mobile-menu");
-mb.addEventListener("click", () => { const o = mm.classList.toggle("open"); mb.setAttribute("aria-expanded", o); });
-mm.querySelectorAll("a").forEach(a => a.addEventListener("click", () => { mm.classList.remove("open"); mb.setAttribute("aria-expanded", false); }));
-const links = [...document.querySelectorAll(".nav-links a")];
-const secs = links.map(a => document.querySelector(a.getAttribute("href")));
-if ("IntersectionObserver" in window){
-  const so = new IntersectionObserver(es => es.forEach(e => {
-    if (e.isIntersecting) links.forEach(l => l.classList.toggle("active", l.getAttribute("href") === "#" + e.target.id));
-  }), {rootMargin:"-45% 0px -50% 0px"});
-  secs.forEach(s => s && so.observe(s));
-}
-
-/* reveal: only below-the-fold items get the pre state */
-if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches){
-  const ro = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.remove("pre"); ro.unobserve(e.target);} }), {threshold:.12});
-  document.querySelectorAll(".rv").forEach(el => {
-    if (el.getBoundingClientRect().top > innerHeight){ el.classList.add("pre"); ro.observe(el); }
+/* split hero headline into letters */
+document.querySelectorAll("[data-split]").forEach((line, li) => {
+  const text = line.textContent; line.textContent = "";
+  let i = 0;
+  text.split(" ").forEach((word, wi, arr) => {
+    const w = document.createElement("span"); w.style.whiteSpace = "nowrap"; w.style.display = "inline-block";
+    [...word].forEach(c => { const s = document.createElement("span"); s.className = "ch"; s.textContent = c; s.style.transitionDelay = (li * 0.12 + i++ * 0.022) + "s"; w.appendChild(s); });
+    line.appendChild(w);
+    if (wi < arr.length - 1) line.appendChild(document.createTextNode(" "));
   });
+  line.setAttribute("aria-hidden", "true");
+});
+requestAnimationFrame(() => requestAnimationFrame(() => document.body.classList.add("ready")));
+
+/* rotating device screens */
+document.querySelectorAll("[data-rotate]").forEach((el, k) => {
+  const imgs = el.querySelectorAll("img"); let n = 0;
+  if (reduce || imgs.length < 2) return;
+  setInterval(() => { imgs[n].classList.remove("on"); n = (n + 1) % imgs.length; imgs[n].classList.add("on"); }, 3600);
+});
+
+/* header */
+const header = document.querySelector("header.top");
+/* menu */
+const menu = document.getElementById("menu"), mbtn = document.querySelector(".menu-btn");
+const setMenu = open => { menu.classList.toggle("open", open); menu.setAttribute("aria-hidden", !open); mbtn.setAttribute("aria-expanded", open); document.body.style.overflow = open ? "hidden" : ""; };
+mbtn.addEventListener("click", () => setMenu(true));
+menu.querySelector(".close").addEventListener("click", () => setMenu(false));
+menu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => setMenu(false)));
+addEventListener("keydown", e => { if (e.key === "Escape") setMenu(false); });
+
+/* reveal on scroll */
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: .15 });
+document.querySelectorAll(".rv").forEach(el => io.observe(el));
+
+/* statement words: scattered -> assembled as you scroll */
+const sc = document.querySelector("[data-scatter]"); let words = [];
+if (sc) {
+  const walk = (node, parent) => {
+    [...node.childNodes].forEach(n => {
+      if (n.nodeType === 3) {
+        n.textContent.split(/(\s+)/).forEach(t => {
+          if (!t) return;
+          if (/^\s+$/.test(t)) { parent.appendChild(document.createTextNode(t)); return; }
+          const s = document.createElement("span"); s.className = "w"; s.textContent = t; parent.appendChild(s); words.push(s);
+        });
+      } else { const c = n.cloneNode(false); parent.appendChild(c); walk(n, c); }
+    });
+  };
+  const frag = document.createElement("p"); walk(sc, frag); sc.replaceChildren(...frag.childNodes);
+  words.forEach((w, i) => { const a = (i * 137.5) % 360 * Math.PI / 180; w._dx = Math.cos(a) * (180 + (i % 5) * 60); w._dy = Math.sin(a) * (120 + (i % 4) * 40); w._r = ((i * 47) % 50) - 25; });
 }
 
-/* gap finder */
-const GAPS = [
-  {id:"site", label:"No website, or an outdated one", build:"Website", w:4, feats:["A custom site that shows who you are and what you do"]},
-  {id:"found", label:"Customers can't find me online", build:"Website", w:3, feats:["Clear pages and contact forms that turn visitors into calls"]},
-  {id:"leads", label:"Leads live in spreadsheets", build:"Custom CRM", w:3, feats:["Lead pipeline with stages and reminders"]},
-  {id:"follow", label:"Follow-ups slip through", build:"Custom CRM", w:2, feats:["Automatic follow-up tasks and alerts"]},
-  {id:"team", label:"Team chat is scattered", build:"Internal platform", w:3, feats:["One shared hub for team updates and files"]},
-  {id:"manual", label:"Too much manual busywork", build:"Internal platform", w:2, feats:["AI-assisted workflows for repeat tasks"]},
-  {id:"book", label:"Clients can't book or pay online", build:"Web app", w:3, feats:["Online booking, intake and payments"]},
-  {id:"phone", label:"Customers want an app", build:"Mobile app", w:3, feats:["iPhone and Android app for your customers"]},
-  {id:"idea", label:"I have an idea, no time", build:"Launch build", w:2, feats:["Idea mapped to a first version you can show"]}
+/* stacked panels */
+const panels = [...document.querySelectorAll(".panel")];
+
+/* scroll story */
+const story = document.querySelector(".story");
+const steps = [
+  { t: "We do the homework", c: "We look at your business the way a customer would: your services, your reviews, your photos and what your competitors are doing.", u: "research · your-business" },
+  { t: "We build your preview", c: "We design and build a real preview of your new website, before you pay anything. Not a sketch: a site you can click through.", u: "preview.clearworkstudiohq.com" },
+  { t: "A 15-minute video call", c: "We walk you through your site on a quick video call, answer your questions and show you the options.", u: "video call · 15 min" },
+  { t: "Love it? It goes live.", c: "If you love it, we launch it and keep it running. If you don't, you pay nothing. That's it.", u: "your-business.com" }
 ];
-const picked = new Set(["site","found"]);
-const chipsEl = document.getElementById("chips");
-GAPS.forEach(g => {
-  const b = document.createElement("button");
-  b.className = "chip"; b.type = "button"; b.textContent = g.label;
-  b.setAttribute("aria-pressed", picked.has(g.id));
-  b.addEventListener("click", () => {
-    picked.has(g.id) ? picked.delete(g.id) : picked.add(g.id);
-    b.setAttribute("aria-pressed", picked.has(g.id)); render();
+const titleEl = document.querySelector("[data-steptitle]"), copyEl = document.querySelector("[data-stepcopy]"), numEl = document.querySelector("[data-stepnum]"), urlEl = document.querySelector("[data-url]");
+const stages = [...document.querySelectorAll(".stage")], bars = [...document.querySelectorAll(".prog b")];
+let cur = 0;
+const setTitle = (text) => {
+  const old = [...titleEl.querySelectorAll(".ch2")];
+  old.forEach((s, i) => { s.style.transform = `translate(${(Math.sin(i * 12.9) * 80) | 0}px, ${-40 - (i % 3) * 20}px) rotate(${(i * 37) % 40 - 20}deg)`; s.classList.add("out"); });
+  copyEl.classList.add("hide");
+  setTimeout(() => {
+    buildTitle(text, true);
+    requestAnimationFrame(() => requestAnimationFrame(() => titleEl.querySelectorAll(".ch2").forEach(s => { s.style.transform = ""; s.classList.remove("out"); })));
+    copyEl.textContent = steps[cur].c; copyEl.classList.remove("hide");
+  }, reduce ? 0 : 280);
+};
+const goStep = i => {
+  if (i === cur) return; cur = i;
+  stages.forEach((s, k) => s.classList.toggle("on", k === i));
+  numEl.textContent = "STEP 0" + (i + 1); urlEl.textContent = steps[i].u;
+  setTitle(steps[i].t);
+};
+// initial title as letters
+const buildTitle = (text, out) => {
+  titleEl.textContent = ""; let i = 0;
+  text.split(" ").forEach((word, wi, arr) => {
+    const w = document.createElement("span"); w.style.display = "inline-block"; w.style.whiteSpace = "nowrap";
+    [...word].forEach(c => { const s = document.createElement("span"); s.className = "ch2" + (out ? " out" : ""); s.textContent = c;
+      if (out) { s.style.transform = `translate(${(Math.cos(i * 7.3) * 80) | 0}px, ${40 + (i % 3) * 20}px) rotate(${(i * 29) % 40 - 20}deg)`; s.style.transitionDelay = (i * .012) + "s"; }
+      i++; w.appendChild(s); });
+    titleEl.appendChild(w); if (wi < arr.length - 1) titleEl.appendChild(document.createTextNode(" "));
   });
-  chipsEl.appendChild(b);
-});
-function render(){
-  const sel = GAPS.filter(g => picked.has(g.id));
-  const score = {};
-  sel.forEach(g => score[g.build] = (score[g.build]||0) + g.w);
-  const ranked = Object.entries(score).sort((a,b) => b[1]-a[1]).map(x => x[0]);
-  let build = "Tell me what's slowing you down";
-  if (ranked.length === 1) build = ranked[0];
-  else if (ranked.length === 2) build = ranked[0] + " + " + ranked[1];
-  else if (ranked.length > 2) build = "Connected platform";
-  document.getElementById("r-build").textContent = build;
-  const feats = sel.flatMap(g => g.feats);
-  if (sel.length) feats.push("Secure access, registered to your name");
-  document.getElementById("r-feat").innerHTML = (feats.length ? feats : ["Pick a few above to see a first read"]).map(f => "<li>"+f+"</li>").join("");
-  document.getElementById("r-time").textContent = sel.length ? "First look in 2–3 days" : "Waiting on you";
-  document.getElementById("r-count").textContent = sel.length + " of " + GAPS.length;
-  document.getElementById("r-fill").style.width = (sel.length / GAPS.length * 100) + "%";
+  titleEl.setAttribute("aria-label", text);
+};
+buildTitle(steps[0].t, false);
+
+/* cursor */
+const cur$ = document.querySelector(".cursor");
+if (!reduce && matchMedia("(hover:hover) and (pointer:fine)").matches) {
+  let x = 0, y = 0, cx = 0, cy = 0;
+  addEventListener("mousemove", e => { x = e.clientX; y = e.clientY; cur$.style.opacity = 1; });
+  document.querySelectorAll("a,button,summary,.tile,.panel .shot").forEach(el => { el.addEventListener("mouseenter", () => cur$.classList.add("big")); el.addEventListener("mouseleave", () => cur$.classList.remove("big")); });
+  (function loop() { cx += (x - cx) * .2; cy += (y - cy) * .2; cur$.style.transform = `translate(${cx}px, ${cy}px) translate(-50%,-50%)`; requestAnimationFrame(loop); })();
 }
-render();
 
-/* lead form */
-(function(){
-  const dlg = document.getElementById("lead"), form = document.getElementById("lead-form");
-  const TO = "clearworkstudiollc@gmail.com";
-  const open = () => { dlg.classList.remove("sent"); if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open",""); document.getElementById("lead-name").focus(); };
-  const close = () => { if (dlg.close) dlg.close(); else dlg.removeAttribute("open"); };
-  document.getElementById("open-lead").addEventListener("click", open);
-  document.getElementById("lead-close").addEventListener("click", close);
-  document.getElementById("lead-done-close").addEventListener("click", close);
-  dlg.addEventListener("click", e => { if (e.target === dlg) close(); });
-  form.addEventListener("input", e => e.target.removeAttribute("aria-invalid"));
-  form.addEventListener("submit", async e => {
-    e.preventDefault();
-    const n = form.elements.name, b = form.elements.business, c = form.elements.contact;
-    const name = n.value.trim(), biz = b.value.trim(), contact = c.value.trim(), info = form.elements.info.value.trim();
-    if (!name){ n.setAttribute("aria-invalid","true"); n.focus(); return; }
-    if (!biz){ b.setAttribute("aria-invalid","true"); b.focus(); return; }
-    if (!contact){ c.setAttribute("aria-invalid","true"); c.focus(); return; }
-    const btn = document.getElementById("lead-send"), err = document.getElementById("lead-err");
-    btn.disabled = true; btn.textContent = "Sending…"; err.hidden = true;
-    try {
-      const r = await fetch("/api/contact", {method:"POST", headers:{"Content-Type":"application/json"},
-        body: JSON.stringify({name, business: biz, contact, info, company_site: form.elements.company_site.value})});
-      if (!r.ok) throw new Error("send failed");
-      dlg.classList.add("sent");
-      form.reset();
-    } catch (_) {
-      err.hidden = false;
-    } finally {
-      btn.disabled = false; btn.textContent = "Send";
-    }
-  });
-})();
-
-/* process accordion */
-document.querySelectorAll("#acc .step").forEach(step => {
-  const btn = step.querySelector("button");
-  btn.addEventListener("click", () => {
-    const open = !step.classList.contains("open");
-    document.querySelectorAll("#acc .step").forEach(s => { s.classList.remove("open"); s.querySelector("button").setAttribute("aria-expanded", false); });
-    if (open){ step.classList.add("open"); btn.setAttribute("aria-expanded", true); }
-  });
-});
-
-/* engagement toggle */
-document.querySelectorAll(".toggle button").forEach(b => b.addEventListener("click", () => {
-  document.querySelectorAll(".toggle button").forEach(x => x.setAttribute("aria-selected", x === b));
-  const s = b.dataset.show;
-  document.querySelectorAll(".plan").forEach(p => p.classList.toggle("dim", s !== "both" && p.dataset.plan !== s));
-}));
-
-/* dotted globe */
-(function(){
-  const c = document.getElementById("globe"), ctx = c.getContext("2d");
-  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const pts = [], N = 900;
-  for (let i=0;i<N;i++){ const y = 1 - (i/(N-1))*2, r = Math.sqrt(1-y*y), t = i*2.39996; pts.push([Math.cos(t)*r, y, Math.sin(t)*r]); }
-  const hubs = [[-71,42],[-74,40.7],[-0.1,51.5],[-46.6,-23.5],[139.7,35.7],[-118,34]].map(([lon,lat]) => {
-    const la = lat*Math.PI/180, lo = lon*Math.PI/180; return [Math.cos(la)*Math.cos(lo), Math.sin(la), Math.cos(la)*Math.sin(lo)];
-  });
-  let rot = 0, W, H;
-  function size(){ const d = devicePixelRatio||1, r = c.getBoundingClientRect(); W = r.width; H = r.height; c.width = W*d; c.height = H*d; ctx.setTransform(d,0,0,d,0,0); }
-  function proj(p){ const cr = Math.cos(rot), sr = Math.sin(rot), tilt = .35;
-    let x = p[0]*cr - p[2]*sr, z = p[0]*sr + p[2]*cr, y = p[1];
-    const y2 = y*Math.cos(tilt) - z*Math.sin(tilt), z2 = y*Math.sin(tilt) + z*Math.cos(tilt);
-    const R = Math.min(W,H)*.4; return [W/2 + x*R, H/2 - y2*R, z2]; }
-  function draw(){
-    ctx.clearRect(0,0,W,H);
-    for (const p of pts){ const [x,y,z] = proj(p); if (z < -0.05) continue;
-      ctx.fillStyle = `rgba(26,23,20,${.08 + z*.3})`; ctx.fillRect(x, y, 1.6, 1.6); }
-    const hp = hubs.map(proj);
-    ctx.lineWidth = 1.2;
-    for (let i=1;i<hp.length;i++){ const a = hp[0], b = hp[i]; if (a[2] < 0 || b[2] < 0) continue;
-      const mx = (a[0]+b[0])/2, my = (a[1]+b[1])/2 - 40;
-      ctx.strokeStyle = "rgba(226,86,10,.55)"; ctx.beginPath(); ctx.moveTo(a[0],a[1]); ctx.quadraticCurveTo(mx,my,b[0],b[1]); ctx.stroke(); }
-    hp.forEach(([x,y,z],i) => { if (z < 0) return; ctx.fillStyle = i ? "#ff9a3c" : "#e2560a";
-      ctx.beginPath(); ctx.arc(x,y,i?3:5,0,7); ctx.fill(); });
+/* scroll loop */
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+let ticking = false;
+const onScroll = () => {
+  ticking = false;
+  const vh = innerHeight;
+  header.classList.toggle("solid", scrollY > 30);
+  // statement words
+  if (sc && !reduce) {
+    const r = sc.getBoundingClientRect();
+    const p = clamp(1 - (r.top + r.height / 2 - vh * .45) / (vh * .55), 0, 1);
+    const e = 1 - Math.pow(1 - p, 3);
+    words.forEach(w => { w.style.transform = `translate(${w._dx * (1 - e)}px, ${w._dy * (1 - e)}px) rotate(${w._r * (1 - e)}deg)`; w.style.opacity = .15 + .85 * e; });
   }
-  function loop(){ rot += .0025; draw(); requestAnimationFrame(loop); }
-  size(); addEventListener("resize", () => { size(); draw(); });
-  rot = 1.2; if (reduce) draw(); else loop();
-})();
-</script>
-
-<script>
-{
-  const row = document.getElementById("work-row"), prev = document.getElementById("work-prev"), next = document.getElementById("work-next");
-  if (row && prev && next) {
-    const step = () => { const c = row.querySelector(".shot"); return c ? c.getBoundingClientRect().width + 20 : row.clientWidth * .8; };
-    const sync = () => { prev.disabled = row.scrollLeft < 8; next.disabled = row.scrollLeft + row.clientWidth > row.scrollWidth - 8; };
-    prev.addEventListener("click", () => row.scrollBy({left: -step(), behavior: "smooth"}));
-    next.addEventListener("click", () => row.scrollBy({left: step(), behavior: "smooth"}));
-    row.addEventListener("keydown", e => { if (e.key === "ArrowRight") { e.preventDefault(); next.click(); } if (e.key === "ArrowLeft") { e.preventDefault(); prev.click(); } });
-    row.addEventListener("scroll", sync, {passive: true}); addEventListener("resize", sync); sync();
+  // stacked panels: shrink and darken the panel being covered
+  panels.forEach((pn, i) => {
+    const next = panels[i + 1]; if (!next) return;
+    const nr = next.getBoundingClientRect();
+    const q = clamp(1 - nr.top / vh, 0, 1);
+    pn.querySelector(".inner").style.transform = `scale(${1 - q * .08}) translateY(${-q * 40}px)`;
+    pn.querySelector(".shade").style.opacity = q * .55;
+  });
+  // story
+  if (story) {
+    const r = story.getBoundingClientRect();
+    const total = r.height - vh;
+    const p = clamp(-r.top / total, 0, .9999);
+    const idx = Math.floor(p * steps.length);
+    goStep(idx);
+    bars.forEach((b, k) => { const f = clamp(p * steps.length - k, 0, 1); b.style.height = (f * 100) + "%"; b.style.width = "100%"; if (innerWidth <= 980) { b.style.height = "100%"; b.style.width = (f * 100) + "%"; } });
   }
-}
+};
+addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+addEventListener("resize", onScroll);
+onScroll();
+})();
 </script>
 </body>
 </html>
