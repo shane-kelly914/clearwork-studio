@@ -56,7 +56,7 @@ nav.main a{opacity:.85}nav.main a:hover{opacity:1}
 /* storm story hero */
 .story{height:560vh;background:#0d0f0e}
 .stage{position:sticky;top:0;height:100vh;overflow:hidden;color:#fff}
-.hv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#0d0f0e}
+.hv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#0d0f0e;transform:scale(1.04);transform-origin:40% 40%}
 .frame img{position:absolute;left:-8%;top:-8%;width:116%;height:116%;max-width:none;object-fit:cover;will-change:transform,filter;transform-origin:50% 50%}
 .hail{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
 .flare{position:absolute;width:90vmax;height:90vmax;left:0;top:0;margin:-45vmax 0 0 -45vmax;border-radius:50%;background:radial-gradient(circle,rgba(255,236,190,.75) 0%,rgba(255,196,110,.32) 14%,rgba(255,170,80,.1) 32%,transparent 60%);mix-blend-mode:screen;opacity:0;pointer-events:none;z-index:1;will-change:transform,opacity}
@@ -335,7 +335,7 @@ footer a{color:#fff}
 <!-- STORM STORY HERO -->
 <section class="story" id="top">
   <div class="stage" id="stage" data-i="0">
-    <video class="hv" id="hv" src="hero-roof.mp4" poster="hero-roof-poster.jpg" muted playsinline preload="auto" disablepictureinpicture aria-label="Drone flyover: a hail-damaged roof is replaced and shown finished at golden hour"></video>
+    <video class="hv" id="hv" data-hd="hero-roof.mp4" data-sd="hero-roof-720.mp4" poster="hero-roof-poster.jpg" muted playsinline preload="auto" disablepictureinpicture aria-label="Drone flyover: a hail-damaged roof is replaced and shown finished at golden hour"></video>
     <div class="flash"></div><div class="grain"></div>
 
     <div class="joblog" id="jl">
@@ -637,6 +637,7 @@ footer a{color:#fff}
 
   // ---- scroll-scrubbed video: plays only while you scroll ----
   var hv=document.getElementById('hv'), target=0, cam=0, dur=0;
+  hv.src=(Math.max(screen.width,screen.height)*(devicePixelRatio||1)>=1600 && innerWidth>820)?hv.dataset.hd:hv.dataset.sd;
   var CUT=[0,0.24,0.40,0.68,1]; // chapter boundaries as a share of the clip
   hv.addEventListener('loadedmetadata',function(){dur=hv.duration||0});
   if(hv.readyState>=1)dur=hv.duration;
