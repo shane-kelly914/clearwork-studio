@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Ridgeline Roofing | Roof Replacement &amp; Storm Repair in Shrewsbury, MA</title>
+<meta name="description" content="Roof replacement, storm and hail repair, and insurance claim help in Shrewsbury and Central Massachusetts. Free inspections, photo reports, 50-year warranty."/>
+<meta name="robots" content="noindex,nofollow"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
+<link rel="preconnect" href="https://images.unsplash.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--cream:#f4f1ea;--cream2:#ebe6db;--ink:#1a1c1b;--ink2:#2a2d2b;--muted:#6b6a64;--line:#ddd7ca;--green:#1f6b46;--green2:#17553a;--amber:#e8a33d;--sf:'Instrument Serif',Georgia,serif;--bf:'Inter',system-ui,sans-serif;--r:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:var(--bf);background:var(--cream);color:var(--ink);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+.preview-flag{background:#fff7d6;color:#6b5100;text-align:center;font-size:13px;padding:6px 12px;font-weight:600;position:relative;z-index:60}
+.serif{font-family:var(--sf);font-weight:400;letter-spacing:-.01em;line-height:1}
+.serif i{font-style:italic;color:var(--green)}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:10px;margin-bottom:18px}
+.eyebrow:before{content:"";width:22px;height:1px;background:currentColor}
+.h2{font-size:clamp(44px,6vw,84px)}
+.lede{color:var(--muted);font-size:18px;max-width:520px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:999px;font-weight:600;font-size:15px;border:1px solid transparent;transition:transform .2s,background .2s,color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-g{background:var(--green);color:#fff}.btn-g:hover{background:var(--green2)}
+.btn-o{border-color:currentColor}
+.btn svg{width:16px;height:16px}
+section{position:relative}
+
+/* header */
+header{position:fixed;left:0;right:0;top:0;z-index:50;transition:background .35s,color .35s,box-shadow .35s;color:#fff}
+body.has-flag header{top:31px}
+header.solid{background:rgba(244,241,234,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:var(--ink);box-shadow:0 1px 0 var(--line)}
+body.has-flag header.solid{top:0}
+.hd{display:flex;align-items:center;gap:28px;height:72px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.14em;font-size:15px}
+.logo svg{width:30px;height:20px}
+.logo small{font-weight:500;letter-spacing:.22em;font-size:9px;opacity:.7;display:block;margin-top:-2px}
+nav.main{display:flex;gap:26px;margin-left:auto;font-size:14px;font-weight:500}
+nav.main a{opacity:.85}nav.main a:hover{opacity:1}
+.hd .tel{font-size:14px;font-weight:600;white-space:nowrap}
+.hd .btn{padding:11px 18px;font-size:14px}
+.menu-btn{display:none;width:42px;height:42px;border-radius:50%;border:1px solid currentColor;background:none;color:inherit;margin-left:auto}
+.menu-btn span{display:block;width:16px;height:1.5px;background:currentColor;margin:4px auto}
+.fsmenu{position:fixed;inset:0;background:var(--ink);color:#fff;z-index:80;display:flex;flex-direction:column;justify-content:center;padding:40px 32px;gap:6px;opacity:0;pointer-events:none;transition:opacity .3s}
+.fsmenu.open{opacity:1;pointer-events:auto}
+.fsmenu a{font-family:var(--sf);font-size:46px;line-height:1.2}
+.fsmenu .x{position:absolute;top:22px;right:24px;background:none;border:1px solid #fff4;color:#fff;width:44px;height:44px;border-radius:50%;font-size:22px}
+.fsmenu .btn{margin-top:28px;align-self:flex-start;font-family:var(--bf);font-size:16px}
+
+/* storm story hero */
+.story{height:420vh;background:#0d0f0e}
+.stage{position:sticky;top:0;height:100vh;overflow:hidden;color:#fff}
+.frame{position:absolute;inset:0;opacity:0;transition:opacity 1s ease}
+.frame.on{opacity:1}
+.frame img{width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform 7s ease-out}
+.frame.on img{transform:scale(1.02)}
+.stage:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,12,11,.55) 0%,rgba(10,12,11,.05) 30%,rgba(10,12,11,.15) 55%,rgba(10,12,11,.85) 100%);pointer-events:none}
+.rain{position:absolute;inset:-20% 0 0;background-image:linear-gradient(105deg,transparent 0 48%,rgba(255,255,255,.22) 49%,transparent 50%);background-size:6px 90px;opacity:0;transition:opacity .8s;animation:rain .45s linear infinite;pointer-events:none;z-index:1}
+.stage[data-i="0"] .rain{opacity:.55}
+@keyframes rain{to{background-position:-30px 90px}}
+.flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;z-index:1}
+.stage[data-i="0"] .flash{animation:flash 6s infinite}
+@keyframes flash{0%,88%,100%{opacity:0}89%{opacity:.35}90%{opacity:0}92%{opacity:.22}93%{opacity:0}}
+.hero-copy{position:absolute;left:0;right:0;bottom:118px;z-index:3}
+.hero-copy h1{font-size:clamp(54px,8.4vw,128px);max-width:900px}
+.hero-copy h1 i{color:#cfe8d6}
+.hero-copy p{font-size:18px;max-width:470px;margin-top:20px;color:#ffffffd9}
+.hero-cta{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.hero-cta .btn-o{color:#fff;border-color:#ffffff66;backdrop-filter:blur(6px)}
+.joblog{position:absolute;right:28px;top:120px;z-index:3;width:290px;background:rgba(18,20,19,.55);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid #ffffff22;border-radius:18px;padding:18px 20px}
+.joblog .k{font-size:10px;letter-spacing:.2em;text-transform:uppercase;opacity:.7;display:flex;justify-content:space-between}
+.joblog .day{font-family:var(--sf);font-size:22px;margin-top:8px}
+.joblog .day b{font-size:64px;font-weight:400;line-height:.9;margin-left:6px}
+.joblog .ev{font-size:14px;font-weight:600;margin-top:10px}
+.joblog .det{font-size:13px;opacity:.78;margin-top:4px;line-height:1.45}
+.joblog .swap{transition:opacity .35s,transform .35s}
+.joblog.chg .swap{opacity:0;transform:translateY(6px)}
+.chapters{position:absolute;left:0;right:0;bottom:34px;z-index:3}
+.chapters ol{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.chapters li{font-size:11px;letter-spacing:.16em;text-transform:uppercase;opacity:.5;transition:opacity .4s}
+.chapters li.on{opacity:1}
+.chapters .bar{height:2px;background:#ffffff33;margin-bottom:10px;overflow:hidden}
+.chapters .bar i{display:block;height:100%;width:0;background:#fff}
+.scrollcue{position:absolute;right:28px;bottom:80px;z-index:3;font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.7;writing-mode:vertical-rl}
+
+/* stats */
+.stats{padding:64px 0;border-bottom:1px solid var(--line)}
+.stats .g{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.stats .n{font-family:var(--sf);font-size:clamp(46px,5vw,68px);line-height:1}
+.stats .l{font-size:14px;color:var(--muted);margin-top:8px}
+
+/* services bento */
+.svc{padding:120px 0}
+.svc .top{display:flex;justify-content:space-between;align-items:end;gap:40px;flex-wrap:wrap;margin-bottom:48px}
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:240px;gap:16px}
+.card{position:relative;border-radius:var(--r);overflow:hidden;background:#fff;border:1px solid var(--line);padding:26px;display:flex;flex-direction:column;justify-content:flex-end;transition:transform .3s}
+.card:hover{transform:translateY(-4px)}
+.card h3{font-family:var(--sf);font-weight:400;font-size:30px;line-height:1.05}
+.card p{font-size:14px;color:var(--muted);margin-top:8px}
+.card .num{position:absolute;top:22px;left:26px;font-size:12px;color:var(--muted);letter-spacing:.1em}
+.card.ph{color:#fff;border:0}
+.card.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.card.ph:hover img{transform:scale(1.05)}
+.card.ph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(0,0,0,.75))}
+.card.ph>*:not(img){position:relative;z-index:1}
+.card.ph p,.card.ph .num{color:#ffffffcc}
+.card.dark{background:var(--ink);color:#fff;border:0}
+.card.dark p,.card.dark .num{color:#ffffffaa}
+.b-big{grid-column:span 2;grid-row:span 2}
+.b-wide{grid-column:span 2}
+
+/* materials */
+.mat{padding:120px 0;background:var(--cream2)}
+.mat .head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:40px}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:22px}
+.tab{display:flex;align-items:center;gap:14px;text-align:left;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 14px 10px 10px;transition:background .25s,color .25s,border-color .25s}
+.tab img{width:48px;height:48px;border-radius:10px;object-fit:cover;flex:none}
+.tab b{display:block;font-family:var(--sf);font-weight:400;font-size:21px;line-height:1.05}
+.tab small{font-size:12px;color:var(--muted)}
+.tab.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.tab.on small{color:#ffffffaa}
+.matview{position:relative;border-radius:22px;overflow:hidden;background:linear-gradient(180deg,#cfe0ea 0%,#e9eef0 62%,#9bb48f 62%,#87a37c 100%);height:560px}
+.matview .sun{position:absolute;right:16%;top:60px;width:110px;height:110px;border-radius:50%;background:radial-gradient(circle,#fff6dc,#ffe7a8 60%,transparent 70%);opacity:.9}
+.matview svg.house{position:absolute;left:50%;bottom:40px;transform:translateX(-62%);width:min(820px,92%);height:auto}
+.roofpath{transition:fill .5s}
+.spec{position:absolute;right:28px;bottom:28px;width:330px;background:rgba(255,255,255,.9);backdrop-filter:blur(10px);border-radius:18px;padding:22px 24px;box-shadow:0 20px 50px rgba(0,0,0,.12)}
+.spec .k{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.spec h4{font-family:var(--sf);font-weight:400;font-size:34px;margin:4px 0 6px;line-height:1}
+.spec p{font-size:14px;color:var(--muted)}
+.spec dl{margin-top:14px;display:grid;gap:9px}
+.spec dl div{display:grid;grid-template-columns:96px 1fr 70px;align-items:center;gap:10px;font-size:13px}
+.spec dt{color:var(--muted)}
+.spec .meter{height:4px;background:var(--line);border-radius:4px;overflow:hidden}
+.spec .meter i{display:block;height:100%;background:var(--green);border-radius:4px;transition:width .6s cubic-bezier(.2,.8,.2,1)}
+.spec dd{text-align:right;font-weight:600}
+.spec .price{display:flex;justify-content:space-between;align-items:baseline;margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+.spec .price b{font-family:var(--sf);font-weight:400;font-size:30px;color:var(--ink)}
+.mat .fine{font-size:12px;color:var(--muted);margin-top:14px}
+
+/* layers */
+.layers{height:330vh;background:var(--cream)}
+.lstage{position:sticky;top:0;height:100vh;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:30px}
+.lstage .copy{position:absolute;left:28px;bottom:9vh;max-width:330px}
+.lstage .copy p{font-size:15px;color:var(--muted);margin-top:14px}
+.iso{width:100%;max-width:520px;max-height:62vh;display:block;margin:2vh 0 0 4%}
+.iso g.ly{transition:transform .35s cubic-bezier(.2,.7,.2,1),opacity .4s}
+.iso g.ly .face{transition:filter .4s}
+.iso g.ly.dim{opacity:.62}
+.llist{list-style:none;border-left:1px solid var(--line)}
+.llist li{padding:12px 0 12px 26px;position:relative;transition:opacity .4s;opacity:.35}
+.llist li:before{content:"";position:absolute;left:-1px;top:0;bottom:0;width:2px;background:var(--ink);transform:scaleY(0);transition:transform .4s;transform-origin:top}
+.llist li.on{opacity:1}.llist li.on:before{transform:scaleY(1)}
+.llist .t{font-family:var(--sf);font-size:30px;line-height:1.1}
+.llist .d{font-size:14px;color:var(--muted);max-height:0;overflow:hidden;transition:max-height .5s}
+.llist li.on .d{max-height:80px}
+.lnote{font-size:14px;color:var(--muted);margin-top:26px;max-width:340px}
+.llist small{font-size:11px;letter-spacing:.14em;color:var(--muted)}
+
+/* claims */
+.claims{background:var(--ink);color:#fff;padding:130px 0}
+.claims .serif i{color:#9fd4b4}
+.claims .lede{color:#ffffffaa}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:70px;position:relative;--prog:0}
+.steps:before{content:"";position:absolute;left:0;right:0;top:19px;height:1px;background:#ffffff26}
+.steps:after{content:"";position:absolute;left:0;top:19px;height:1px;width:calc(var(--prog)*100%);background:#9fd4b4;transition:width .2s linear}
+.step .dot{width:40px;height:40px;border-radius:50%;border:1px solid #ffffff40;display:grid;place-items:center;font-size:13px;background:var(--ink);position:relative;z-index:1;transition:background .4s,border-color .4s,color .4s}
+.step.on .dot{background:#9fd4b4;border-color:#9fd4b4;color:var(--ink)}
+.step h4{font-family:var(--sf);font-weight:400;font-size:28px;margin-top:22px;line-height:1.1}
+.step p{font-size:14px;color:#ffffffa8;margin-top:8px}
+.claimnote{margin-top:64px;display:flex;gap:18px;align-items:center;flex-wrap:wrap;font-size:14px;color:#ffffffb3}
+.claimnote b{color:#fff}
+
+/* work */
+.work{padding:120px 0 100px;overflow:hidden}
+.work .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:48px 28px 20px max(28px,calc((100vw - 1200px)/2 + 28px));scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.proj{flex:none;width:min(420px,78vw);scroll-snap-align:start}
+.proj .im{border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;position:relative}
+.proj img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.proj:hover img{transform:scale(1.04)}
+.proj .tag{position:absolute;left:14px;top:14px;background:#fff;border-radius:999px;font-size:12px;font-weight:600;padding:5px 11px}
+.proj h4{font-family:var(--sf);font-weight:400;font-size:26px;margin-top:14px;line-height:1.1}
+.proj p{font-size:14px;color:var(--muted)}
+.railnav{display:flex;gap:10px}
+.railnav button{width:48px;height:48px;border-radius:50%;border:1px solid var(--ink);background:none;font-size:18px}
+
+/* reviews */
+.rev{padding:110px 0;border-top:1px solid var(--line)}
+.rev .g{display:grid;grid-template-columns:220px 1fr;gap:60px;align-items:center}
+.badge{width:190px;height:190px;position:relative}
+.badge svg{width:100%;height:100%;animation:spin 22s linear infinite}
+.badge b{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--sf);font-weight:400;font-size:64px}
+.badge b sup{font-size:18px;font-style:italic}
+@keyframes spin{to{transform:rotate(360deg)}}
+.stars{color:var(--amber);letter-spacing:3px;font-size:15px}
+.stars span{color:var(--muted);letter-spacing:0;font-size:13px;margin-left:8px}
+.quotes{position:relative;min-height:220px;margin-top:16px}
+.q{position:absolute;inset:0;opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s;pointer-events:none}
+.q.on{opacity:1;transform:none;pointer-events:auto}
+.q blockquote{font-family:var(--sf);font-size:clamp(30px,3.4vw,46px);line-height:1.15}
+.q cite{display:block;font-style:normal;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:22px}
+.qnav{display:flex;gap:10px;margin-top:20px}
+.qnav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff}
+
+/* area + faq */
+.faq{padding:110px 0;background:var(--cream2)}
+.faq .g{display:grid;grid-template-columns:1fr 1.2fr;gap:70px}
+.towns{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.towns span{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;font-size:14px}
+details{border-bottom:1px solid var(--line);padding:22px 0}
+details summary{list-style:none;cursor:pointer;font-family:var(--sf);font-size:26px;display:flex;justify-content:space-between;gap:20px;line-height:1.2}
+details summary::-webkit-details-marker{display:none}
+details summary:after{content:"+";font-family:var(--bf);font-size:22px;transition:transform .3s}
+details[open] summary:after{transform:rotate(45deg)}
+details p{color:var(--muted);font-size:15px;margin-top:12px;max-width:560px}
+
+/* final */
+.final{background:#101211;color:#fff;padding:130px 0 0;overflow:hidden;position:relative}
+.final .bgimg{position:absolute;inset:0;opacity:.22}
+.final .bgimg img{width:100%;height:100%;object-fit:cover}
+.final .g{display:grid;grid-template-columns:1fr 460px;gap:60px;align-items:start;position:relative}
+.final h2 i{color:#9fd4b4}
+.final .lede{color:#ffffffb3}
+.final .tel{display:inline-block;font-family:var(--sf);font-size:38px;margin-top:30px;border-bottom:1px solid #ffffff55}
+form.insp{background:#fff;color:var(--ink);border-radius:22px;padding:30px}
+form.insp .k{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:16px}
+.fld{display:block;margin-bottom:14px}
+.fld span{display:block;font-size:13px;font-weight:600;margin-bottom:6px}
+.fld input,.fld select{width:100%;font:inherit;font-size:15px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:#faf8f4}
+.fld input:focus,.fld select:focus{outline:2px solid var(--green);border-color:transparent}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chk{display:flex;gap:10px;align-items:center;font-size:14px;margin:4px 0 18px}
+.chk input{width:18px;height:18px;accent-color:var(--green)}
+form.insp .btn{width:100%;justify-content:center;border:0;font-size:16px}
+form.insp .fine{font-size:12px;color:var(--muted);margin-top:12px;text-align:center}
+.thanks{display:none;text-align:center;padding:40px 10px}
+.thanks h4{font-family:var(--sf);font-weight:400;font-size:38px}
+.thanks p{color:var(--muted);margin-top:8px}
+form.insp.sent .body{display:none}form.insp.sent .thanks{display:block}
+.wordmark{font-family:var(--sf);font-size:min(23vw,330px);line-height:.78;letter-spacing:-.03em;color:#ffffff10;margin-top:110px;white-space:nowrap;text-align:center;position:relative;user-select:none}
+footer{background:#101211;color:#ffffff99;font-size:13px;border-top:1px solid #ffffff1a;padding:28px 0 36px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer a{color:#fff}
+
+/* mobile callbar */
+.callbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:none;gap:8px;transform:translateY(120%);transition:transform .4s}
+.callbar.show{transform:none}
+.callbar a{flex:1;text-align:center;padding:14px;border-radius:999px;font-weight:600;font-size:15px}
+.callbar .c1{background:#fff;color:var(--ink);box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.callbar .c2{background:var(--green);color:#fff;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+
+/* reveal */
+[data-r]{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+[data-r].in{opacity:1;transform:none}
+[data-r="2"]{transition-delay:.1s}[data-r="3"]{transition-delay:.2s}[data-r="4"]{transition-delay:.3s}
+
+@media (max-width:980px){
+  nav.main,.hd .tel,.hd .btn{display:none}
+  .menu-btn{display:block}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:220px}
+  .b-big{grid-row:span 1}
+  .mat .head,.faq .g,.final .g,.rev .g{grid-template-columns:1fr}
+  .tabs{grid-template-columns:1fr 1fr}
+  .matview{height:620px}
+  .matview svg.house{left:50%;transform:translateX(-50%);bottom:230px;width:96%}
+  .spec{left:16px;right:16px;width:auto;bottom:16px}
+  .lstage{grid-template-columns:1fr;align-content:center;gap:10px}
+  .lstage .copy{display:none}
+  .iso{max-width:420px;margin-top:0}
+  .llist li{padding:7px 0 7px 20px}.llist .t{font-size:22px}
+  .llist li:not(.on){display:none}
+  .lnote{display:none}
+  .steps{grid-template-columns:1fr 1fr;gap:36px 20px}
+  .steps:before,.steps:after{display:none}
+  .stats .g{grid-template-columns:1fr 1fr;gap:34px}
+  .joblog{top:auto;bottom:calc(100% - 330px);right:16px;left:auto;width:250px;padding:14px 16px}
+  .joblog .day b{font-size:48px}
+  .callbar{display:flex}
+}
+@media (max-width:620px){
+  .wrap{padding:0 20px}
+  .bento{grid-template-columns:1fr}
+  .b-big,.b-wide{grid-column:auto}
+  .hero-copy{bottom:96px}
+  .hero-copy p{font-size:16px}
+  .joblog{top:96px;bottom:auto;left:20px;right:auto;width:auto;max-width:280px}
+  .chapters ol{gap:8px}.chapters li{font-size:9px;letter-spacing:.08em}
+  .scrollcue{display:none}
+  .tab{padding:8px}.tab img{width:38px;height:38px}.tab b{font-size:17px}
+  .two{grid-template-columns:1fr}
+  .final{padding-top:100px}
+  .badge{width:140px;height:140px}.badge b{font-size:46px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*:before,*:after{animation:none!important;transition:none!important}
+  [data-r]{opacity:1;transform:none}
+}
+</style>
+</head>
+<body class="has-flag">
+<div class="preview-flag">Website preview by Clearwork Studio · not yet live</div>
+
+<header id="hd">
+  <div class="wrap hd">
+    <a class="logo" href="#top" aria-label="Ridgeline Roofing home">
+      <svg viewBox="0 0 30 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M2 17 15 4l13 13"/><path d="M8 17 15 10l7 7"/></svg>
+      <span>RIDGELINE<small>ROOFING · EST. 1998</small></span>
+    </a>
+    <nav class="main"><a href="#services">Services</a><a href="#roof">The roof</a><a href="#materials">Materials</a><a href="#claims">Claims</a><a href="#work">Work</a></nav>
+    <a class="tel" href="tel:+16179971322">(617) 997-1322</a>
+    <a class="btn btn-g" href="#inspect">Free inspection</a>
+    <button class="menu-btn" aria-label="Open menu" id="mb"><span></span><span></span></button>
+  </div>
+</header>
+<div class="fsmenu" id="fsm">
+  <button class="x" aria-label="Close menu" id="mx">×</button>
+  <a href="#services">Services</a><a href="#roof">The roof</a><a href="#materials">Materials</a><a href="#claims">Claims</a><a href="#work">Work</a>
+  <a class="btn btn-g" href="#inspect">Book a free inspection</a>
+</div>
+
+<!-- STORM STORY HERO -->
+<section class="story" id="top">
+  <div class="stage" id="stage" data-i="0">
+    <div class="frame on"><img src="https://images.unsplash.com/photo-1748701821466-0b9f8bf839ac?auto=format&amp;fit=crop&amp;w=2000&amp;q=70" alt="Storm cell moving over a house"/></div>
+    <div class="frame"><img src="https://images.unsplash.com/photo-1782274951165-b88199bde548?auto=format&amp;fit=crop&amp;w=2000&amp;q=70" alt="Asphalt shingles with storm damage"/></div>
+    <div class="frame"><img src="https://images.unsplash.com/photo-1635424709870-cdc6e64f0e20?auto=format&amp;fit=crop&amp;w=2000&amp;q=70" alt="Roofing crew installing new shingles"/></div>
+    <div class="frame"><img src="https://images.unsplash.com/photo-1755114203680-d39d95efa82c?auto=format&amp;fit=crop&amp;w=2000&amp;q=70" alt="Aerial view of a finished new roof"/></div>
+    <div class="rain"></div><div class="flash"></div>
+
+    <div class="joblog" id="jl">
+      <div class="k"><span>Job log · 14 Maple Ave</span><span id="jlstep">1/4</span></div>
+      <div class="swap">
+        <div class="day">Day<b id="jlday">0</b></div>
+        <div class="ev" id="jlev">Hail hits Shrewsbury</div>
+        <div class="det" id="jldet">1.75" stones, 60 mph gusts. Granule loss across the south slope.</div>
+      </div>
+    </div>
+
+    <div class="hero-copy wrap">
+      <h1 class="serif">Storms don't wait.<br/><i>Neither do we.</i></h1>
+      <p>Roof replacement, storm repair and insurance claim help across Central Massachusetts. Free inspection with a photo report, usually within 24 hours.</p>
+      <div class="hero-cta">
+        <a class="btn btn-g" href="#inspect">Book a free inspection <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        <a class="btn btn-o" href="tel:+16179971322">Call (617) 997-1322</a>
+      </div>
+    </div>
+    <div class="scrollcue">Scroll the job</div>
+    <div class="chapters wrap"><ol id="chap">
+      <li class="on"><div class="bar"><i></i></div>01 The hit</li>
+      <li><div class="bar"><i></i></div>02 Inspect</li>
+      <li><div class="bar"><i></i></div>03 Rebuild</li>
+      <li><div class="bar"><i></i></div>04 Done</li>
+    </ol></div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="wrap g">
+    <div data-r><div class="n"><span data-count="2400">0</span>+</div><div class="l">Roofs replaced since 1998</div></div>
+    <div data-r="2"><div class="n"><span data-count="4.9" data-dec="1">0</span>★</div><div class="l">From 600+ homeowner reviews</div></div>
+    <div data-r="3"><div class="n"><span data-count="50">0</span> yr</div><div class="l">Manufacturer warranty, registered for you</div></div>
+    <div data-r="4"><div class="n"><span data-count="1">0</span> day</div><div class="l">Typical tear-off to finished roof</div></div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="svc" id="services">
+  <div class="wrap">
+    <div class="top">
+      <div><div class="eyebrow" data-r>What we do</div><h2 class="serif h2" data-r>One crew.<br/><i>Every part of the roof.</i></h2></div>
+      <p class="lede" data-r="2">No subcontractors. The same in-house crew inspects, builds and comes back for the warranty, so nothing gets lost between handoffs.</p>
+    </div>
+    <div class="bento">
+      <a class="card ph b-big" href="#inspect" data-r><img src="https://images.unsplash.com/photo-1643225523483-e2c434191bba?auto=format&amp;fit=crop&amp;w=1200&amp;q=70" alt="Roofer carrying shingles across a roof"/><span class="num">01</span><h3>Roof replacement</h3><p>Full tear-off down to the deck, new underlayment, and a finished roof in a day on most homes.</p></a>
+      <a class="card dark" href="#claims" data-r="2"><span class="num">02</span><h3>Storm &amp; hail repair</h3><p>Emergency tarping within hours, then a proper fix.</p></a>
+      <a class="card" href="#claims" data-r="3"><span class="num">03</span><h3>Insurance claims</h3><p>We document the damage and meet your adjuster.</p></a>
+      <a class="card" href="#inspect" data-r="2"><span class="num">04</span><h3>Leak repair</h3><p>Flashing, boots and valleys. Found and fixed.</p></a>
+      <a class="card ph" href="#inspect" data-r="3"><img src="https://images.unsplash.com/photo-1786295866839-d17f879c65cd?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Roofer installing window flashing"/><span class="num">05</span><h3>Skylights &amp; flashing</h3><p>Chimneys, skylights and walls sealed right.</p></a>
+      <a class="card ph b-wide" href="#inspect" data-r="2"><img src="https://images.unsplash.com/photo-1566071634551-224a639a1c7d?auto=format&amp;fit=crop&amp;w=1200&amp;q=70" alt="Gutters on a white house"/><span class="num">06</span><h3>Gutters &amp; guards</h3><p>Seamless gutters cut on site, in 20+ colors.</p></a>
+      <a class="card" href="#materials" data-r="3" style="grid-column:span 2"><span class="num">07</span><h3>Metal &amp; slate</h3><p>Standing-seam metal and synthetic slate for roofs meant to outlast the mortgage.</p></a>
+    </div>
+  </div>
+</section>
+
+<!-- MATERIALS -->
+<section class="mat" id="materials">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="eyebrow" data-r>Pick your roof</div><h2 class="serif h2" data-r>Same house.<br/><i>Four roofs.</i></h2></div>
+      <p class="lede" data-r="2">See how each material changes the look of a home, what it costs, and how long it lasts, before anyone climbs a ladder.</p>
+    </div>
+    <div class="tabs" role="tablist" data-r>
+      <button class="tab on" data-m="0" role="tab"><img src="https://images.unsplash.com/photo-1791955455643-26813110f80e?auto=format&amp;fit=crop&amp;w=160&amp;q=60" alt=""/><span><b>Architectural asphalt</b><small>30 yrs · from $14k</small></span></button>
+      <button class="tab" data-m="1" role="tab"><img src="https://images.unsplash.com/photo-1673645652350-6a4c31c1c78f?auto=format&amp;fit=crop&amp;w=160&amp;q=60" alt=""/><span><b>Standing-seam metal</b><small>50 yrs · from $28k</small></span></button>
+      <button class="tab" data-m="2" role="tab"><img src="https://images.unsplash.com/photo-1603517431529-6ba96d7525bb?auto=format&amp;fit=crop&amp;w=160&amp;q=60" alt=""/><span><b>Synthetic slate</b><small>50 yrs · from $30k</small></span></button>
+      <button class="tab" data-m="3" role="tab"><img src="https://images.unsplash.com/photo-1751235332249-b84709906a4b?auto=format&amp;fit=crop&amp;w=160&amp;q=60" alt=""/><span><b>Designer shake</b><small>40 yrs · from $24k</small></span></button>
+    </div>
+    <div class="matview" data-r="2">
+      <div class="sun"></div>
+      <svg class="house" viewBox="0 0 820 440" aria-label="Illustration of the same house with the selected roof">
+        <defs>
+          <pattern id="p0" width="34" height="18" patternUnits="userSpaceOnUse"><rect width="34" height="18" fill="#3b3f42"/><rect width="34" height="2" y="16" fill="#26292b"/><rect x="16" width="2" height="16" fill="#2c3033"/><rect x="2" y="3" width="12" height="9" fill="#44494d" opacity=".6"/></pattern>
+          <pattern id="p1" width="26" height="40" patternUnits="userSpaceOnUse"><rect width="26" height="40" fill="#53606a"/><rect width="3" height="40" fill="#6d7b86"/><rect x="3" width="1.5" height="40" fill="#3f4a52"/></pattern>
+          <pattern id="p2" width="40" height="22" patternUnits="userSpaceOnUse"><rect width="40" height="22" fill="#4a4f57"/><rect width="40" height="2" y="20" fill="#2e3238"/><rect x="0" width="2" height="20" fill="#363a41"/><rect x="20" y="0" width="2" height="20" fill="#363a41" transform="translate(0,0)"/><rect x="4" y="4" width="13" height="12" fill="#565c65" opacity=".7"/><rect x="24" y="5" width="13" height="11" fill="#40454c" opacity=".7"/></pattern>
+          <pattern id="p3" width="22" height="16" patternUnits="userSpaceOnUse"><rect width="22" height="16" fill="#8a6141"/><rect width="22" height="2" y="14" fill="#5b3d27"/><rect x="9" width="1.5" height="14" fill="#6d4a31"/><rect x="2" y="2" width="5" height="10" fill="#a07452" opacity=".55"/><rect x="13" y="3" width="6" height="9" fill="#7a5337" opacity=".6"/></pattern>
+          <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></linearGradient>
+        </defs>
+        <!-- shadow -->
+        <ellipse cx="410" cy="430" rx="400" ry="12" fill="#000" opacity=".12"/>
+        <!-- garage wing -->
+        <rect x="560" y="268" width="230" height="160" fill="#f3f0ea"/>
+        <rect x="560" y="268" width="230" height="160" fill="url(#shade)"/>
+        <rect x="596" y="318" width="158" height="110" fill="#e2ddd2" stroke="#cfc8b9"/>
+        <g stroke="#cfc8b9"><line x1="596" y1="345" x2="754" y2="345"/><line x1="596" y1="372" x2="754" y2="372"/><line x1="596" y1="399" x2="754" y2="399"/></g>
+        <path class="roofpath" d="M548 274 L606 206 L760 206 L802 274 Z" fill="url(#p0)" stroke="#202224" stroke-width="2"/>
+        <!-- main house -->
+        <rect x="70" y="210" width="500" height="218" fill="#faf8f4"/>
+        <rect x="70" y="210" width="500" height="218" fill="url(#shade)"/>
+        <g fill="#eae5da">
+          <rect x="70" y="250" width="500" height="1.5"/><rect x="70" y="290" width="500" height="1.5"/><rect x="70" y="330" width="500" height="1.5"/><rect x="70" y="370" width="500" height="1.5"/><rect x="70" y="410" width="500" height="1.5"/>
+        </g>
+        <!-- windows -->
+        <g fill="#33424c" stroke="#fff" stroke-width="6">
+          <rect x="112" y="250" width="70" height="92"/><rect x="226" y="250" width="70" height="92"/><rect x="446" y="250" width="70" height="92"/>
+        </g>
+        <g fill="#2a2d2b"><rect x="98" y="250" width="12" height="92"/><rect x="184" y="250" width="12" height="92"/><rect x="212" y="250" width="12" height="92"/><rect x="298" y="250" width="12" height="92"/><rect x="432" y="250" width="12" height="92"/><rect x="518" y="250" width="12" height="92"/></g>
+        <g stroke="#fff" stroke-width="2"><line x1="147" y1="250" x2="147" y2="342"/><line x1="112" y1="296" x2="182" y2="296"/><line x1="261" y1="250" x2="261" y2="342"/><line x1="226" y1="296" x2="296" y2="296"/><line x1="481" y1="250" x2="481" y2="342"/><line x1="446" y1="296" x2="516" y2="296"/></g>
+        <!-- door + porch -->
+        <rect x="334" y="300" width="64" height="128" fill="#1f6b46"/>
+        <circle cx="386" cy="366" r="3" fill="#e8c27a"/>
+        <rect x="318" y="290" width="96" height="10" fill="#e9e4d9"/>
+        <rect x="70" y="420" width="500" height="8" fill="#d8d1c3"/>
+        <!-- main roof -->
+        <path class="roofpath" d="M44 216 L170 70 L470 70 L596 216 Z" fill="url(#p0)" stroke="#202224" stroke-width="2"/>
+        <rect x="40" y="214" width="560" height="6" fill="#e9e4d9"/>
+        <!-- dormers -->
+        <g>
+          <path d="M196 156 L236 112 L276 156 Z" fill="#faf8f4"/><rect x="200" y="150" width="72" height="44" fill="#faf8f4"/>
+          <rect x="220" y="158" width="32" height="32" fill="#33424c" stroke="#fff" stroke-width="4"/>
+          <path class="roofpath" d="M188 160 L236 106 L284 160 Z" fill="url(#p0)" stroke="#202224" stroke-width="2"/>
+          <path d="M364 156 L404 112 L444 156 Z" fill="#faf8f4"/><rect x="368" y="150" width="72" height="44" fill="#faf8f4"/>
+          <rect x="388" y="158" width="32" height="32" fill="#33424c" stroke="#fff" stroke-width="4"/>
+          <path class="roofpath" d="M356 160 L404 106 L452 160 Z" fill="url(#p0)" stroke="#202224" stroke-width="2"/>
+        </g>
+        <!-- chimney -->
+        <rect x="420" y="38" width="38" height="62" fill="#8e5a45"/><rect x="414" y="32" width="50" height="9" fill="#6f4434"/>
+        <!-- ridge -->
+        <rect x="168" y="66" width="304" height="6" rx="2" fill="#1d1f20" opacity=".55"/>
+        <!-- shrubs -->
+        <g fill="#5f7f55"><circle cx="96" cy="420" r="26"/><circle cx="130" cy="426" r="20"/><circle cx="290" cy="424" r="22"/><circle cx="530" cy="422" r="24"/></g>
+        <g fill="#6f9165"><circle cx="110" cy="412" r="16"/><circle cx="300" cy="416" r="13"/><circle cx="540" cy="414" r="14"/></g>
+      </svg>
+      <div class="spec" id="spec">
+        <div class="k" id="sk">Most popular</div>
+        <h4 id="sn">Architectural asphalt</h4>
+        <p id="sd">Dimensional shingles with deep shadow lines. The best value for most New England homes.</p>
+        <dl>
+          <div><dt>Lifespan</dt><dd class="meter"><i id="m0"></i></dd><dd id="v0">30 yrs</dd></div>
+          <div><dt>Wind rating</dt><dd class="meter"><i id="m1"></i></dd><dd id="v1">130 mph</dd></div>
+          <div><dt>Hail impact</dt><dd class="meter"><i id="m2"></i></dd><dd id="v2">Class 3</dd></div>
+        </dl>
+        <div class="price"><span>Typical 2,000 sq ft home</span><b id="sp">$14k–$22k</b></div>
+      </div>
+    </div>
+    <p class="fine">Price ranges are typical for a 2,000 sq ft home in Central MA and are for planning only. Your free inspection includes an exact, fixed quote.</p>
+  </div>
+</section>
+
+<!-- LAYERS -->
+<section class="layers" id="roof">
+  <div class="wrap lstage" id="lstage">
+    <div>
+      <div class="eyebrow">Inside a Ridgeline roof</div>
+      <h2 class="serif h2">Six layers.<br/><i>No shortcuts.</i></h2>
+      <svg class="iso" id="iso" viewBox="110 40 380 470" aria-label="Exploded view of the six layers of a roof">
+        <defs>
+          <pattern id="wood" width="60" height="12" patternUnits="userSpaceOnUse"><rect width="60" height="12" fill="#c99a62"/><rect width="60" height="1.2" fill="#a77942"/><rect x="38" width="1.2" height="12" fill="#a77942"/></pattern>
+          <pattern id="shg" width="28" height="14" patternUnits="userSpaceOnUse"><rect width="28" height="14" fill="#33373b"/><rect width="28" height="1.6" y="12.4" fill="#1d2023"/><rect x="13" width="1.6" height="12.4" fill="#25292c"/><rect x="2" y="2" width="9" height="8" fill="#41464b" opacity=".7"/></pattern>
+          <pattern id="und" width="40" height="16" patternUnits="userSpaceOnUse"><rect width="40" height="16" fill="#dde3e6"/><rect x="4" y="6" width="18" height="2" fill="#9fb0b8"/></pattern>
+        </defs>
+        <g id="layerset"></g>
+      </svg>
+    </div>
+    <div>
+      <ol class="llist" id="llist">
+        <li data-l="5"><small>06</small><div class="t">Ridge vent</div><div class="d">Lets hot, wet attic air out along the peak, so the deck doesn't rot from the inside.</div></li>
+        <li data-l="4"><small>05</small><div class="t">Architectural shingles</div><div class="d">Six nails per shingle, not four. Rated for 130 mph winds.</div></li>
+        <li data-l="3"><small>04</small><div class="t">Drip edge</div><div class="d">Metal along every edge, steering water into the gutters instead of the fascia.</div></li>
+        <li data-l="2"><small>03</small><div class="t">Synthetic underlayment</div><div class="d">A tear-proof second barrier under the whole roof. Felt paper doesn't come close.</div></li>
+        <li data-l="1"><small>02</small><div class="t">Ice &amp; water shield</div><div class="d">Self-sealing membrane at eaves and valleys, where New England ice dams start.</div></li>
+        <li data-l="0"><small>01</small><div class="t">Solid decking</div><div class="d">We replace every soft or rotted board, and the price is on your quote up front.</div></li>
+      </ol>
+      <p class="lnote">Most leaks start in the layers you never see. We never skip one.</p>
+    </div>
+      </div>
+</section>
+
+<!-- CLAIMS -->
+<section class="claims" id="claims">
+  <div class="wrap">
+    <div class="eyebrow" style="color:#ffffff99" data-r>Insurance claims</div>
+    <h2 class="serif h2" data-r>Denied once?<br/><i>Let us look again.</i></h2>
+    <p class="lede" data-r="2">Storm claims get denied when the damage isn't documented well. We photograph every hit, write it up the way adjusters read it, and stand on the roof with them.</p>
+    <div class="steps" id="steps">
+      <div class="step"><div class="dot">1</div><h4>Free inspection</h4><p>Drone photos plus a hands-on check of every slope, usually within 24 hours.</p></div>
+      <div class="step"><div class="dot">2</div><h4>Photo report</h4><p>Marked-up photos and measurements, in your inbox the same day.</p></div>
+      <div class="step"><div class="dot">3</div><h4>Adjuster meeting</h4><p>We meet your adjuster on site and walk them through every hit.</p></div>
+      <div class="step"><div class="dot">4</div><h4>Build &amp; warranty</h4><p>You pay your deductible. We build, clean up and register your warranty.</p></div>
+    </div>
+    <div class="claimnote" data-r><b>Works with every major insurer.</b> We never ask you to sign anything before your inspection.</div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section class="work" id="work">
+  <div class="wrap top">
+    <div><div class="eyebrow" data-r>Recent work</div><h2 class="serif h2" data-r>Roofs we're<br/><i>proud to sign.</i></h2></div>
+    <div class="railnav"><button aria-label="Previous project" data-rail="-1">←</button><button aria-label="Next project" data-rail="1">→</button></div>
+  </div>
+  <div class="rail" id="rail">
+    <article class="proj" data-r><div class="im"><img src="https://images.unsplash.com/photo-1787094497609-5efe6029b950?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="White colonial home with a new roof"/><span class="tag">Asphalt · 1 day</span></div><h4>Colonial, Shrewsbury</h4><p>Hail claim, approved on re-inspection</p></article>
+    <article class="proj" data-r="2"><div class="im"><img src="https://images.unsplash.com/photo-1778798387913-2e6ce56cda73?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Farmhouse with a blue metal roof"/><span class="tag">Standing-seam · 3 days</span></div><h4>Farmhouse, Grafton</h4><p>Asphalt to metal conversion</p></article>
+    <article class="proj" data-r="3"><div class="im"><img src="https://images.unsplash.com/photo-1779941373840-a93f6e0d5db0?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Grey metal roof with a dormer"/><span class="tag">Metal · 2 days</span></div><h4>Cape, Westborough</h4><p>New dormer flashing and ice shield</p></article>
+    <article class="proj" data-r="4"><div class="im"><img src="https://images.unsplash.com/photo-1778235765575-163a9eced952?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Slate roof with five dormers"/><span class="tag">Synthetic slate · 4 days</span></div><h4>Victorian, Worcester</h4><p>Five dormers, copper valleys</p></article>
+    <article class="proj"><div class="im"><img src="https://images.unsplash.com/photo-1590365876016-da05ac533e83?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Asphalt roof with a gable vent"/><span class="tag">Asphalt · 1 day</span></div><h4>Ranch, Northborough</h4><p>Leak repair turned full replacement</p></article>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="rev">
+  <div class="wrap g">
+    <div class="badge" data-r>
+      <svg viewBox="0 0 200 200"><defs><path id="circ" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs><text font-family="Inter" font-size="13" letter-spacing="5.2" fill="#1a1c1b"><textPath href="#circ">WARRANTY · RIDGELINE ROOFING · WARRANTY · RIDGELINE ·</textPath></text></svg>
+      <b>50<sup>yr</sup></b>
+    </div>
+    <div>
+      <div class="stars">★★★★★<span>4.9 from 600+ homeowners</span></div>
+      <div class="quotes" id="quotes">
+        <div class="q on"><blockquote>"They found hail damage two other companies missed, met our adjuster, and the claim went from denied to approved."</blockquote><cite>Renee &amp; Paul D. · Storm claim, Shrewsbury</cite></div>
+        <div class="q"><blockquote>"Crew showed up at 7, the new roof was on by 5, and the yard was cleaner than when they arrived."</blockquote><cite>Marcus T. · Replacement, Grafton</cite></div>
+        <div class="q"><blockquote>"The photo report showed us exactly what was wrong. No pressure, no upsell, just a fair fixed price."</blockquote><cite>Linda K. · Leak repair, Westborough</cite></div>
+      </div>
+      <div class="qnav"><button aria-label="Previous review" data-q="-1">←</button><button aria-label="Next review" data-q="1">→</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- AREA + FAQ -->
+<section class="faq">
+  <div class="wrap g">
+    <div>
+      <div class="eyebrow" data-r>Service area</div>
+      <h2 class="serif h2" data-r>Close by,<br/><i>on call.</i></h2>
+      <p class="lede" data-r="2">Based in Shrewsbury and on roofs across Central Massachusetts. Emergency tarping 7 days a week.</p>
+      <div class="towns" data-r="3"><span>Shrewsbury</span><span>Worcester</span><span>Grafton</span><span>Westborough</span><span>Northborough</span><span>Boylston</span><span>Millbury</span><span>Auburn</span><span>Holden</span><span>Marlborough</span></div>
+    </div>
+    <div>
+      <details open><summary>How long does a roof replacement take?</summary><p>Most asphalt roofs are torn off and finished in one day. Metal and slate take two to four days. We tarp and protect your landscaping either way.</p></details>
+      <details><summary>Will insurance cover my roof?</summary><p>If the damage is from a storm, often yes. Our free inspection tells you whether it's worth filing, and we document everything your adjuster needs.</p></details>
+      <details><summary>Do I need to be home?</summary><p>Only for the first walkthrough. After that we send photo updates and a final report.</p></details>
+      <details><summary>What does the warranty cover?</summary><p>Materials for up to 50 years through the manufacturer, plus our own 10-year workmanship warranty.</p></details>
+      <details><summary>Do you offer financing?</summary><p>Yes, with monthly plans from 0% APR for qualified homeowners. Ask during your inspection.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final" id="inspect">
+  <div class="bgimg"><img src="https://images.unsplash.com/photo-1488226941561-6d7a806ae42a?auto=format&amp;fit=crop&amp;w=1800&amp;q=60" alt=""/></div>
+  <div class="wrap g">
+    <div>
+      <div class="eyebrow" style="color:#ffffff99" data-r>Free inspection</div>
+      <h2 class="serif h2" data-r>Had a storm?<br/><i>Let's look.</i></h2>
+      <p class="lede" data-r="2">Tell us about the roof. We'll come out, usually within 24 hours, and send a photo report whether you hire us or not.</p>
+      <a class="tel" href="tel:+16179971322" data-r="3">(617) 997-1322</a>
+    </div>
+    <form class="insp" id="form" data-r="2">
+      <div class="body">
+        <div class="k">Book your free inspection</div>
+        <div class="two"><label class="fld"><span>Name</span><input required autocomplete="name"/></label><label class="fld"><span>Phone</span><input required type="tel" autocomplete="tel" placeholder="(617) 555-"/></label></div>
+        <label class="fld"><span>Property address</span><input required autocomplete="street-address"/></label>
+        <label class="fld"><span>What's going on?</span><select><option>Storm or hail damage</option><option>Active leak</option><option>Roof is getting old</option><option>Not sure, just want it checked</option></select></label>
+        <label class="chk"><input type="checkbox" checked/> I'd like help with an insurance claim</label>
+        <button class="btn btn-g" type="submit">Book my free inspection</button>
+        <p class="fine">No obligation. We'll call to confirm a time.</p>
+      </div>
+      <div class="thanks"><h4>You're booked in.</h4><p>We'll call within the hour to set a time.</p></div>
+    </form>
+  </div>
+  <div class="wordmark" aria-hidden="true">Ridgeline</div>
+</section>
+<footer><div class="wrap"><span>© 2026 Ridgeline Roofing · Shrewsbury, MA · MA HIC #000000 · info@ridgelineroofingshrewsbury.com</span><span><a href="tel:+16179971322">(617) 997-1322</a></span></div></footer>
+
+<div class="callbar" id="cb"><a class="c1" href="tel:+16179971322">Call now</a><a class="c2" href="#inspect">Free inspection</a></div>
+
+<script>
+(function(){
+  var RM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var hd=document.getElementById('hd'), stage=document.getElementById('stage'), story=document.querySelector('.story');
+  var frames=[].slice.call(stage.querySelectorAll('.frame')), chap=[].slice.call(document.querySelectorAll('#chap li'));
+  var log=[
+    ['0','Hail hits Shrewsbury','1.75" stones, 60 mph gusts. Granule loss across the south slope.'],
+    ['1','Drone inspection','31 hits per 10 sq ft on the south slope. Photo report sent the same afternoon.'],
+    ['9','Claim approved, crew on site','Tear-off at 7am. Rotted decking replaced, ice shield and underlayment down.'],
+    ['9','New roof, same day','Final walkthrough at 5pm. Magnetic nail sweep. 50-year warranty registered.']
+  ];
+  var jl=document.getElementById('jl'), cur=-1;
+  function setStage(i){
+    if(i===cur) return; cur=i; stage.dataset.i=i;
+    frames.forEach(function(f,k){f.classList.toggle('on',k===i)});
+    chap.forEach(function(c,k){c.classList.toggle('on',k<=i)});
+    jl.classList.add('chg');
+    setTimeout(function(){
+      document.getElementById('jlday').textContent=log[i][0];
+      document.getElementById('jlev').textContent=log[i][1];
+      document.getElementById('jldet').textContent=log[i][2];
+      document.getElementById('jlstep').textContent=(i+1)+'/4';
+      jl.classList.remove('chg');
+    },RM?0:260);
+  }
+
+  // layers
+  var LY=[
+    {n:'decking',fill:'url(#wood)',side:'#9b733f'},
+    {n:'ice',fill:'#2f3a46',side:'#1f2730'},
+    {n:'under',fill:'url(#und)',side:'#aab6bc'},
+    {n:'drip',fill:'#b9c0c4',side:'#8d969b',drip:1},
+    {n:'shingle',fill:'url(#shg)',side:'#1b1e21'},
+    {n:'ridge',fill:'#222528',side:'#141618',ridge:1}
+  ];
+  var set=document.getElementById('layerset'), NS='http://www.w3.org/2000/svg', groups=[];
+  // isometric slab: top face parallelogram
+  function slab(g,o){
+    var x=150,y=360,w=250,d=96,t=o.ridge?14:(o.drip?6:10);
+    var dx=w*0.866, dy=w*0.5, ex=d*0.866, ey=d*0.5;
+    var A=[x,y],B=[x+dx,y+dy],C=[x+dx+ex,y+dy-ey],D=[x+ex,y-ey];
+    if(o.ridge){ // narrow strip along the top
+      var k=0.42,k2=0.58; A=[x+ex*k,y-ey*k];B=[x+dx+ex*k,y+dy-ey*k];C=[x+dx+ex*k2,y+dy-ey*k2];D=[x+ex*k2,y-ey*k2];
+    }
+    if(o.drip){ // L-strip along front + left edges
+      var p=[A,B,[B[0]+ex*.07,B[1]-ey*.07],[A[0]+ex*.07,A[1]-ey*.07]];
+      add(g,'path',{d:poly(p),fill:o.fill,class:'face'});
+      add(g,'path',{d:poly([A,B,[B[0],B[1]+t],[A[0],A[1]+t]]),fill:o.side});
+      var q=[A,D,[D[0]+dx*.04,D[1]+dy*.04],[A[0]+dx*.04,A[1]+dy*.04]];
+      add(g,'path',{d:poly(q),fill:o.fill});
+      return;
+    }
+    add(g,'path',{d:poly([A,B,[B[0],B[1]+t],[A[0],A[1]+t]]),fill:o.side});
+    add(g,'path',{d:poly([B,C,[C[0],C[1]+t],[B[0],B[1]+t]]),fill:o.side,opacity:.8});
+    add(g,'path',{d:poly([A,B,C,D]),fill:o.fill,class:'face',stroke:'rgba(0,0,0,.18)','stroke-width':1});
+    if(o.ridge){
+      for(var s=0.08;s<1;s+=0.08){var a=[A[0]+(B[0]-A[0])*s,A[1]+(B[1]-A[1])*s],b=[D[0]+(C[0]-D[0])*s,D[1]+(C[1]-D[1])*s];add(g,'line',{x1:a[0],y1:a[1],x2:b[0],y2:b[1],stroke:'#3a3e42','stroke-width':2});}
+    }
+  }
+  function poly(p){return 'M'+p.map(function(q){return q[0].toFixed(1)+' '+q[1].toFixed(1)}).join(' L')+' Z'}
+  function add(g,tag,at){var e=document.createElementNS(NS,tag);for(var k in at)e.setAttribute(k,at[k]);g.appendChild(e);return e}
+  LY.forEach(function(o,i){var g=add(set,'g',{class:'ly'});slab(g,o);groups.push(g)});
+  var lsec=document.querySelector('.layers'), items=[].slice.call(document.querySelectorAll('#llist li'));
+  function layers(p){ // p 0..1
+    var spread=Math.min(1,p*1.6); // explode in first ~60%
+    var act=Math.min(5,Math.floor(p*6.2));
+    var activeL=5-act; // walk the list top → bottom
+    groups.forEach(function(g,i){
+      var base=-i*9, off=-i*40*spread, pull=(p>0.02&&i===activeL)?-26:0;
+      g.style.transform='translate('+pull+'px,'+(base+off+pull*0.5)+'px)';
+      g.classList.toggle('dim', p>0.02 && i!==activeL);
+    });
+    items.forEach(function(li){li.classList.toggle('on', +li.dataset.l===activeL)});
+  }
+
+  var steps=document.getElementById('steps'), stepEls=[].slice.call(steps.children), cb=document.getElementById('cb');
+  function tick(){
+    var vh=innerHeight, y=scrollY;
+    hd.classList.toggle('solid', y>story.offsetTop+story.offsetHeight-vh-80);
+    // story
+    var r=story.getBoundingClientRect(), tot=story.offsetHeight-vh, p=Math.min(1,Math.max(0,-r.top/tot));
+    var i=Math.min(3,Math.floor(p*4)); setStage(i);
+    chap.forEach(function(c,k){var bp=Math.min(1,Math.max(0,p*4-k)); c.querySelector('.bar i').style.width=(bp*100)+'%'});
+    // layers
+    var lr=lsec.getBoundingClientRect(), lt=lsec.offsetHeight-vh; layers(Math.min(1,Math.max(0,-lr.top/lt)));
+    // steps
+    var sr=steps.getBoundingClientRect(), sp=Math.min(1,Math.max(0,(vh*0.8-sr.top)/(vh*0.6)));
+    steps.style.setProperty('--prog',sp); stepEls.forEach(function(s,k){s.classList.toggle('on',sp>=k/3-0.001&&sp>0)});
+    cb.classList.toggle('show', y>story.offsetTop+story.offsetHeight-vh && document.getElementById('inspect').getBoundingClientRect().top>vh*0.5);
+  }
+  var q=false; addEventListener('scroll',function(){if(!q){q=true;requestAnimationFrame(function(){q=false;tick()})}},{passive:true});
+  addEventListener('resize',tick); tick();
+
+  // materials
+  var M=[
+    {k:'Most popular',n:'Architectural asphalt',d:'Dimensional shingles with deep shadow lines. The best value for most New England homes.',m:[60,72,60],v:['30 yrs','130 mph','Class 3'],p:'$14k–$22k',f:'url(#p0)'},
+    {k:'Longest lasting',n:'Standing-seam metal',d:'Hidden fasteners, sheds snow, and handles a nor\'easter without blinking.',m:[100,85,100],v:['50 yrs','140 mph','Class 4'],p:'$28k–$40k',f:'url(#p1)'},
+    {k:'The slate look',n:'Synthetic slate',d:'The look of real slate at a fraction of the weight, with no cracked tiles.',m:[100,66,100],v:['50 yrs','110 mph','Class 4'],p:'$30k–$42k',f:'url(#p2)'},
+    {k:'Warm & classic',n:'Designer shake',d:'Cedar-style texture without the rot or the upkeep. Made for Capes and colonials.',m:[80,66,60],v:['40 yrs','110 mph','Class 3'],p:'$24k–$31k',f:'url(#p3)'}
+  ];
+  var tabs=[].slice.call(document.querySelectorAll('.tab')), roofs=[].slice.call(document.querySelectorAll('.roofpath'));
+  function mat(i){
+    var o=M[i]; tabs.forEach(function(t,k){t.classList.toggle('on',k===i);t.setAttribute('aria-selected',k===i)});
+    roofs.forEach(function(r){r.setAttribute('fill',o.f)});
+    ['sk','sn','sd','sp'].forEach(function(id,k){document.getElementById(id).textContent=[o.k,o.n,o.d,o.p][k]});
+    o.m.forEach(function(w,k){document.getElementById('m'+k).style.width=w+'%';document.getElementById('v'+k).textContent=o.v[k]});
+  }
+  tabs.forEach(function(t,k){t.addEventListener('click',function(){mat(k)})}); mat(0);
+
+  // reviews
+  var qs=[].slice.call(document.querySelectorAll('.q')), qi=0, qt;
+  function showQ(n){qi=(n+qs.length)%qs.length;qs.forEach(function(e,k){e.classList.toggle('on',k===qi)})}
+  function auto(){clearInterval(qt);qt=setInterval(function(){showQ(qi+1)},6500)}
+  [].forEach.call(document.querySelectorAll('[data-q]'),function(b){b.addEventListener('click',function(){showQ(qi+ +b.dataset.q);auto()})}); auto();
+
+  // rail
+  var rail=document.getElementById('rail');
+  [].forEach.call(document.querySelectorAll('[data-rail]'),function(b){b.addEventListener('click',function(){rail.scrollBy({left:+b.dataset.rail*440,behavior:'smooth'})})});
+
+  // reveal + counters
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target);
+    [].forEach.call(e.target.querySelectorAll('[data-count]'),count)})},{threshold:.15,rootMargin:'0px 0px -40px 0px'});
+  [].forEach.call(document.querySelectorAll('[data-r]'),function(el){io.observe(el)});
+  function count(el){var to=+el.dataset.count,dec=+(el.dataset.dec||0),t0=null,dur=RM?1:1400;
+    function f(t){if(!t0)t0=t;var k=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-k,3),v=to*e;el.textContent=dec?v.toFixed(dec):Math.round(v).toLocaleString();if(k<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+  setTimeout(function(){[].forEach.call(document.querySelectorAll('[data-r]'),function(el){var r=el.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0){el.classList.add('in');[].forEach.call(el.querySelectorAll('[data-count]'),function(c){if(c.textContent==='0')count(c)})}})},500);
+
+  // menu
+  var fsm=document.getElementById('fsm');
+  document.getElementById('mb').onclick=function(){fsm.classList.add('open')};
+  document.getElementById('mx').onclick=function(){fsm.classList.remove('open')};
+  [].forEach.call(fsm.querySelectorAll('a'),function(a){a.addEventListener('click',function(){fsm.classList.remove('open')})});
+
+  // form
+  document.getElementById('form').addEventListener('submit',function(e){e.preventDefault();this.classList.add('sent')});
+})();
+</script>
+</body>
+</html>
