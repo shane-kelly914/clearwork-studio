@@ -134,11 +134,11 @@ nav.main a{opacity:.85}nav.main a:hover{opacity:1}
 .tab small{font-size:12px;color:var(--muted)}
 .tab.on{background:var(--ink);color:#fff;border-color:var(--ink)}
 .tab.on small{color:#ffffffaa}
-.matview{position:relative;border-radius:22px;overflow:hidden;background:linear-gradient(180deg,#cfe0ea 0%,#e9eef0 62%,#9bb48f 62%,#87a37c 100%);height:560px}
-.matview .sun{position:absolute;right:16%;top:60px;width:110px;height:110px;border-radius:50%;background:radial-gradient(circle,#fff6dc,#ffe7a8 60%,transparent 70%);opacity:.9}
-.matview svg.house{position:absolute;left:50%;bottom:40px;transform:translateX(-62%);width:min(820px,92%);height:auto}
-.roofpath{transition:fill .5s}
-.spec{position:absolute;right:28px;bottom:28px;width:330px;background:rgba(255,255,255,.9);backdrop-filter:blur(10px);border-radius:18px;padding:22px 24px;box-shadow:0 20px 50px rgba(0,0,0,.12)}
+.matview{position:relative;border-radius:22px;overflow:hidden;background:#2a2d2b;height:600px}
+.mimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .8s,transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.mimg.on{opacity:1;transform:none}
+.matview:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 45%,rgba(0,0,0,.25));pointer-events:none}
+.spec{z-index:2;position:absolute;right:28px;bottom:28px;width:330px;background:rgba(255,255,255,.9);backdrop-filter:blur(10px);border-radius:18px;padding:22px 24px;box-shadow:0 20px 50px rgba(0,0,0,.12)}
 .spec .k{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
 .spec h4{font-family:var(--sf);font-weight:400;font-size:34px;margin:4px 0 6px;line-height:1}
 .spec p{font-size:14px;color:var(--muted)}
@@ -277,8 +277,8 @@ footer a{color:#fff}
   .b-big{grid-row:span 1}
   .mat .head,.faq .g,.final .g,.rev .g{grid-template-columns:1fr}
   .tabs{grid-template-columns:1fr 1fr}
-  .matview{height:620px}
-  .matview svg.house{left:50%;transform:translateX(-50%);bottom:230px;width:96%}
+  .matview{height:640px}
+  .mimg{height:56%}
   .spec{left:16px;right:16px;width:auto;bottom:16px}
   .lstage{grid-template-columns:1fr;align-content:center;gap:10px}
   .lstage .copy{display:none}
@@ -409,8 +409,8 @@ footer a{color:#fff}
 <section class="mat" id="materials">
   <div class="wrap">
     <div class="head">
-      <div><div class="eyebrow" data-r>Pick your roof</div><h2 class="serif h2" data-r>Same house.<br/><i>Four roofs.</i></h2></div>
-      <p class="lede" data-r="2">See how each material changes the look of a home, what it costs, and how long it lasts, before anyone climbs a ladder.</p>
+      <div><div class="eyebrow" data-r>Pick your roof</div><h2 class="serif h2" data-r>Four roofs.<br/><i>Your call.</i></h2></div>
+      <p class="lede" data-r="2">Compare how each material looks, what it costs, and how long it lasts, before anyone climbs a ladder.</p>
     </div>
     <div class="tabs" role="tablist" data-r>
       <button class="tab on" data-m="0" role="tab"><img src="https://images.unsplash.com/photo-1791955455643-26813110f80e?auto=format&amp;fit=crop&amp;w=160&amp;q=60" alt=""/><span><b>Architectural asphalt</b><small>30 yrs · from $14k</small></span></button>
@@ -419,60 +419,10 @@ footer a{color:#fff}
       <button class="tab" data-m="3" role="tab"><img src="https://images.unsplash.com/photo-1751235332249-b84709906a4b?auto=format&amp;fit=crop&amp;w=160&amp;q=60" alt=""/><span><b>Designer shake</b><small>40 yrs · from $24k</small></span></button>
     </div>
     <div class="matview" data-r="2">
-      <div class="sun"></div>
-      <svg class="house" viewBox="0 0 820 440" aria-label="Illustration of the same house with the selected roof">
-        <defs>
-          <pattern id="p0" width="34" height="18" patternUnits="userSpaceOnUse"><rect width="34" height="18" fill="#3b3f42"/><rect width="34" height="2" y="16" fill="#26292b"/><rect x="16" width="2" height="16" fill="#2c3033"/><rect x="2" y="3" width="12" height="9" fill="#44494d" opacity=".6"/></pattern>
-          <pattern id="p1" width="26" height="40" patternUnits="userSpaceOnUse"><rect width="26" height="40" fill="#53606a"/><rect width="3" height="40" fill="#6d7b86"/><rect x="3" width="1.5" height="40" fill="#3f4a52"/></pattern>
-          <pattern id="p2" width="40" height="22" patternUnits="userSpaceOnUse"><rect width="40" height="22" fill="#4a4f57"/><rect width="40" height="2" y="20" fill="#2e3238"/><rect x="0" width="2" height="20" fill="#363a41"/><rect x="20" y="0" width="2" height="20" fill="#363a41" transform="translate(0,0)"/><rect x="4" y="4" width="13" height="12" fill="#565c65" opacity=".7"/><rect x="24" y="5" width="13" height="11" fill="#40454c" opacity=".7"/></pattern>
-          <pattern id="p3" width="22" height="16" patternUnits="userSpaceOnUse"><rect width="22" height="16" fill="#8a6141"/><rect width="22" height="2" y="14" fill="#5b3d27"/><rect x="9" width="1.5" height="14" fill="#6d4a31"/><rect x="2" y="2" width="5" height="10" fill="#a07452" opacity=".55"/><rect x="13" y="3" width="6" height="9" fill="#7a5337" opacity=".6"/></pattern>
-          <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></linearGradient>
-        </defs>
-        <!-- shadow -->
-        <ellipse cx="410" cy="430" rx="400" ry="12" fill="#000" opacity=".12"/>
-        <!-- garage wing -->
-        <rect x="560" y="268" width="230" height="160" fill="#f3f0ea"/>
-        <rect x="560" y="268" width="230" height="160" fill="url(#shade)"/>
-        <rect x="596" y="318" width="158" height="110" fill="#e2ddd2" stroke="#cfc8b9"/>
-        <g stroke="#cfc8b9"><line x1="596" y1="345" x2="754" y2="345"/><line x1="596" y1="372" x2="754" y2="372"/><line x1="596" y1="399" x2="754" y2="399"/></g>
-        <path class="roofpath" d="M548 274 L606 206 L760 206 L802 274 Z" fill="url(#p0)" stroke="#202224" stroke-width="2"/>
-        <!-- main house -->
-        <rect x="70" y="210" width="500" height="218" fill="#faf8f4"/>
-        <rect x="70" y="210" width="500" height="218" fill="url(#shade)"/>
-        <g fill="#eae5da">
-          <rect x="70" y="250" width="500" height="1.5"/><rect x="70" y="290" width="500" height="1.5"/><rect x="70" y="330" width="500" height="1.5"/><rect x="70" y="370" width="500" height="1.5"/><rect x="70" y="410" width="500" height="1.5"/>
-        </g>
-        <!-- windows -->
-        <g fill="#33424c" stroke="#fff" stroke-width="6">
-          <rect x="112" y="250" width="70" height="92"/><rect x="226" y="250" width="70" height="92"/><rect x="446" y="250" width="70" height="92"/>
-        </g>
-        <g fill="#2a2d2b"><rect x="98" y="250" width="12" height="92"/><rect x="184" y="250" width="12" height="92"/><rect x="212" y="250" width="12" height="92"/><rect x="298" y="250" width="12" height="92"/><rect x="432" y="250" width="12" height="92"/><rect x="518" y="250" width="12" height="92"/></g>
-        <g stroke="#fff" stroke-width="2"><line x1="147" y1="250" x2="147" y2="342"/><line x1="112" y1="296" x2="182" y2="296"/><line x1="261" y1="250" x2="261" y2="342"/><line x1="226" y1="296" x2="296" y2="296"/><line x1="481" y1="250" x2="481" y2="342"/><line x1="446" y1="296" x2="516" y2="296"/></g>
-        <!-- door + porch -->
-        <rect x="334" y="300" width="64" height="128" fill="#1f6b46"/>
-        <circle cx="386" cy="366" r="3" fill="#e8c27a"/>
-        <rect x="318" y="290" width="96" height="10" fill="#e9e4d9"/>
-        <rect x="70" y="420" width="500" height="8" fill="#d8d1c3"/>
-        <!-- main roof -->
-        <path class="roofpath" d="M44 216 L170 70 L470 70 L596 216 Z" fill="url(#p0)" stroke="#202224" stroke-width="2"/>
-        <rect x="40" y="214" width="560" height="6" fill="#e9e4d9"/>
-        <!-- dormers -->
-        <g>
-          <path d="M196 156 L236 112 L276 156 Z" fill="#faf8f4"/><rect x="200" y="150" width="72" height="44" fill="#faf8f4"/>
-          <rect x="220" y="158" width="32" height="32" fill="#33424c" stroke="#fff" stroke-width="4"/>
-          <path class="roofpath" d="M188 160 L236 106 L284 160 Z" fill="url(#p0)" stroke="#202224" stroke-width="2"/>
-          <path d="M364 156 L404 112 L444 156 Z" fill="#faf8f4"/><rect x="368" y="150" width="72" height="44" fill="#faf8f4"/>
-          <rect x="388" y="158" width="32" height="32" fill="#33424c" stroke="#fff" stroke-width="4"/>
-          <path class="roofpath" d="M356 160 L404 106 L452 160 Z" fill="url(#p0)" stroke="#202224" stroke-width="2"/>
-        </g>
-        <!-- chimney -->
-        <rect x="420" y="38" width="38" height="62" fill="#8e5a45"/><rect x="414" y="32" width="50" height="9" fill="#6f4434"/>
-        <!-- ridge -->
-        <rect x="168" y="66" width="304" height="6" rx="2" fill="#1d1f20" opacity=".55"/>
-        <!-- shrubs -->
-        <g fill="#5f7f55"><circle cx="96" cy="420" r="26"/><circle cx="130" cy="426" r="20"/><circle cx="290" cy="424" r="22"/><circle cx="530" cy="422" r="24"/></g>
-        <g fill="#6f9165"><circle cx="110" cy="412" r="16"/><circle cx="300" cy="416" r="13"/><circle cx="540" cy="414" r="14"/></g>
-      </svg>
+      <img class="mimg on" src="https://images.unsplash.com/photo-1688573156630-950f631f1c38?auto=format&amp;fit=crop&amp;w=1800&amp;q=70" alt="Colonial home with an architectural asphalt roof" loading="eager"/>
+      <img class="mimg" src="https://images.unsplash.com/photo-1787672358119-25cb4c768d14?auto=format&amp;fit=crop&amp;w=1800&amp;q=70" alt="Home with a standing-seam metal roof" loading="lazy"/>
+      <img class="mimg" src="https://images.unsplash.com/photo-1789265176945-f8eda3e598a6?auto=format&amp;fit=crop&amp;w=1800&amp;q=70" alt="Slate roof with two gabled dormers" loading="lazy"/>
+      <img class="mimg" src="https://images.unsplash.com/photo-1688375511025-c8201b098902?auto=format&amp;fit=crop&amp;w=1800&amp;q=70" alt="Cedar shake roof up close" loading="lazy"/>
       <div class="spec" id="spec">
         <div class="k" id="sk">Most popular</div>
         <h4 id="sn">Architectural asphalt</h4>
@@ -716,10 +666,10 @@ footer a{color:#fff}
     {k:'The slate look',n:'Synthetic slate',d:'The look of real slate at a fraction of the weight, with no cracked tiles.',m:[100,66,100],v:['50 yrs','110 mph','Class 4'],p:'$30k–$42k',f:'url(#p2)'},
     {k:'Warm & classic',n:'Designer shake',d:'Cedar-style texture without the rot or the upkeep. Made for Capes and colonials.',m:[80,66,60],v:['40 yrs','110 mph','Class 3'],p:'$24k–$31k',f:'url(#p3)'}
   ];
-  var tabs=[].slice.call(document.querySelectorAll('.tab')), roofs=[].slice.call(document.querySelectorAll('.roofpath'));
+  var tabs=[].slice.call(document.querySelectorAll('.tab')), mimgs=[].slice.call(document.querySelectorAll('.mimg'));
   function mat(i){
     var o=M[i]; tabs.forEach(function(t,k){t.classList.toggle('on',k===i);t.setAttribute('aria-selected',k===i)});
-    roofs.forEach(function(r){r.setAttribute('fill',o.f)});
+    mimgs.forEach(function(m,k){m.classList.toggle('on',k===i)});
     ['sk','sn','sd','sp'].forEach(function(id,k){document.getElementById(id).textContent=[o.k,o.n,o.d,o.p][k]});
     o.m.forEach(function(w,k){document.getElementById('m'+k).style.width=w+'%';document.getElementById('v'+k).textContent=o.v[k]});
   }
