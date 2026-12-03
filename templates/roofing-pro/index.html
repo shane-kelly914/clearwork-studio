@@ -68,6 +68,15 @@ nav.main a{opacity:.85}nav.main a:hover{opacity:1}
 .stage[data-i="0"] .flash{animation:flash 6s infinite}
 @keyframes flash{0%,88%,100%{opacity:0}89%{opacity:.35}90%{opacity:0}92%{opacity:.22}93%{opacity:0}}
 .hero-copy{position:absolute;left:0;right:0;bottom:118px;z-index:3}
+.hero-copy{transition:opacity .6s,transform .6s}
+.stage:not([data-i="0"]) .hero-copy{opacity:0;transform:translateY(-20px);pointer-events:none}
+.caps{position:absolute;left:0;right:0;bottom:110px;z-index:3;pointer-events:none}
+.cap{position:absolute;left:28px;bottom:0;max-width:640px;opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.stage[data-i="1"] .cap[data-c="1"],.stage[data-i="2"] .cap[data-c="2"],.stage[data-i="3"] .cap[data-c="3"]{opacity:1;transform:none}
+.cap h2{font-size:clamp(46px,6.4vw,96px)}
+.cap h2 i{color:#cfe8d6}
+.cap p{font-size:17px;color:#ffffffd9;margin-top:14px;max-width:440px}
+.stage:not([data-i="0"]):before{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(90deg,rgba(10,12,11,.7),rgba(10,12,11,.1) 60%);pointer-events:none}
 .hero-copy h1{font-size:clamp(54px,8.4vw,128px);max-width:900px}
 .hero-copy h1 i{color:#cfe8d6}
 .hero-copy p{font-size:18px;max-width:470px;margin-top:20px;color:#ffffffd9}
@@ -179,7 +188,7 @@ nav.main a{opacity:.85}nav.main a:hover{opacity:1}
 /* work */
 .work{padding:120px 0 100px;overflow:hidden}
 .work .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
-.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:48px 28px 20px max(28px,calc((100vw - 1200px)/2 + 28px));scrollbar-width:none}
+.rail{--rp:max(28px,calc((100vw - 1200px)/2 + 28px));display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:48px 28px 20px var(--rp);scroll-padding-left:var(--rp);scrollbar-width:none}
 .rail::-webkit-scrollbar{display:none}
 .proj{flex:none;width:min(420px,78vw);scroll-snap-align:start}
 .proj .im{border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;position:relative}
@@ -285,6 +294,7 @@ footer a{color:#fff}
   .callbar{display:flex}
 }
 @media (max-width:620px){
+  .caps{bottom:90px}.cap{left:20px;right:20px}.cap p{font-size:15px}
   .wrap{padding:0 20px}
   .bento{grid-template-columns:1fr}
   .b-big,.b-wide{grid-column:auto}
@@ -350,6 +360,11 @@ footer a{color:#fff}
         <a class="btn btn-g" href="#inspect">Book a free inspection <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
         <a class="btn btn-o" href="tel:+16179971322">Call (617) 997-1322</a>
       </div>
+    </div>
+    <div class="caps wrap">
+      <div class="cap" data-c="1"><h2 class="serif">We find<br/><i>every hit.</i></h2><p>Drone photos and a hands-on check of every slope, written up the way adjusters read it.</p></div>
+      <div class="cap" data-c="2"><h2 class="serif">Off by 7.<br/><i>On by 5.</i></h2><p>Tear-off, new decking where it's needed, and a finished roof in one day on most homes.</p></div>
+      <div class="cap" data-c="3"><h2 class="serif">Done right.<br/><i>Warrantied.</i></h2><p>Magnetic nail sweep, final walkthrough, and a 50-year warranty registered in your name.</p><a class="btn btn-g" href="#inspect" style="margin-top:22px;pointer-events:auto">Book a free inspection</a></div>
     </div>
     <div class="scrollcue">Scroll the job</div>
     <div class="chapters wrap"><ol id="chap">
