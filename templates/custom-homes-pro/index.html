@@ -18,11 +18,11 @@ img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
 h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.01em;line-height:1}
 em{font-style:italic;color:var(--gold)}
-.lab{font:600 11px/1 Inter;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.lab{font:600 11px/1 Inter,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
 .hd{position:fixed;inset:0 0 auto;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:20px var(--pad);color:#fff;transition:background .4s,color .4s,padding .4s}
 .hd.solid{background:rgba(246,242,234,.94);backdrop-filter:blur(10px);color:var(--ink);padding:14px var(--pad)}
 .wm{font-family:var(--serif);font-size:24px;letter-spacing:.02em}
-.wm small{font:600 9px Inter;letter-spacing:.3em;display:block;opacity:.7}
+.wm small{font:600 9px Inter,sans-serif;letter-spacing:.3em;display:block;opacity:.7}
 .nav{display:flex;gap:30px;font-size:13px;letter-spacing:.06em;align-items:center}
 .nav .q{border:1px solid currentColor;padding:10px 18px}
 /* hero build story */
@@ -35,7 +35,7 @@ em{font-style:italic;color:var(--gold)}
 .stagecount b{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(28px,3vw,42px);margin-top:10px}
 .prog{color:var(--gold)}
 .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
-.btn{display:inline-block;padding:15px 24px;font:600 12px Inter;letter-spacing:.16em;text-transform:uppercase;border:1px solid rgba(255,255,255,.6);color:#fff}
+.btn{display:inline-block;padding:15px 24px;font:600 12px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;border:1px solid rgba(255,255,255,.6);color:#fff}
 .btn.f{background:var(--gold);border-color:var(--gold)}
 .btn.d{color:var(--ink);border-color:var(--ink)}
 .sec{padding:clamp(90px,12vw,170px) var(--pad)}
@@ -51,7 +51,7 @@ em{font-style:italic;color:var(--gold)}
 .proc h2{font-size:clamp(44px,5.6vw,84px);text-align:center;margin:14px 0 60px}
 .tl{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
 .st img{width:100%;aspect-ratio:3/4;object-fit:cover;filter:saturate(.85)}
-.st b{display:block;font:600 11px Inter;letter-spacing:.2em;color:var(--gold);margin-top:18px}
+.st b{display:block;font:600 11px Inter,sans-serif;letter-spacing:.2em;color:var(--gold);margin-top:18px}
 .st h3{font-size:30px;margin-top:8px}
 .st p{color:var(--mut);font-size:15px;line-height:1.65;margin-top:8px}
 /* interiors */
@@ -67,16 +67,16 @@ em{font-style:italic;color:var(--gold)}
 .am span{font-size:14px;color:#a39d90;line-height:1.6;display:block;margin-top:8px}
 .lots{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(30px,5vw,70px);margin-top:90px;align-items:start}
 .map{background:#1d1b16;border:1px solid #2e2b25;padding:22px}
-.map .water{height:38px;background:linear-gradient(90deg,#1e3a4a,#2b5466);margin-bottom:12px;display:flex;align-items:center;justify-content:center;font:600 10px Inter;letter-spacing:.3em;color:#9fc3d1}
+.map .water{height:38px;background:linear-gradient(90deg,#1e3a4a,#2b5466);margin-bottom:12px;display:flex;align-items:center;justify-content:center;font:600 10px Inter,sans-serif;letter-spacing:.3em;color:#9fc3d1}
 .grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(4px,1vw,8px)}
-.lot{aspect-ratio:1;border:1px solid #4a453b;background:#24221c;color:#d7cfbf;font:600 12px Inter;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:.2s}
+.lot{aspect-ratio:1;border:1px solid #4a453b;background:#24221c;color:#d7cfbf;font:600 12px Inter,sans-serif;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:.2s}
 .lot small{font-size:9px;letter-spacing:.1em;color:#8f887a;margin-top:3px}
 .lot:hover{border-color:var(--gold)}
 .lot.on{background:var(--gold);color:var(--dark);border-color:var(--gold)}
 .lot.on small{color:var(--dark)}
 .lot.sold{background:repeating-linear-gradient(45deg,#1d1b16 0 6px,#26231d 6px 12px);color:#5c574d;cursor:not-allowed}
 .lot.wf{border-color:#3d6577}
-.road{height:16px;margin:12px 0;background:#2a2721;font:600 9px/16px Inter;letter-spacing:.3em;color:#7d776b;text-align:center}
+.road{height:16px;margin:12px 0;background:#2a2721;font:600 9px/16px Inter,sans-serif;letter-spacing:.3em;color:#7d776b;text-align:center}
 .legend{display:flex;gap:18px;font-size:12px;color:#a39d90;margin-top:14px;flex-wrap:wrap}
 .legend i{display:inline-block;width:10px;height:10px;margin-right:6px;vertical-align:-1px}
 .res{border:1px solid #3a362e;padding:30px;background:#1a1814}
@@ -85,11 +85,11 @@ em{font-style:italic;color:var(--gold)}
 .res dt{color:#8f887a}
 .res dd{text-align:right}
 .res .tot{border-top:1px solid #3a362e;padding-top:14px;font-family:var(--serif);font-size:30px}
-.res input{width:100%;margin-top:10px;font:400 15px Inter;background:#14130f;border:1px solid #3a362e;color:#fff;padding:13px}
-.res button{width:100%;margin-top:14px;background:var(--gold);color:var(--dark);border:0;padding:16px;font:600 12px Inter;letter-spacing:.16em;text-transform:uppercase;cursor:pointer}
+.res input{width:100%;margin-top:10px;font:400 15px Inter,sans-serif;background:#14130f;border:1px solid #3a362e;color:#fff;padding:13px}
+.res button{width:100%;margin-top:14px;background:var(--gold);color:var(--dark);border:0;padding:16px;font:600 12px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer}
 .res .note{font-size:12px;color:#8f887a;margin-top:12px;line-height:1.6}
 .ft{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:30px var(--pad);border-top:1px solid #2e2b25;font-size:13px;color:#8f887a}
-@media (max-width:900px){.nav a:not(.q){display:none}.intro,.lots{grid-template-columns:1fr}.tl,.am{grid-template-columns:1fr 1fr}.int{grid-template-columns:1fr 1fr;height:auto}.int img{aspect-ratio:1}.int img:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:4/3}.stagecount{top:80px}}
+@media (max-width:900px){.nav a:not(.q){display:none}.intro,.lots{grid-template-columns:1fr}.tl,.am{grid-template-columns:1fr 1fr}.int{grid-template-columns:1fr 1fr;height:auto}.int img{aspect-ratio:1}.int img:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:4/3}.stagecount{top:80px}.lot small{display:none}}
 </style>
 </head>
 <body>
