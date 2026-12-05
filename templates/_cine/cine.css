@@ -1,12 +1,12 @@
 /* Clearwork cinematic engine: scroll-story hero + reveals */
 .story{position:relative;height:calc(var(--n,5) * 100vh)}
 .stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#0b0b0b}
-.scene{position:absolute;inset:0;opacity:0;will-change:opacity}
-.scene:first-child{opacity:1}
-.scene img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;will-change:transform;transform-origin:50% 50%}
+.scene{position:absolute;inset:0;opacity:0;visibility:hidden;contain:strict}
+.scene:first-child{opacity:1;visibility:visible}
+.scene img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;backface-visibility:hidden;transform-origin:50% 50%}
 .stage .shade{position:absolute;inset:0;pointer-events:none}
-.cap{position:absolute;left:var(--pad,6vw);bottom:13vh;max-width:min(680px,84vw);opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.22,1,.36,1),transform .9s cubic-bezier(.22,1,.36,1);pointer-events:none}
-.cap.on{opacity:1;transform:none;pointer-events:auto}
+.cap{position:absolute;left:var(--pad,6vw);bottom:13vh;max-width:min(680px,84vw);opacity:0;transform:translateY(-12px);transition:opacity .22s ease,transform .3s ease;pointer-events:none}
+.cap.on{opacity:1;transform:none;pointer-events:auto;transition:opacity .7s cubic-bezier(.22,1,.36,1) .18s,transform .9s cubic-bezier(.22,1,.36,1) .18s}
 .prog{position:absolute;left:var(--pad,6vw);right:var(--pad,6vw);bottom:5vh;height:2px;background:rgba(255,255,255,.22);overflow:hidden}
 .prog i{position:absolute;left:0;top:0;bottom:0;width:0;background:currentColor}
 .cnt{position:absolute;right:var(--pad,6vw);bottom:calc(5vh + 14px);font:600 12px/1 var(--mono,ui-monospace,monospace);letter-spacing:.14em;color:rgba(255,255,255,.75)}

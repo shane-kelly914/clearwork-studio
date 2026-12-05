@@ -6,7 +6,7 @@
     var scenes=[].slice.call(st.querySelectorAll('.scene')),n=scenes.length;
     var caps=[].slice.call(st.querySelectorAll('.cap'));
     var bar=st.querySelector('.prog i'),cnt=st.querySelector('.cnt b'),cue=st.querySelector('.cue');
-    var cfg=scenes.map(function(s){return{img:s.querySelector('img'),z:pair(s.dataset.z,[1.04,1.18]),x:pair(s.dataset.x,[0,0]),y:pair(s.dataset.y,[0,0])};});
+    var cfg=scenes.map(function(s){var im=s.querySelector('img');im.decoding='async';im.loading='eager';if(im.decode)im.decode().catch(function(){});return{img:im,z:pair(s.dataset.z,[1.04,1.18]),x:pair(s.dataset.x,[0,0]),y:pair(s.dataset.y,[0,0]),vis:null};});
     st.style.setProperty('--n',st.dataset.len||(n+1));
     var target=0,cur=0,last=-1,lastCap=-1;
     function measure(){var r=st.getBoundingClientRect(),tot=st.offsetHeight-innerHeight;target=tot>0?Math.min(1,Math.max(0,-r.top/tot)):0;}
@@ -14,11 +14,15 @@
       var d=target-cur;cur+=Math.abs(d)<.0004?d:d*(RM?1:.11);
       if(cur!==last){
         last=cur;var pos=cur*(n-1);
+        var ops=[],top=0;
+        for(var i=0;i<n;i++){ops[i]=i===0?1:Math.min(1,Math.max(0,(pos-(i-.3))/.3));if(ops[i]>=1)top=i;}
         for(var i=0;i<n;i++){
-          var c=cfg[i],op=i===0?1:Math.min(1,Math.max(0,(pos-(i-.3))/.3));
+          var c=cfg[i],op=ops[i],show=op>0&&i>=top;
+          if(show!==c.vis){c.vis=show;scenes[i].style.visibility=show?'visible':'hidden';}
+          if(!show)continue;
           scenes[i].style.opacity=op;
-          if(op>0||i===0){var t=Math.min(1,Math.max(0,(pos-(i-1))/2));
-            c.img.style.transform='translate3d('+(c.x[0]+(c.x[1]-c.x[0])*t)+'%,'+(c.y[0]+(c.y[1]-c.y[0])*t)+'%,0) scale('+(c.z[0]+(c.z[1]-c.z[0])*t)+')';}
+          var t=Math.min(1,Math.max(0,(pos-(i-1))/2));
+          c.img.style.transform='translate3d('+(c.x[0]+(c.x[1]-c.x[0])*t).toFixed(3)+'%,'+(c.y[0]+(c.y[1]-c.y[0])*t).toFixed(3)+'%,0) scale('+(c.z[0]+(c.z[1]-c.z[0])*t).toFixed(4)+')';
         }
         var ci=Math.min(n-1,Math.round(pos));
         if(ci!==lastCap){lastCap=ci;caps.forEach(function(cp){cp.classList.toggle('on',+cp.dataset.i===ci);});}
