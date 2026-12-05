@@ -105,36 +105,20 @@ details p{color:var(--mut);line-height:1.7;margin-top:12px;max-width:720px}
 .cta .btns{justify-content:center}
 .ft{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:28px var(--pad);background:#16291d;color:#9fae9d;font-size:13px}
 @media (max-width:900px){.nav a:not(.q){display:none}.ab,.eg,.qt{grid-template-columns:1fr}.pr{grid-template-columns:1fr 1fr}.gal>*{grid-column:span 12!important;height:280px!important}.out{position:static}form{grid-template-columns:1fr}}
-
-.vhero{position:relative;height:100vh;height:100svh;min-height:560px;overflow:hidden;background:#000;color:#fff}
-.vhero video,.vhero .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.vhero .vs{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.55),rgba(0,0,0,0) 62%),linear-gradient(180deg,rgba(0,0,0,.45),rgba(0,0,0,0) 30%,rgba(0,0,0,0) 50%,rgba(0,0,0,.7))}
-.vhero .vin{position:absolute;left:var(--pad);bottom:12vh;max-width:min(780px,88vw);animation:vup 1.2s cubic-bezier(.22,1,.36,1) both .2s}
-.vhero .vin p{margin-top:18px;font-size:18px;line-height:1.55;color:rgba(255,255,255,.86);max-width:470px}
-.vhero .vcue{position:absolute;left:50%;bottom:4vh;transform:translateX(-50%);font:600 11px/1 system-ui,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:rgba(255,255,255,.7)}
-.vhero .vcue:after{content:"";display:block;width:1px;height:34px;background:rgba(255,255,255,.6);margin:10px auto 0;animation:vcue 1.8s ease-in-out infinite}
-@keyframes vup{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
-@keyframes vcue{0%,100%{transform:scaleY(.3);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}}
-@media (prefers-reduced-motion:reduce){.vhero video{display:none}.vhero .vin{animation:none}}
 </style>
 </head>
 <body>
-<header class="hd" id="hd"><a class="wm" href="#home">Fieldstone <span class="sf">Landscape Co.</span></a><nav class="nav"><a href="#work">Our work</a><a href="#estimate">Estimate</a><a href="#faq">FAQ</a><a class="q" href="#quote">Free site visit</a></nav></header>
+<header class="hd" id="hd"><a class="wm" href="#top">Fieldstone <span class="sf">Landscape Co.</span></a><nav class="nav"><a href="#work">Our work</a><a href="#estimate">Estimate</a><a href="#faq">FAQ</a><a class="q" href="#quote">Free site visit</a></nav></header>
 
-<section class="vhero" id="home"><img class="ph" src="hero.jpg" alt=""><video id="hv" muted autoplay loop playsinline preload="auto" poster="hero.jpg" aria-hidden="true"></video><div class="vs"></div><div class="vin"><div class="lab" style="color:var(--tan);margin-bottom:16px">Fieldstone Landscape Co.</div><h1 style="font-size:clamp(50px,8vw,124px)">Outdoor spaces,<br><span class="sf">built right.</span></h1><p>Patios, walls, plantings and lighting, designed and built by one local crew.</p><div class="btns"><a class="btn f" href="#estimate">Estimate my project</a><a class="btn" href="#quote">Book a site visit</a></div></div><div class="vcue">Scroll</div></section>
 <section class="story" id="top" data-len="6">
  <div class="stage">
-  <div class="scene" data-z="1.0,1.16" data-y="0,-2"><img src="https://images.unsplash.com/photo-1656646549734-6e5f90a1a68a?auto=format&fit=crop&w=2000&q=80" alt="Aerial view of a terraced backyard with a deck"></div>
-  <div class="scene" data-z="1.14,1.0" data-x="2,-2"><img src="https://images.unsplash.com/photo-1782914674090-e137795d8dc3?auto=format&fit=crop&w=2000&q=80" alt="Stone wall and fire pit"></div>
-  <div class="scene" data-z="1.0,1.15" data-x="-2,1"><img src="https://images.unsplash.com/photo-1758414335865-17baa986b85b?auto=format&fit=crop&w=2000&q=80" alt="Stone steps lined with flowers"></div>
-  <div class="scene" data-z="1.12,1.0"><img src="https://images.unsplash.com/photo-1772040942277-b194d9d0b648?auto=format&fit=crop&w=2000&q=80" alt="Hot tub deck surrounded by garden"></div>
-  <div class="scene" data-z="1.0,1.18"><img src="https://images.unsplash.com/photo-1785162434673-835bb98ad923?auto=format&fit=crop&w=2000&q=80" alt="Garden lighting at night"></div>
+  <video class="hv" data-hd="hero.mp4" data-sd="hero-720.mp4" poster="hero.jpg" muted playsinline preload="auto" disablepictureinpicture aria-hidden="true"></video>
   <div class="shade"></div>
   <div class="cap" data-i="0"><div class="lab" style="color:var(--tan);margin-bottom:16px">Design · Build · Maintain</div><h1>Your yard,<br><span class="sf">finally finished.</span></h1><p>Patios, walls, plantings and lighting, designed and built by one local crew.</p></div>
   <div class="cap" data-i="1"><h2>Stone that's<br><span class="sf">built to last.</span></h2><p>Every wall and patio sits on a compacted base, so it stays level for decades.</p></div>
   <div class="cap" data-i="2"><h2>Plantings that<br><span class="sf">fill in by summer.</span></h2></div>
   <div class="cap" data-i="3"><h2>Room to<br><span class="sf">actually live.</span></h2><p>Decks, hot tub surrounds and outdoor kitchens that get used every week.</p></div>
-  <div class="cap" data-i="4"><h2>Even better<br><span class="sf">after dark.</span></h2><div class="btns"><a class="btn f" href="#estimate">Estimate my project</a><a class="btn" href="#quote">Book a site visit</a></div></div>
+  <div class="cap" data-i="4"><h2>Built to be<br><span class="sf">lived in.</span></h2><div class="btns"><a class="btn f" href="#estimate">Estimate my project</a><a class="btn" href="#quote">Book a site visit</a></div></div>
   <div class="cue">Scroll</div>
   <div class="prog"><i></i></div><div class="cnt" style="color:#fff"><b>01</b> / 05</div>
  </div>
@@ -230,12 +214,11 @@ details p{color:var(--mut);line-height:1.7;margin-top:12px;max-width:720px}
 </section>
 <footer class="ft"><span>© Fieldstone Landscape Co.</span><span>Licensed &amp; insured</span><span>Site by Clearwork Studio</span></footer>
 
-<script>(function(){var v=document.getElementById('hv');if(!v)return;v.src=innerWidth<800?'hero-720.mp4':'hero.mp4';var p=v.play&&v.play();if(p&&p.catch)p.catch(function(){});})();</script>
 <script src="../_cine/cine.js"></script>
 <script>
 (function(){
  var hd=document.getElementById('hd'),top=document.getElementById('top');
- addEventListener('scroll',function(){hd.classList.toggle('solid',scrollY>top.offsetTop+top.offsetHeight-80)},{passive:true});
+ addEventListener('scroll',function(){hd.classList.toggle('solid',scrollY>top.offsetHeight-80)},{passive:true});
  var P={patio:{n:'patio',u:'sq ft',min:100,max:1200,st:20,v:400,lo:30,hi:40,rate:100,h:'a two-car driveway is about 400',s:'April – November',mat:1},
   wall:{n:'retaining wall',u:'linear ft',min:10,max:200,st:5,v:40,lo:120,hi:170,rate:12,h:'about 3 ft tall',s:'April – November',mat:1},
   fire:{n:'fire pit area',u:'sq ft',min:80,max:600,st:10,v:200,lo:45,hi:60,rate:60,h:'includes pit and seating wall',s:'Year-round',mat:1},

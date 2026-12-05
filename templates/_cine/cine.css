@@ -4,6 +4,7 @@
 .scene{position:absolute;inset:0;opacity:0;visibility:hidden;contain:strict}
 .scene:first-child{opacity:1;visibility:visible}
 .scene img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;backface-visibility:hidden;transform-origin:50% 50%}
+.stage video.hv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.02)}
 .stage .shade{position:absolute;inset:0;pointer-events:none}
 .cap{position:absolute;left:var(--pad,6vw);bottom:13vh;max-width:min(680px,84vw);opacity:0;transform:translateY(-12px);transition:opacity .22s ease,transform .3s ease;pointer-events:none}
 .cap.on{opacity:1;transform:none;pointer-events:auto;transition:opacity .7s cubic-bezier(.22,1,.36,1) .18s,transform .9s cubic-bezier(.22,1,.36,1) .18s}

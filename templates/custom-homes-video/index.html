@@ -90,45 +90,23 @@ em{font-style:italic;color:var(--gold)}
 .res .note{font-size:12px;color:#8f887a;margin-top:12px;line-height:1.6}
 .ft{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:30px var(--pad);border-top:1px solid #2e2b25;font-size:13px;color:#8f887a}
 @media (max-width:900px){.nav a:not(.q){display:none}.intro,.lots{grid-template-columns:1fr}.tl,.am{grid-template-columns:1fr 1fr}.int{grid-template-columns:1fr 1fr;height:auto}.int img{aspect-ratio:1}.int img:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:4/3}.stagecount{top:80px}.lot small{display:none}}
-
-.vhero{position:relative;height:100vh;height:100svh;min-height:560px;overflow:hidden;background:#000;color:#fff}
-.vhero video,.vhero .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.vhero .vs{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.55),rgba(0,0,0,0) 62%),linear-gradient(180deg,rgba(0,0,0,.45),rgba(0,0,0,0) 30%,rgba(0,0,0,0) 50%,rgba(0,0,0,.7))}
-.vhero .vin{position:absolute;left:var(--pad);bottom:12vh;max-width:min(780px,88vw);animation:vup 1.2s cubic-bezier(.22,1,.36,1) both .2s}
-.vhero .vin p{margin-top:18px;font-size:18px;line-height:1.55;color:rgba(255,255,255,.86);max-width:470px}
-.vhero .vcue{position:absolute;left:50%;bottom:4vh;transform:translateX(-50%);font:600 11px/1 system-ui,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:rgba(255,255,255,.7)}
-.vhero .vcue:after{content:"";display:block;width:1px;height:34px;background:rgba(255,255,255,.6);margin:10px auto 0;animation:vcue 1.8s ease-in-out infinite}
-@keyframes vup{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
-@keyframes vcue{0%,100%{transform:scaleY(.3);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}}
-@media (prefers-reduced-motion:reduce){.vhero video{display:none}.vhero .vin{animation:none}}
 </style>
 </head>
 <body>
-<header class="hd" id="hd"><a class="wm" href="#home">Saltgrass<small>CUSTOM HOMES</small></a><nav class="nav"><a href="#process">How we build</a><a href="#homes">Homes</a><a href="#lots">Lots</a><a class="q" href="#lots">Hold a lot</a></nav></header>
+<header class="hd" id="hd"><a class="wm" href="#top">Saltgrass<small>CUSTOM HOMES</small></a><nav class="nav"><a href="#process">How we build</a><a href="#homes">Homes</a><a href="#lots">Lots</a><a class="q" href="#lots">Hold a lot</a></nav></header>
 
-<section class="vhero" id="home"><img class="ph" src="hero.jpg" alt=""><video id="hv" muted autoplay loop playsinline preload="auto" poster="hero.jpg" aria-hidden="true"></video><div class="vs"></div><div class="vin"><div class="lab" style="margin-bottom:16px">Saltgrass Custom Homes</div><h1 style="font-size:clamp(50px,7.6vw,118px)">One family.<br><em>One lot. One home.</em></h1><p>Custom homes on waterfront and country lots, built by our own crew since 2012.</p><div class="btns"><a class="btn f" href="#lots">Hold a lot</a><a class="btn" href="#top">See how we build</a></div></div><div class="vcue">Scroll</div></section>
-<section class="story" id="top" data-len="9">
+<section class="story" id="top" data-len="6">
  <div class="stage">
-  <div class="scene" data-z="1.0,1.18"><img src="https://images.unsplash.com/photo-1610079732357-0d20c1a98ceb?auto=format&fit=crop&w=2000&q=80" alt="Aerial view of a foundation layout on a cleared lot"></div>
-  <div class="scene" data-z="1.12,1.0" data-x="2,-2"><img src="https://images.unsplash.com/photo-1673978483073-f6e8e5b086c1?auto=format&fit=crop&w=2000&q=80" alt="Poured concrete foundation walls"></div>
-  <div class="scene" data-z="1.0,1.14" data-x="-2,1"><img src="https://images.unsplash.com/photo-1693639767415-27ff64ce4da2?auto=format&fit=crop&w=2000&q=80" alt="Two-story wood framing going up"></div>
-  <div class="scene" data-z="1.14,1.0"><img src="https://images.unsplash.com/photo-1676802037786-3697d60497ae?auto=format&fit=crop&w=2000&q=80" alt="Roof trusses being set"></div>
-  <div class="scene" data-z="1.0,1.12" data-x="1,-1"><img src="https://images.unsplash.com/photo-1778164909438-c27c813cb480?auto=format&fit=crop&w=2000&q=80" alt="House closed in with sheathing and windows"></div>
-  <div class="scene" data-z="1.12,1.0"><img src="https://images.unsplash.com/photo-1761013320045-d29e4f10bcbc?auto=format&fit=crop&w=2000&q=80" alt="Finished white farmhouse with a wraparound porch"></div>
-  <div class="scene" data-z="1.0,1.16"><img src="https://images.unsplash.com/photo-1720706425394-f7121d81b2ef?auto=format&fit=crop&w=2000&q=80" alt="The finished home lit up at dusk by the water"></div>
-  <div class="scene" data-z="1.14,1.0" data-x="-1,1"><img src="https://images.unsplash.com/photo-1772411650649-f88111bcb8a5?auto=format&fit=crop&w=2000&q=80" alt="Living room looking out at a lake sunset"></div>
+  <video class="hv" data-hd="hero.mp4" data-sd="hero-720.mp4" poster="hero.jpg" muted playsinline preload="auto" disablepictureinpicture aria-hidden="true"></video>
   <div class="shade"></div>
-  <div class="stagecount"><div class="lab">Stage</div><b id="stg">01 · The lot</b></div>
-  <div class="cap" data-i="0"><div class="lab" style="margin-bottom:16px">Saltgrass Custom Homes</div><h1>It starts<br>with <em>the land.</em></h1><p>Every home we build is drawn for one lot, one view and one family.</p></div>
-  <div class="cap" data-i="1"><h2>Poured <em>once,</em><br>poured right.</h2><p>Engineered foundations, inspected before a single board goes up.</p></div>
-  <div class="cap" data-i="2"><h2>Framed by<br><em>our own crew.</em></h2><p>The same carpenters on every Saltgrass home for twelve years.</p></div>
-  <div class="cap" data-i="3"><h2>The shape<br>of <em>the roofline.</em></h2></div>
-  <div class="cap" data-i="4"><h2>Closed in,<br><em>on schedule.</em></h2><p>You get a weekly photo update and a walk-through at every stage.</p></div>
-  <div class="cap" data-i="5"><h2>Then it's<br><em>home.</em></h2></div>
-  <div class="cap" data-i="6"><h2>Built for<br><em>evenings like this.</em></h2></div>
-  <div class="cap" data-i="7"><h2>Your view,<br><em>framed.</em></h2><div class="btns"><a class="btn f" href="#lots">Hold a lot</a><a class="btn" href="#process">How we build</a></div></div>
-  <div class="cue">Scroll to build</div>
-  <div class="prog"><i></i></div><div class="cnt" style="color:#fff"><b>01</b> / 08</div>
+  <div class="stagecount"><div class="lab">Stage</div><b id="stg">01 · Arrival</b></div>
+  <div class="cap" data-i="0"><div class="lab" style="margin-bottom:16px">Saltgrass Custom Homes</div><h1>One family.<br><em>One lot. One home.</em></h1><p>Every home we build is drawn for one lot, one view and one family.</p></div>
+  <div class="cap" data-i="1"><h2>Drawn for<br><em>your view.</em></h2><p>We walk the land with you before a single line is drawn.</p></div>
+  <div class="cap" data-i="2"><h2>Built by<br><em>our own crew.</em></h2><p>The same carpenters on every Saltgrass home for twelve years.</p></div>
+  <div class="cap" data-i="3"><h2>Room to<br><em>spread out.</em></h2><p>Half-acre lots with space for a pool, a garden or both.</p></div>
+  <div class="cap" data-i="4"><h2>Then it's<br><em>home.</em></h2><div class="btns"><a class="btn f" href="#lots">Hold a lot</a><a class="btn" href="#process">How we build</a></div></div>
+  <div class="cue">Scroll</div>
+  <div class="prog"><i></i></div><div class="cnt" style="color:#fff"><b>01</b> / 05</div>
  </div>
 </section>
 
@@ -192,13 +170,12 @@ em{font-style:italic;color:var(--gold)}
 </section>
 <footer class="ft"><span>© Saltgrass Custom Homes</span><span>Licensed &amp; insured · HIC #000000</span><span>Site by Clearwork Studio</span></footer>
 
-<script>(function(){var v=document.getElementById('hv');if(!v)return;v.src=innerWidth<800?'hero-720.mp4':'hero.mp4';var p=v.play&&v.play();if(p&&p.catch)p.catch(function(){});})();</script>
 <script src="../_cine/cine.js"></script>
 <script>
 (function(){
  var hd=document.getElementById('hd'),top=document.getElementById('top');
- addEventListener('scroll',function(){hd.classList.toggle('solid',scrollY>top.offsetTop+top.offsetHeight-80)},{passive:true});
- var S=['The lot','Foundation','Framing','Roof','Closed in','Finished','Dusk','Interior'],stg=document.getElementById('stg'),last=-1;
+ addEventListener('scroll',function(){hd.classList.toggle('solid',scrollY>top.offsetHeight-80)},{passive:true});
+ var S=['Arrival','The view','The build','The grounds','Home'],stg=document.getElementById('stg'),last=-1;
  document.addEventListener('story',function(e){var i=Math.max(0,Math.min(S.length-1,Math.round(e.detail.pos)));if(i!==last){last=i;stg.textContent='0'+(i+1)+' · '+S[i];}});
  var sold=[2,7,9,13,16];
  function mk(el,from,to,wf){for(var n=from;n<=to;n++){(function(n){var b=document.createElement('button');b.type='button';b.className='lot'+(wf?' wf':'')+(sold.indexOf(n)>-1?' sold':'');

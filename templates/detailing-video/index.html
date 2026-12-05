@@ -95,30 +95,14 @@ form .btn{grid-column:1/-1;border:0;cursor:pointer;text-align:center;font:600 15
 .ok{grid-column:1/-1;display:none;color:#7fe0a1;font-size:15px}
 .ft{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;padding:30px var(--pad);border-top:1px solid var(--line);color:var(--mut);font-size:13px}
 @media (max-width:900px){.nav a:not(.bk){display:none}.svc,.pk,.bring{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.gal{grid-template-columns:1fr 1fr;grid-auto-rows:180px}.gal .tall{grid-row:span 1}form{grid-template-columns:1fr}.sw{gap:8px;padding:8px 10px}.sw button{width:32px;height:32px}}
-
-.vhero{position:relative;height:100vh;height:100svh;min-height:560px;overflow:hidden;background:#000;color:#fff}
-.vhero video,.vhero .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.vhero .vs{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.55),rgba(0,0,0,0) 62%),linear-gradient(180deg,rgba(0,0,0,.45),rgba(0,0,0,0) 30%,rgba(0,0,0,0) 50%,rgba(0,0,0,.7))}
-.vhero .vin{position:absolute;left:var(--pad);bottom:12vh;max-width:min(780px,88vw);animation:vup 1.2s cubic-bezier(.22,1,.36,1) both .2s}
-.vhero .vin p{margin-top:18px;font-size:18px;line-height:1.55;color:rgba(255,255,255,.86);max-width:470px}
-.vhero .vcue{position:absolute;left:50%;bottom:4vh;transform:translateX(-50%);font:600 11px/1 system-ui,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:rgba(255,255,255,.7)}
-.vhero .vcue:after{content:"";display:block;width:1px;height:34px;background:rgba(255,255,255,.6);margin:10px auto 0;animation:vcue 1.8s ease-in-out infinite}
-@keyframes vup{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
-@keyframes vcue{0%,100%{transform:scaleY(.3);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}}
-@media (prefers-reduced-motion:reduce){.vhero video{display:none}.vhero .vin{animation:none}}
 </style>
 </head>
 <body>
-<header class="hd"><a class="wm" href="#home">OBSIDIAN</a><nav class="nav"><a href="#services">Detailing</a><a href="#packages">Coating</a><a href="#wraps">Wraps</a><a class="bk" href="#bring">Get a price</a></nav></header>
+<header class="hd"><a class="wm" href="#top">OBSIDIAN</a><nav class="nav"><a href="#services">Detailing</a><a href="#packages">Coating</a><a href="#wraps">Wraps</a><a class="bk" href="#bring">Get a price</a></nav></header>
 
-<section class="vhero" id="home"><img class="ph" src="hero.jpg" alt=""><video id="hv" muted autoplay loop playsinline preload="auto" poster="hero.jpg" aria-hidden="true"></video><div class="vs"></div><div class="vin"><div class="lab" style="margin-bottom:18px">Detailing · Ceramic · Wraps</div><h1 style="font-size:clamp(48px,7.6vw,118px)">Showroom finish.<br>Every time.</h1><p>Hand wash, paint correction and ceramic coating, done by hand in our studio.</p><div class="btns"><a class="btn f" href="#bring">Get a price</a><a class="btn" href="#wraps">Try a wrap colour</a></div></div><div class="vcue">Scroll</div></section>
 <section class="story" id="top" data-len="6">
  <div class="stage">
-  <div class="scene" data-z="1.0,1.16"><img src="https://images.unsplash.com/photo-1719906238389-82415b2ff612?auto=format&fit=crop&w=2000&q=80" alt="A car's headlights glowing in a dark studio"></div>
-  <div class="scene" data-z="1.15,1.02" data-x="2,-2"><img src="https://images.unsplash.com/photo-1633014041037-f5446fb4ce99?auto=format&fit=crop&w=2000&q=80" alt="Car covered in foam during a hand wash"></div>
-  <div class="scene" data-z="1.02,1.18" data-x="-2,1"><img src="https://images.unsplash.com/photo-1780558852670-3f49298ecc1f?auto=format&fit=crop&w=2000&q=80" alt="Polishing a hood with a dual-action polisher"></div>
-  <div class="scene" data-z="1.0,1.28" data-x="0,-3"><img src="https://images.unsplash.com/photo-1708226633190-d5b9fe523b24?auto=format&fit=crop&w=2000&q=80" alt="Close-up of a glossy headlight after coating"></div>
-  <div class="scene" data-z="1.12,1.0"><img src="https://images.unsplash.com/photo-1787178605268-36282fb87172?auto=format&fit=crop&w=2000&q=80" alt="A satin black car in a bright detailing bay"></div>
+  <video class="hv" data-hd="hero.mp4" data-sd="hero-720.mp4" poster="hero.jpg" muted playsinline preload="auto" disablepictureinpicture aria-hidden="true"></video>
   <div class="shade"></div>
   <div class="cap" data-i="0"><div class="lab">Detailing · Ceramic · Wraps</div><h1>Better than the day you bought it.</h1><p>Cars and bikes, done by hand in our studio.</p></div>
   <div class="cap" data-i="1"><h2>Hand wash.<br>Soft mitts only.</h2><p>Snow foam, two buckets, pH-neutral soap. No brushes, no swirl marks.</p></div>
@@ -193,7 +177,6 @@ form .btn{grid-column:1/-1;border:0;cursor:pointer;text-align:center;font:600 15
 </section>
 <footer class="ft"><span>© Obsidian Detail Studio</span><span>14 Foundry Way · (555) 555-0100</span><span>Site by Clearwork Studio</span></footer>
 
-<script>(function(){var v=document.getElementById('hv');if(!v)return;v.src=innerWidth<800?'hero-720.mp4':'hero.mp4';var p=v.play&&v.play();if(p&&p.catch)p.catch(function(){});})();</script>
 <script src="../_cine/cine.js"></script>
 <script>
 (function(){
