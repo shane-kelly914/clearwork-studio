@@ -11,7 +11,7 @@
 <link rel="stylesheet" href="../_cine/cine.css">
 <style>
 :root{--ink:#0e0e0e;--paper:#efede8;--mid:#8d8a84;--line:rgba(0,0,0,.14);--pad:clamp(20px,5vw,72px);--mono:'JetBrains Mono',ui-monospace,monospace}
-*{box-sizing:border-box;margin:0;padding:0}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
 html{scroll-behavior:smooth}
 body{font-family:Archivo,system-ui,sans-serif;background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%}
@@ -86,7 +86,7 @@ a{color:inherit;text-decoration:none}
 .paper .shop{font-weight:600;letter-spacing:.3em}
 .paper hr{border:0;border-top:1px dashed #999;margin:10px 0}
 .paper .ln{display:flex;justify-content:space-between;gap:10px}
-.paper .ln span:first-child{flex:1;overflow:hidden;white-space:nowrap}
+.paper .ln span:first-child{flex:1;min-width:0;overflow:hidden;white-space:nowrap}
 .paper .ln span:first-child:after{content:" ........................................"}
 .paper .sm{font-size:11px;color:#666}
 .paper .tot{font-weight:600}
@@ -127,7 +127,7 @@ a{color:inherit;text-decoration:none}
 
 <section class="story" id="top" data-len="5">
  <div class="stage">
-  <div class="scene" data-z="1.02,1.3" data-y="0,-2"><img class="bw" src="https://images.unsplash.com/photo-1761208159100-bd4893af469e?auto=format&fit=crop&w=2000&q=80" alt="Barbershop sign glowing at night"></div>
+  <div class="scene" data-z="1.02,1.3" data-y="0,-2"><img class="bw" src="https://images.unsplash.com/photo-1786723221750-d946ffd683a3?auto=format&fit=crop&w=2000&q=80" alt="Barbershop sign lit up outside the shop"></div>
   <div class="scene" data-z="1.18,1.02" data-x="2,-2"><img class="bw" src="https://images.unsplash.com/photo-1781455793310-8427c96454c7?auto=format&fit=crop&w=2000&q=80" alt="Inside the shop: chairs and mirrors"></div>
   <div class="scene" data-z="1.04,1.22" data-x="-2,2"><img class="bw" src="https://images.unsplash.com/photo-1792523227995-9ac04cf1d94d?auto=format&fit=crop&w=2000&q=80" alt="Two barber chairs and arched mirrors"></div>
   <div class="scene" data-z="1.12,1.0"><img class="bw" src="https://images.unsplash.com/photo-1640301133543-41fe25ad6450?auto=format&fit=crop&w=2000&q=80" alt="Barber shaping a skin fade with clippers"></div>
@@ -186,7 +186,7 @@ a{color:inherit;text-decoration:none}
  <div class="hrow"><h2 class="wide rv">2 locations,<br>same cuts.</h2><p class="rv d1">Same barbers' training, same prices, same standard. Pick whichever is closer.</p></div>
  <div class="grid2">
   <div class="loc rv"><img class="bw" src="https://images.unsplash.com/photo-1773904215697-e6c21fc27ac2?auto=format&fit=crop&w=1200&q=80" alt="Main Street shop interior"><div class="b"><h3>Main St</h3><p>120 Main Street, Springfield</p><div class="hrs"><span>Mon–Fri</span><span>9am – 8pm</span><span>Sat</span><span>8am – 6pm</span><span>Sun</span><span>10am – 4pm</span></div><a class="btn" href="#book">Book Main St</a></div></div>
-  <div class="loc rv d1"><img class="bw" src="https://images.unsplash.com/photo-1759134198561-e2041049419c?auto=format&fit=crop&w=1200&q=80" alt="Barbers at work in the Harbor shop"><div class="b"><h3>Harbor Ave</h3><p>48 Harbor Avenue, Springfield</p><div class="hrs"><span>Mon–Fri</span><span>10am – 8pm</span><span>Sat</span><span>8am – 6pm</span><span>Sun</span><span>Closed</span></div><a class="btn" href="#book">Book Harbor Ave</a></div></div>
+  <div class="loc rv d1"><img class="bw" src="https://images.unsplash.com/photo-1567894340315-735d7c361db0?auto=format&fit=crop&w=1200&q=80" alt="Barber cutting a client's hair in the Harbor shop"><div class="b"><h3>Harbor Ave</h3><p>48 Harbor Avenue, Springfield</p><div class="hrs"><span>Mon–Fri</span><span>10am – 8pm</span><span>Sat</span><span>8am – 6pm</span><span>Sun</span><span>Closed</span></div><a class="btn" href="#book">Book Harbor Ave</a></div></div>
  </div>
 </section>
 

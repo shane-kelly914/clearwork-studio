@@ -15,7 +15,7 @@
       if(cur!==last){
         last=cur;var pos=cur*(n-1);
         for(var i=0;i<n;i++){
-          var c=cfg[i],op=i===0?1:Math.min(1,Math.max(0,(pos-(i-.45))/.45));
+          var c=cfg[i],op=i===0?1:Math.min(1,Math.max(0,(pos-(i-.3))/.3));
           scenes[i].style.opacity=op;
           if(op>0||i===0){var t=Math.min(1,Math.max(0,(pos-(i-1))/2));
             c.img.style.transform='translate3d('+(c.x[0]+(c.x[1]-c.x[0])*t)+'%,'+(c.y[0]+(c.y[1]-c.y[0])*t)+'%,0) scale('+(c.z[0]+(c.z[1]-c.z[0])*t)+')';}
@@ -25,7 +25,7 @@
         if(bar)bar.style.width=(cur*100)+'%';
         if(cnt)cnt.textContent=String(ci+1).padStart(2,'0');
         if(cue)cue.style.opacity=cur>.02?0:1;
-        st.dispatchEvent(new CustomEvent('story',{detail:{p:cur,pos:pos}}));
+        st.dispatchEvent(new CustomEvent('story',{bubbles:true,detail:{p:cur,pos:pos}}));
       }
       requestAnimationFrame(frame);
     }
