@@ -1,0 +1,37 @@
+/* Clearwork cinematic engine. Each .story holds .scene (img + data-z="from,to" data-x data-y in %) and .cap[data-i]. */
+(function(){
+  var RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function pair(v,d){if(!v)return d;var a=v.split(',').map(parseFloat);return [a[0],a.length>1?a[1]:a[0]];}
+  document.querySelectorAll('.story').forEach(function(st){
+    var scenes=[].slice.call(st.querySelectorAll('.scene')),n=scenes.length;
+    var caps=[].slice.call(st.querySelectorAll('.cap'));
+    var bar=st.querySelector('.prog i'),cnt=st.querySelector('.cnt b'),cue=st.querySelector('.cue');
+    var cfg=scenes.map(function(s){return{img:s.querySelector('img'),z:pair(s.dataset.z,[1.04,1.18]),x:pair(s.dataset.x,[0,0]),y:pair(s.dataset.y,[0,0])};});
+    st.style.setProperty('--n',st.dataset.len||(n+1));
+    var target=0,cur=0,last=-1,lastCap=-1;
+    function measure(){var r=st.getBoundingClientRect(),tot=st.offsetHeight-innerHeight;target=tot>0?Math.min(1,Math.max(0,-r.top/tot)):0;}
+    function frame(){
+      var d=target-cur;cur+=Math.abs(d)<.0004?d:d*(RM?1:.11);
+      if(cur!==last){
+        last=cur;var pos=cur*(n-1);
+        for(var i=0;i<n;i++){
+          var c=cfg[i],op=i===0?1:Math.min(1,Math.max(0,(pos-(i-.45))/.45));
+          scenes[i].style.opacity=op;
+          if(op>0||i===0){var t=Math.min(1,Math.max(0,(pos-(i-1))/2));
+            c.img.style.transform='translate3d('+(c.x[0]+(c.x[1]-c.x[0])*t)+'%,'+(c.y[0]+(c.y[1]-c.y[0])*t)+'%,0) scale('+(c.z[0]+(c.z[1]-c.z[0])*t)+')';}
+        }
+        var ci=Math.min(n-1,Math.round(pos));
+        if(ci!==lastCap){lastCap=ci;caps.forEach(function(cp){cp.classList.toggle('on',+cp.dataset.i===ci);});}
+        if(bar)bar.style.width=(cur*100)+'%';
+        if(cnt)cnt.textContent=String(ci+1).padStart(2,'0');
+        if(cue)cue.style.opacity=cur>.02?0:1;
+        st.dispatchEvent(new CustomEvent('story',{detail:{p:cur,pos:pos}}));
+      }
+      requestAnimationFrame(frame);
+    }
+    addEventListener('scroll',measure,{passive:true});addEventListener('resize',measure);
+    measure();requestAnimationFrame(frame);
+  });
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.15,rootMargin:'0px 0px -6% 0px'}):null;
+  document.querySelectorAll('.rv').forEach(function(el){io?io.observe(el):el.classList.add('in');});
+})();
