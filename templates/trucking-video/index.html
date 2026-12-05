@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ridgeline Freight · Regional trucking and dedicated lanes</title>
+<meta name="description" content="Dry van, flatbed and reefer freight across the Northeast and Midwest. Plan your load and get a rate in one minute.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../_cine/cine.css">
+<style>
+:root{--ink:#0b1220;--mut:#5b6476;--line:#e3e7ee;--blue:#1d4ed8;--bg:#f6f7f9;--pad:clamp(20px,5vw,72px);--mono:'JetBrains Mono',ui-monospace,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{letter-spacing:-.035em;line-height:1;font-weight:800}
+.lab{font:700 11px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--blue)}
+.hd{position:fixed;inset:0 0 auto;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:14px var(--pad);color:#fff;transition:background .3s,color .3s}
+.hd.solid{background:rgba(255,255,255,.92);backdrop-filter:blur(10px);color:var(--ink);box-shadow:0 1px 0 var(--line)}
+.wm{font-weight:900;letter-spacing:-.02em;font-size:20px;display:flex;align-items:center;gap:10px}
+.wm i{width:22px;height:22px;background:var(--blue);clip-path:polygon(0 100%,50% 0,100% 100%,72% 100%,50% 46%,28% 100%)}
+.nav{display:flex;gap:26px;align-items:center;font-size:14px;font-weight:500}
+.nav .q{background:var(--blue);color:#fff;padding:11px 18px;border-radius:8px;font-weight:600}
+/* hero */
+.story .stage .shade{background:linear-gradient(180deg,rgba(5,10,20,.55),rgba(5,10,20,0) 35%,rgba(5,10,20,.1) 55%,rgba(5,10,20,.75))}
+.cap{color:#fff}
+.cap h1,.cap h2{font-size:clamp(44px,7vw,108px)}
+.cap p{margin-top:16px;font-size:18px;line-height:1.5;color:rgba(255,255,255,.85);max-width:460px}
+.clock{position:absolute;right:var(--pad);top:96px;color:#fff;text-align:right;font-family:var(--mono)}
+.clock b{display:block;font-size:clamp(30px,4vw,54px);font-weight:700;letter-spacing:-.02em}
+.clock span{font-size:11px;letter-spacing:.18em;opacity:.75}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;padding:15px 22px;border-radius:8px;font-weight:600;font-size:15px;border:1.5px solid rgba(255,255,255,.5);color:#fff}
+.btn.f{background:var(--blue);border-color:var(--blue)}
+.btn.d{color:var(--ink);border-color:var(--line);background:#fff}
+.prog{color:#fff}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
+.stats div{padding:44px var(--pad) 40px;border-right:1px solid var(--line)}
+.stats div:last-child{border-right:0}
+.stats b{display:block;font-size:clamp(38px,4.6vw,64px);font-weight:900;letter-spacing:-.04em}
+.stats span{color:var(--mut);font-size:14px}
+.sec{padding:clamp(80px,10vw,140px) var(--pad)}
+.hrow{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:44px}
+.hrow h2{font-size:clamp(40px,5.6vw,80px);margin-top:14px}
+.hrow p{max-width:400px;color:var(--mut);line-height:1.6}
+/* planner */
+.plan{background:var(--bg)}
+.pl{display:grid;grid-template-columns:360px 1fr;gap:24px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}
+.panel h3{font-size:15px;letter-spacing:-.01em;margin-bottom:12px}
+.seg{display:grid;grid-template-columns:1fr;gap:8px;margin-bottom:24px}
+.seg button{text-align:left;font:500 14px Inter,sans-serif;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;display:flex;justify-content:space-between}
+.seg button small{color:var(--mut)}
+.seg button.on{border-color:var(--blue);background:#eef3ff}
+input[type=range]{width:100%;accent-color:var(--blue)}
+.rv2{display:flex;justify-content:space-between;font:700 13px var(--mono);margin:6px 0 22px}
+.trailer{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}
+.tbody{position:relative;border:2px solid var(--ink);border-radius:6px 14px 14px 6px;padding:10px;display:grid;gap:6px;grid-template-rows:repeat(2,1fr);grid-auto-flow:column;min-height:150px}
+.tbody:after{content:"";position:absolute;right:-26px;top:22%;bottom:22%;width:22px;border:2px solid var(--ink);border-left:0;border-radius:0 10px 10px 0}
+.slot{border:1.5px dashed #c7cedb;border-radius:4px;min-height:58px;transition:background .25s,border-color .25s,transform .25s}
+.slot.f{background:var(--blue);border:1.5px solid #173fae;transform:scale(.97)}
+.slot.f.cold{background:#0ea5e9;border-color:#0284c7}
+.slot.f.flat{background:#64748b;border-color:#475569}
+.tlab{display:flex;justify-content:space-between;font:700 11px var(--mono);letter-spacing:.14em;color:var(--mut);margin:12px 0 22px;text-transform:uppercase}
+.read{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.read>div{border:1px solid var(--line);border-radius:12px;padding:16px}
+.read>div>span{font:700 11px var(--mono);letter-spacing:.14em;color:var(--mut);text-transform:uppercase}
+.read b{display:block;font-size:30px;font-weight:800;letter-spacing:-.03em;margin-top:8px}
+.bar{height:8px;background:#eef1f5;border-radius:4px;margin-top:10px;overflow:hidden}.bar i{display:block;height:100%;background:var(--blue);transition:width .3s}
+.legal{margin-top:16px;padding:14px 16px;border-radius:10px;font-weight:600;font-size:14px;background:#ecfdf3;color:#0f7a3d}
+.legal.no{background:#fef2f2;color:#b91c1c}
+/* lanes */
+.lanes{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.lanes img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px}
+.lane{display:grid;grid-template-columns:1fr auto;padding:20px 0;border-bottom:1px solid var(--line);align-items:center;gap:12px}
+.lane b{font-size:20px;letter-spacing:-.02em}
+.lane small{display:block;color:var(--mut);font-size:13px;margin-top:4px}
+.lane span{font:700 13px var(--mono);color:var(--blue);white-space:nowrap}
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.card .b{padding:22px}
+.card h3{font-size:22px}
+.card p{color:var(--mut);margin-top:8px;line-height:1.6;font-size:15px}
+/* rate */
+.rate{background:var(--ink);color:#fff;display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px)}
+.rate h2{font-size:clamp(44px,6.4vw,96px)}
+.rate p{color:#aab3c5;margin-top:16px;line-height:1.6;max-width:420px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:12px;background:#111a2e;border:1px solid #223050;border-radius:16px;padding:24px}
+label{display:grid;gap:6px;font:700 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#8d98ae}
+label.w{grid-column:1/-1}
+input,select{font:400 15px Inter,sans-serif;color:#fff;background:#0b1220;border:1px solid #223050;border-radius:8px;padding:13px}
+form .btn{grid-column:1/-1;border:0;cursor:pointer;font:600 15px Inter,sans-serif;text-align:center}
+.ok{grid-column:1/-1;display:none;color:#86efac}
+.ft{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:28px var(--pad);background:var(--ink);color:#8d98ae;font-size:13px;border-top:1px solid #1e2a44}
+@media (max-width:900px){.nav a:not(.q){display:none}.stats{grid-template-columns:1fr 1fr}.stats div:nth-child(2){border-right:0}.pl,.lanes,.rate,.svc{grid-template-columns:1fr}.read{grid-template-columns:1fr}.clock{top:78px}.tbody{grid-template-rows:repeat(2,1fr)}.slot{min-height:34px}form{grid-template-columns:1fr}.tlab #tname{display:none}}
+
+.vhero{position:relative;height:100vh;height:100svh;min-height:560px;overflow:hidden;background:#000;color:#fff}
+.vhero video,.vhero .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vhero .vs{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.55),rgba(0,0,0,0) 62%),linear-gradient(180deg,rgba(0,0,0,.45),rgba(0,0,0,0) 30%,rgba(0,0,0,0) 50%,rgba(0,0,0,.7))}
+.vhero .vin{position:absolute;left:var(--pad);bottom:12vh;max-width:min(780px,88vw);animation:vup 1.2s cubic-bezier(.22,1,.36,1) both .2s}
+.vhero .vin p{margin-top:18px;font-size:18px;line-height:1.55;color:rgba(255,255,255,.86);max-width:470px}
+.vhero .vcue{position:absolute;left:50%;bottom:4vh;transform:translateX(-50%);font:600 11px/1 system-ui,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+.vhero .vcue:after{content:"";display:block;width:1px;height:34px;background:rgba(255,255,255,.6);margin:10px auto 0;animation:vcue 1.8s ease-in-out infinite}
+@keyframes vup{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+@keyframes vcue{0%,100%{transform:scaleY(.3);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}}
+@media (prefers-reduced-motion:reduce){.vhero video{display:none}.vhero .vin{animation:none}}
+</style>
+</head>
+<body>
+<header class="hd" id="hd"><a class="wm" href="#home"><i></i>Ridgeline</a><nav class="nav"><a href="#plan">Plan a load</a><a href="#lanes">Lanes</a><a href="#services">Services</a><a class="q" href="#rate">Get a rate</a></nav></header>
+
+<section class="vhero" id="home"><img class="ph" src="hero.jpg" alt=""><video id="hv" muted autoplay loop playsinline preload="auto" poster="hero.jpg" aria-hidden="true"></video><div class="vs"></div><div class="vin"><div class="lab" style="color:#93b4ff;margin-bottom:16px">Ridgeline Freight</div><h1 style="font-size:clamp(46px,7.4vw,114px)">Freight that<br>shows up.</h1><p>Dry van, flatbed and reefer across the Northeast and Midwest. 98.6% on time.</p><div class="btns"><a class="btn f" href="#plan">Plan a load</a><a class="btn" href="#rate">Get a rate</a></div></div><div class="vcue">Scroll</div></section>
+<section class="story" id="top" data-len="6">
+ <div class="stage">
+  <div class="scene" data-z="1.0,1.14" data-x="0,-2"><img src="https://images.unsplash.com/photo-1778103617525-76877c583fa5?auto=format&fit=crop&w=2000&q=80" alt="Semi truck on a rural road in the afternoon"></div>
+  <div class="scene" data-z="1.12,1.0" data-x="2,-1"><img src="https://images.unsplash.com/photo-1783246184640-74a787cfc84c?auto=format&fit=crop&w=2000&q=80" alt="Blue semi truck coming down the highway"></div>
+  <div class="scene" data-z="1.0,1.16"><img src="https://images.unsplash.com/photo-1775756789951-3f2ef4307258?auto=format&fit=crop&w=2000&q=80" alt="Truck silhouette at twilight"></div>
+  <div class="scene" data-z="1.14,1.02" data-x="-2,1"><img src="https://images.unsplash.com/photo-1786081061992-640cfd629fdc?auto=format&fit=crop&w=2000&q=80" alt="Orange semi parked at night"></div>
+  <div class="scene" data-z="1.0,1.12"><img src="https://images.unsplash.com/photo-1708596718852-5aa3947ccdf5?auto=format&fit=crop&w=2000&q=80" alt="Trucks backed into the loading dock"></div>
+  <div class="shade"></div>
+  <div class="clock"><b id="clk">3:00 PM</b><span>EN ROUTE · ALBANY → CLEVELAND</span></div>
+  <div class="cap" data-i="0"><div class="lab" style="color:#93b4ff;margin-bottom:16px">Regional &amp; dedicated freight</div><h1>Your freight.<br>On time.</h1><p>Dry van, flatbed and reefer across the Northeast and Midwest.</p></div>
+  <div class="cap" data-i="1"><h2>98.6% on-time.<br>Every lane.</h2><p>Live tracking on every load, and a dispatcher who answers the phone.</p></div>
+  <div class="cap" data-i="2"><h2>Driving<br>through the night.</h2><p>Team drivers on long lanes, so your freight doesn't wait for daylight.</p></div>
+  <div class="cap" data-i="3"><h2>Our own trucks.<br>Our own drivers.</h2><p>No brokering your load to strangers. 140 tractors, all company-owned.</p></div>
+  <div class="cap" data-i="4"><h2>At the dock<br>by morning.</h2><div class="btns"><a class="btn f" href="#plan">Plan a load</a><a class="btn" href="#rate">Get a rate</a></div></div>
+  <div class="cue">Scroll</div>
+  <div class="prog"><i></i></div><div class="cnt" style="color:#fff"><b>01</b> / 05</div>
+ </div>
+</section>
+
+<section class="stats">
+ <div class="rv"><b>140</b><span>company tractors</span></div>
+ <div class="rv d1"><b>98.6%</b><span>on-time delivery</span></div>
+ <div class="rv d2"><b>22</b><span>years hauling</span></div>
+ <div class="rv d3"><b>24/7</b><span>dispatch and tracking</span></div>
+</section>
+
+<section class="sec plan" id="plan">
+ <div class="hrow"><div><div class="lab rv">Load planner</div><h2 class="rv d1">See your load<br>before it ships.</h2></div><p class="rv d2">Pick a trailer and how many pallets you're moving. We'll show the floor space, the weight and whether it's road-legal.</p></div>
+ <div class="pl">
+  <div class="panel rv">
+   <h3>Trailer</h3>
+   <div class="seg" id="tr">
+    <button class="on" data-k="van">53' dry van <small>26 pallets · 45,000 lb</small></button>
+    <button data-k="flat">48' flatbed <small>24 pallets · 48,000 lb</small></button>
+    <button data-k="cold">53' reefer <small>26 pallets · 43,500 lb</small></button>
+   </div>
+   <h3>Pallets</h3>
+   <input type="range" id="pal" min="1" max="26" value="14">
+   <div class="rv2"><span id="palv">14 pallets</span><span id="palmax">max 26</span></div>
+   <h3>Avg. weight per pallet</h3>
+   <input type="range" id="wt" min="400" max="2400" step="50" value="1300">
+   <div class="rv2"><span id="wtv">1,300 lb</span><span>per pallet</span></div>
+  </div>
+  <div class="trailer rv d1">
+   <div class="tbody" id="tb"></div>
+   <div class="tlab"><span>Rear doors</span><span id="tname">53' dry van · top view</span><span>Nose</span></div>
+   <div class="read">
+    <div><span>Floor used</span><b id="fl">54%</b><div class="bar"><i id="flb"></i></div></div>
+    <div><span>Cargo weight</span><b id="cw">18,200 lb</b><div class="bar"><i id="cwb"></i></div></div>
+    <div><span>Gross weight</span><b id="gw">53,200 lb</b><div class="bar"><i id="gwb"></i></div></div>
+   </div>
+   <div class="legal" id="lg">Under the 80,000 lb federal limit. Good to go.</div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="lanes">
+ <div class="lanes">
+  <img class="rv" src="https://images.unsplash.com/photo-1761133381018-aed5063d22fe?auto=format&fit=crop&w=1200&q=80" alt="Aerial view of a truck driving through farm fields">
+  <div>
+   <div class="lab rv">Lanes we run every week</div>
+   <h2 class="rv d1" style="font-size:clamp(40px,5vw,72px);margin:14px 0 20px">Same lanes.<br>Same drivers.</h2>
+   <div class="lane rv"><div><b>Albany, NY → Cleveland, OH</b><small>Dry van · next-day</small></div><span>18 trucks/wk</span></div>
+   <div class="lane rv"><div><b>Worcester, MA → Harrisburg, PA</b><small>Dry van &amp; reefer · same-day</small></div><span>14 trucks/wk</span></div>
+   <div class="lane rv"><div><b>Newark, NJ → Columbus, OH</b><small>Dry van · next-day</small></div><span>12 trucks/wk</span></div>
+   <div class="lane rv"><div><b>Buffalo, NY → Detroit, MI</b><small>Flatbed · same-day</small></div><span>9 trucks/wk</span></div>
+   <div class="lane rv"><div><b>Hartford, CT → Pittsburgh, PA</b><small>Reefer · next-day</small></div><span>7 trucks/wk</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="services" style="padding-top:0">
+ <div class="hrow"><div><div class="lab rv">Services</div><h2 class="rv d1">What we haul.</h2></div></div>
+ <div class="svc">
+  <div class="card rv"><img src="https://images.unsplash.com/photo-1532635026-d12867005472?auto=format&fit=crop&w=1000&q=80" alt="Forklift loading a trailer"><div class="b"><h3>Dry van</h3><p>Palletized freight, full and partial loads, with drop trailers for shippers who need them.</p></div></div>
+  <div class="card rv d1"><img src="https://images.unsplash.com/photo-1601912552080-0fb89fd08042?auto=format&fit=crop&w=1000&q=80" alt="Forklift moving a container"><div class="b"><h3>Flatbed</h3><p>Steel, lumber and building materials, tarped and strapped by drivers who've done it for years.</p></div></div>
+  <div class="card rv d2"><img src="https://images.unsplash.com/photo-1571989928541-674d0cf46c4a?auto=format&fit=crop&w=1000&q=80" alt="Warehouse aisles"><div class="b"><h3>Reefer</h3><p>Temperature-controlled loads with continuous monitoring from pickup to delivery.</p></div></div>
+ </div>
+</section>
+
+<section class="sec rate" id="rate">
+ <div><div class="lab" style="color:#93b4ff">Get a rate</div><h2 class="rv" style="margin-top:14px">Your rate in<br>one minute.</h2><p class="rv d1">Tell us where it's going and what it is. A dispatcher replies with a rate, usually within 15 minutes during business hours.</p></div>
+ <form class="rv d1" onsubmit="event.preventDefault();this.querySelector('.ok').style.display='block';this.querySelector('button').textContent='Sent ✓'">
+  <label>Pickup city<input required placeholder="Albany, NY"></label>
+  <label>Delivery city<input required placeholder="Cleveland, OH"></label>
+  <label>Trailer<select><option>53' dry van</option><option>48' flatbed</option><option>53' reefer</option></select></label>
+  <label>Pickup date<input type="date"></label>
+  <label>Name<input required placeholder="Your name"></label>
+  <label>Phone or email<input required placeholder="(555) 555-0100"></label>
+  <button class="btn f" type="submit">Get my rate</button>
+  <div class="ok">Got it. A dispatcher will send your rate shortly.</div>
+ </form>
+</section>
+<footer class="ft"><span>© Ridgeline Freight</span><span>USDOT 0000000 · MC 000000</span><span>Site by Clearwork Studio</span></footer>
+
+<script>(function(){var v=document.getElementById('hv');if(!v)return;v.src=innerWidth<800?'hero-720.mp4':'hero.mp4';var p=v.play&&v.play();if(p&&p.catch)p.catch(function(){});})();</script>
+<script src="../_cine/cine.js"></script>
+<script>
+(function(){
+ var hd=document.getElementById('hd'),top=document.getElementById('top');
+ addEventListener('scroll',function(){hd.classList.toggle('solid',scrollY>top.offsetTop+top.offsetHeight-80)},{passive:true});
+ var clk=document.getElementById('clk');
+ document.addEventListener('story',function(e){var m=900+Math.round(Math.min(1,Math.max(0,e.detail.p))*(1428-900));var h=Math.floor(m/60),mm=m%60,ap=h>=12?'PM':'AM';h=h%24;var hh=h>12?h-12:(h==0?12:h);
+  if(h<12&&m>=1440)ap='AM';clk.textContent=hh+':'+(mm<10?'0':'')+mm+' '+ap;});
+ var T={van:{n:26,max:45000,name:"53' dry van"},flat:{n:24,max:48000,name:"48' flatbed"},cold:{n:26,max:43500,name:"53' reefer"}};
+ var k='van',tb=document.getElementById('tb'),pal=document.getElementById('pal'),wt=document.getElementById('wt');
+ function f(n){return n.toLocaleString('en-US')}
+ function draw(){var t=T[k];pal.max=t.n;if(+pal.value>t.n)pal.value=t.n;var p=+pal.value,w=+wt.value;
+  if(tb.children.length!==t.n){tb.innerHTML='';for(var i=0;i<t.n;i++){var s=document.createElement('div');s.className='slot';tb.appendChild(s);}}
+  [].forEach.call(tb.children,function(s,i){s.className='slot'+(i<p?' f'+(k==='cold'?' cold':k==='flat'?' flat':''):'')});
+  var cargo=p*w,gross=cargo+35000,fl=Math.round(p/t.n*100);
+  document.getElementById('palv').textContent=p+' pallet'+(p>1?'s':'');document.getElementById('palmax').textContent='max '+t.n;
+  document.getElementById('wtv').textContent=f(w)+' lb';document.getElementById('tname').textContent=t.name+' · top view';
+  document.getElementById('fl').textContent=fl+'%';document.getElementById('flb').style.width=fl+'%';
+  document.getElementById('cw').textContent=f(cargo)+' lb';document.getElementById('cwb').style.width=Math.min(100,cargo/t.max*100)+'%';
+  document.getElementById('gw').textContent=f(gross)+' lb';document.getElementById('gwb').style.width=Math.min(100,gross/80000*100)+'%';
+  var lg=document.getElementById('lg'),bad=gross>80000||cargo>t.max;
+  lg.className='legal'+(bad?' no':'');
+  lg.textContent=gross>80000?'Over the 80,000 lb federal gross limit. We\'d split this into two loads.':cargo>t.max?'Over this trailer\'s cargo rating. Try fewer pallets or a lighter average.':'Under the 80,000 lb federal limit. Good to go.';}
+ [].forEach.call(document.querySelectorAll('#tr button'),function(b){b.onclick=function(){[].forEach.call(document.querySelectorAll('#tr button'),function(x){x.classList.remove('on')});b.classList.add('on');k=b.dataset.k;draw();}});
+ pal.oninput=draw;wt.oninput=draw;draw();
+})();
+</script>
+</body>
+</html>

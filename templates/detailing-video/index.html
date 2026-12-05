@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Obsidian Detail Studio · Detailing, ceramic coating and wraps</title>
+<meta name="description" content="Hand wash, paint correction, ceramic coating and vinyl wraps for cars and bikes. Tell us what you drive and get a price.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;800;900&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../_cine/cine.css">
+<style>
+:root{--bg:#07080b;--panel:#10131a;--line:rgba(255,255,255,.1);--txt:#e9edf5;--mut:#8b93a3;--acc:#4f8dff;--pad:clamp(20px,5vw,72px);--mono:'JetBrains Mono',ui-monospace,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter Tight',system-ui,sans-serif;background:var(--bg);color:var(--txt);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-weight:900;letter-spacing:-.035em;line-height:.98}
+.lab{font:500 11px/1 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.hd{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:16px var(--pad);background:linear-gradient(180deg,rgba(7,8,11,.8),rgba(7,8,11,0))}
+.wm{font-weight:900;letter-spacing:.28em;font-size:13px}
+.nav{display:flex;gap:28px;align-items:center;font-size:13px;color:#c5cbd6}
+.nav a:hover{color:#fff}
+.nav .bk{background:var(--acc);color:#fff;padding:10px 16px;border-radius:999px;font-weight:600}
+.top{position:fixed;top:0;left:0;right:0;z-index:51;height:2px}
+/* hero */
+.story .stage .shade{background:radial-gradient(ellipse at 70% 50%,rgba(0,0,0,0),rgba(0,0,0,.55) 75%),linear-gradient(90deg,rgba(0,0,0,.65),rgba(0,0,0,0) 55%)}
+.cap h1,.cap h2{font-size:clamp(46px,7.6vw,118px)}
+.cap p{margin-top:18px;font-size:18px;line-height:1.5;color:#c4cad6;max-width:440px}
+.cap .lab{margin-bottom:18px}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:15px 22px;border-radius:999px;font-weight:600;font-size:14px;border:1px solid rgba(255,255,255,.3);transition:.2s}
+.btn.f{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn:hover{transform:translateY(-2px)}
+.prog{color:var(--acc)}
+.sec{padding:clamp(80px,11vw,150px) var(--pad)}
+.hrow{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:48px}
+.hrow h2{font-size:clamp(42px,6vw,88px);margin-top:14px}
+.hrow p{max-width:380px;color:var(--mut);line-height:1.6}
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .4s,border-color .4s}
+.card:hover{transform:translateY(-6px);border-color:rgba(79,141,255,.5)}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.card .b{padding:24px}
+.card h3{font-size:26px}
+.card p{color:var(--mut);line-height:1.6;margin-top:10px;font-size:15px}
+.card .from{font:500 12px var(--mono);color:var(--acc);letter-spacing:.12em;margin-top:16px;display:block}
+/* packages */
+.pk{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pkg{border:1px solid var(--line);border-radius:18px;padding:30px;background:linear-gradient(180deg,#10131a,#0a0c11)}
+.pkg.hot{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc),0 30px 80px rgba(79,141,255,.15)}
+.pkg h3{font-size:24px}
+.pkg .pr{font-size:52px;font-weight:900;letter-spacing:-.04em;margin:16px 0 4px}
+.pkg .pr small{font-size:15px;color:var(--mut);font-weight:500;letter-spacing:0}
+.pkg ul{list-style:none;margin:20px 0 26px;display:grid;gap:10px;color:#c4cad6;font-size:15px}
+.pkg li:before{content:"—";color:var(--acc);margin-right:10px}
+.pkg .tag{font:500 11px var(--mono);letter-spacing:.16em;color:var(--acc)}
+/* wrap picker */
+.wrap{background:#05060a;padding:0}
+.wrapin{position:relative;height:100vh;min-height:620px;overflow:hidden}
+.wrapin img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:filter .9s ease}
+.wrapin .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,6,10,.85),rgba(5,6,10,0) 30%,rgba(5,6,10,0) 62%,rgba(5,6,10,.92))}
+.wrapin .t{position:absolute;left:var(--pad);top:clamp(80px,12vh,130px);max-width:600px}
+.wrapin .t h2{font-size:clamp(40px,6vw,86px);margin-top:14px}
+.wrapin .t p{color:#c4cad6;margin-top:14px;line-height:1.6;max-width:420px}
+.picker{position:absolute;left:50%;bottom:6vh;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:14px;width:min(92vw,720px)}
+.picker .nm{font-weight:800;font-size:22px;letter-spacing:-.02em}
+.picker .nm small{display:block;text-align:center;font:500 11px var(--mono);letter-spacing:.18em;color:var(--mut);margin-top:6px;text-transform:uppercase}
+.sw{display:flex;gap:12px;background:rgba(16,19,26,.75);backdrop-filter:blur(12px);border:1px solid var(--line);padding:10px 14px;border-radius:999px}
+.sw button{width:38px;height:38px;border-radius:50%;border:2px solid transparent;cursor:pointer;box-shadow:inset 0 -6px 10px rgba(0,0,0,.35),inset 0 6px 10px rgba(255,255,255,.25);transition:transform .2s,border-color .2s}
+.sw button:hover{transform:scale(1.1)}
+.sw button.on{border-color:#fff;transform:scale(1.12)}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line)}
+.steps div{padding:26px 18px 0 0}
+.steps b{font:500 12px var(--mono);color:var(--acc);letter-spacing:.14em}
+.steps h3{font-size:22px;margin:12px 0 8px}
+.steps p{color:var(--mut);font-size:14px;line-height:1.6}
+/* gallery */
+.gal{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-auto-rows:280px;gap:12px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:14px}
+.gal .tall{grid-row:span 2}
+/* form */
+.bring{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:start}
+.bring h2{font-size:clamp(56px,8vw,128px)}
+.bring p{color:var(--mut);line-height:1.6;margin-top:18px;max-width:420px}
+form{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:grid;gap:7px;font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+label.w{grid-column:1/-1}
+input,select,textarea{font:400 15px 'Inter Tight',sans-serif;color:var(--txt);background:#0a0c11;border:1px solid var(--line);border-radius:10px;padding:13px 14px;outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--acc)}
+form .btn{grid-column:1/-1;border:0;cursor:pointer;text-align:center;font:600 15px 'Inter Tight',sans-serif}
+.ok{grid-column:1/-1;display:none;color:#7fe0a1;font-size:15px}
+.ft{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;padding:30px var(--pad);border-top:1px solid var(--line);color:var(--mut);font-size:13px}
+@media (max-width:900px){.nav a:not(.bk){display:none}.svc,.pk,.bring{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.gal{grid-template-columns:1fr 1fr;grid-auto-rows:180px}.gal .tall{grid-row:span 1}form{grid-template-columns:1fr}.sw{gap:8px;padding:8px 10px}.sw button{width:32px;height:32px}}
+
+.vhero{position:relative;height:100vh;height:100svh;min-height:560px;overflow:hidden;background:#000;color:#fff}
+.vhero video,.vhero .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vhero .vs{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.55),rgba(0,0,0,0) 62%),linear-gradient(180deg,rgba(0,0,0,.45),rgba(0,0,0,0) 30%,rgba(0,0,0,0) 50%,rgba(0,0,0,.7))}
+.vhero .vin{position:absolute;left:var(--pad);bottom:12vh;max-width:min(780px,88vw);animation:vup 1.2s cubic-bezier(.22,1,.36,1) both .2s}
+.vhero .vin p{margin-top:18px;font-size:18px;line-height:1.55;color:rgba(255,255,255,.86);max-width:470px}
+.vhero .vcue{position:absolute;left:50%;bottom:4vh;transform:translateX(-50%);font:600 11px/1 system-ui,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+.vhero .vcue:after{content:"";display:block;width:1px;height:34px;background:rgba(255,255,255,.6);margin:10px auto 0;animation:vcue 1.8s ease-in-out infinite}
+@keyframes vup{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+@keyframes vcue{0%,100%{transform:scaleY(.3);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}}
+@media (prefers-reduced-motion:reduce){.vhero video{display:none}.vhero .vin{animation:none}}
+</style>
+</head>
+<body>
+<header class="hd"><a class="wm" href="#home">OBSIDIAN</a><nav class="nav"><a href="#services">Detailing</a><a href="#packages">Coating</a><a href="#wraps">Wraps</a><a class="bk" href="#bring">Get a price</a></nav></header>
+
+<section class="vhero" id="home"><img class="ph" src="hero.jpg" alt=""><video id="hv" muted autoplay loop playsinline preload="auto" poster="hero.jpg" aria-hidden="true"></video><div class="vs"></div><div class="vin"><div class="lab" style="margin-bottom:18px">Detailing · Ceramic · Wraps</div><h1 style="font-size:clamp(48px,7.6vw,118px)">Showroom finish.<br>Every time.</h1><p>Hand wash, paint correction and ceramic coating, done by hand in our studio.</p><div class="btns"><a class="btn f" href="#bring">Get a price</a><a class="btn" href="#wraps">Try a wrap colour</a></div></div><div class="vcue">Scroll</div></section>
+<section class="story" id="top" data-len="6">
+ <div class="stage">
+  <div class="scene" data-z="1.0,1.16"><img src="https://images.unsplash.com/photo-1719906238389-82415b2ff612?auto=format&fit=crop&w=2000&q=80" alt="A car's headlights glowing in a dark studio"></div>
+  <div class="scene" data-z="1.15,1.02" data-x="2,-2"><img src="https://images.unsplash.com/photo-1633014041037-f5446fb4ce99?auto=format&fit=crop&w=2000&q=80" alt="Car covered in foam during a hand wash"></div>
+  <div class="scene" data-z="1.02,1.18" data-x="-2,1"><img src="https://images.unsplash.com/photo-1780558852670-3f49298ecc1f?auto=format&fit=crop&w=2000&q=80" alt="Polishing a hood with a dual-action polisher"></div>
+  <div class="scene" data-z="1.0,1.28" data-x="0,-3"><img src="https://images.unsplash.com/photo-1708226633190-d5b9fe523b24?auto=format&fit=crop&w=2000&q=80" alt="Close-up of a glossy headlight after coating"></div>
+  <div class="scene" data-z="1.12,1.0"><img src="https://images.unsplash.com/photo-1787178605268-36282fb87172?auto=format&fit=crop&w=2000&q=80" alt="A satin black car in a bright detailing bay"></div>
+  <div class="shade"></div>
+  <div class="cap" data-i="0"><div class="lab">Detailing · Ceramic · Wraps</div><h1>Better than the day you bought it.</h1><p>Cars and bikes, done by hand in our studio.</p></div>
+  <div class="cap" data-i="1"><h2>Hand wash.<br>Soft mitts only.</h2><p>Snow foam, two buckets, pH-neutral soap. No brushes, no swirl marks.</p></div>
+  <div class="cap" data-i="2"><h2>Then we polish<br>the paint flat.</h2><p>Multi-stage correction takes out swirls and scratches until the reflection is sharp.</p></div>
+  <div class="cap" data-i="3"><h2>Ceramic coating<br>keeps it there.</h2><p>Years of gloss and water beading, and the car washes clean in minutes.</p></div>
+  <div class="cap" data-i="4"><h2>Same car.<br>New finish.</h2><div class="btns"><a class="btn f" href="#bring">Get a price</a><a class="btn" href="#wraps">Try a wrap colour</a></div></div>
+  <div class="cue">Scroll</div>
+  <div class="prog"><i></i></div><div class="cnt"><b>01</b> / 05</div>
+ </div>
+</section>
+
+<section class="sec" id="services">
+ <div class="hrow"><div><div class="lab rv">What we do</div><h2 class="rv d1">Three ways to<br>make it new.</h2></div><p class="rv d2">Every job starts with a paint inspection under studio lights, so you know exactly what we're fixing before we start.</p></div>
+ <div class="svc">
+  <div class="card rv"><img src="https://images.unsplash.com/photo-1708805282683-50a060eba80f?auto=format&fit=crop&w=1000&q=80" alt="Cleaning a wheel with a detailing brush"><div class="b"><h3>Detailing</h3><p>Inside and out: wheels, arches, leather, glass and every vent.</p><span class="from">FROM $149</span></div></div>
+  <div class="card rv d1"><img src="https://images.unsplash.com/photo-1605437241278-c1806d14a4d9?auto=format&fit=crop&w=1000&q=80" alt="Clean leather interior"><div class="b"><h3>Ceramic coating</h3><p>Paint correction plus a multi-year coating on paint, wheels and glass.</p><span class="from">FROM $899</span></div></div>
+  <div class="card rv d2"><img src="https://images.unsplash.com/photo-1783740486469-eee891153ff6?auto=format&fit=crop&w=1000&q=80" alt="A chrome-wrapped car in the shop"><div class="b"><h3>Wraps &amp; PPF</h3><p>Colour change, chrome delete and clear paint protection film.</p><span class="from">FROM $2,400</span></div></div>
+ </div>
+</section>
+
+<section class="sec" id="packages" style="padding-top:0">
+ <div class="hrow"><div><div class="lab rv">Packages</div><h2 class="rv d1">Pick your level.</h2></div><p class="rv d2">Prices are for a standard sedan. SUVs, trucks and bikes are priced on inspection.</p></div>
+ <div class="pk">
+  <div class="pkg rv"><span class="tag">MAINTENANCE</span><h3 style="margin-top:12px">Wash &amp; protect</h3><div class="pr">$149</div><ul><li>Snow foam and hand wash</li><li>Wheels, tires and arches</li><li>Interior vacuum and wipe-down</li><li>Spray sealant</li></ul><a class="btn" href="#bring">Book it</a></div>
+  <div class="pkg hot rv d1"><span class="tag">MOST BOOKED</span><h3 style="margin-top:12px">Full detail</h3><div class="pr">$349</div><ul><li>Everything in Maintenance</li><li>Clay bar decontamination</li><li>One-step polish</li><li>Leather clean and condition</li></ul><a class="btn f" href="#bring">Book it</a></div>
+  <div class="pkg rv d2"><span class="tag">LONG TERM</span><h3 style="margin-top:12px">Ceramic coating</h3><div class="pr">$899<small> +</small></div><ul><li>Multi-stage paint correction</li><li>Coating on paint and wheels</li><li>Glass coating</li><li>Annual check-up included</li></ul><a class="btn" href="#bring">Book it</a></div>
+ </div>
+</section>
+
+<section class="wrap" id="wraps">
+ <div class="wrapin">
+  <img id="wrapImg" src="https://images.unsplash.com/photo-1578739281228-834e241b6d56?auto=format&fit=crop&w=2200&q=80" alt="A sports car in a dark studio showing the selected wrap colour">
+  <div class="shade"></div>
+  <div class="t"><div class="lab">Wraps</div><h2>Same car.<br>New colour.</h2><p>Pick a finish and see it before you commit. Every wrap is fully reversible and protects the paint underneath.</p></div>
+  <div class="picker"><div class="nm" id="wrapName">Burnt orange<small>Satin · the original</small></div>
+   <div class="sw" id="sw"></div></div>
+ </div>
+</section>
+
+<section class="sec">
+ <div class="hrow"><div><div class="lab rv">How it works</div><h2 class="rv d1">Drop it off.<br>Pick it up perfect.</h2></div></div>
+ <div class="steps">
+  <div class="rv"><b>01</b><h3>Drop off</h3><p>Leave the keys, grab a coffee or a ride home.</p></div>
+  <div class="rv d1"><b>02</b><h3>Inspect</h3><p>Paint depth readings and photos of every flaw.</p></div>
+  <div class="rv d2"><b>03</b><h3>Correct</h3><p>Wash, decontaminate and polish.</p></div>
+  <div class="rv d3"><b>04</b><h3>Protect</h3><p>Sealant, coating, film or wrap.</p></div>
+  <div class="rv"><b>05</b><h3>Pick up</h3><p>Walk-around under the lights before you pay.</p></div>
+ </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+ <div class="gal">
+  <img class="tall rv" src="https://images.unsplash.com/photo-1626621394541-b9a48e35a95d?auto=format&fit=crop&w=1200&q=80" alt="A car in the dark studio">
+  <img class="rv d1" src="https://images.unsplash.com/photo-1694678505383-676d78ea3b96?auto=format&fit=crop&w=900&q=80" alt="Hand washing with a mitt">
+  <img class="rv d2" src="https://images.unsplash.com/photo-1771491237218-cbd4a707497e?auto=format&fit=crop&w=900&q=80" alt="Detailing a dashboard">
+  <img class="rv d1" src="https://images.unsplash.com/photo-1774576319995-66e60342a2d1?auto=format&fit=crop&w=900&q=80" alt="A dark blue sedan after a full detail">
+  <img class="rv d2" src="https://images.unsplash.com/photo-1728060693031-5999c4ee6c3b?auto=format&fit=crop&w=900&q=80" alt="A car's lights in the dark">
+ </div>
+</section>
+
+<section class="sec bring" id="bring">
+ <div><div class="lab rv">Get a price</div><h2 class="rv d1" style="margin-top:14px">Bring it in.</h2><p class="rv d2">Tell us what you drive and what you want done. We reply with a price and the next free slot, usually within the hour.</p></div>
+ <form class="rv d2" onsubmit="event.preventDefault();this.querySelector('.ok').style.display='block';this.querySelector('button').textContent='Sent ✓'">
+  <label>Vehicle<input required placeholder="2021 BMW M4"></label>
+  <label>Service<select><option>Full detail</option><option>Ceramic coating</option><option>Wrap or PPF</option><option>Maintenance wash</option><option>Not sure yet</option></select></label>
+  <label>Name<input required placeholder="Your name"></label>
+  <label>Phone<input required type="tel" placeholder="(555) 555-0100"></label>
+  <label class="w">Anything we should know?<textarea rows="3" placeholder="Swirl marks on the hood, want it coated before winter..."></textarea></label>
+  <button class="btn f" type="submit">Get my price</button>
+  <div class="ok">Thanks! We'll text you a price and the next open slot.</div>
+ </form>
+</section>
+<footer class="ft"><span>© Obsidian Detail Studio</span><span>14 Foundry Way · (555) 555-0100</span><span>Site by Clearwork Studio</span></footer>
+
+<script>(function(){var v=document.getElementById('hv');if(!v)return;v.src=innerWidth<800?'hero-720.mp4':'hero.mp4';var p=v.play&&v.play();if(p&&p.catch)p.catch(function(){});})();</script>
+<script src="../_cine/cine.js"></script>
+<script>
+(function(){
+ var C=[['Burnt orange','Satin · the original','none','#c8641e'],
+  ['Electric blue','Satin','hue-rotate(195deg) saturate(1.1)','#2f7fd8'],
+  ['Racing green','Satin','hue-rotate(105deg) saturate(.8) brightness(.9)','#2f8a3a'],
+  ['Candy red','Gloss','hue-rotate(-22deg) saturate(1.3)','#c0282f'],
+  ['Midnight purple','Gloss','hue-rotate(250deg) saturate(1.1)','#6a3fd0'],
+  ['Satin black','Satin','grayscale(1) brightness(.85) contrast(1.2)','#1b1c1f']];
+ var img=document.getElementById('wrapImg'),nm=document.getElementById('wrapName'),sw=document.getElementById('sw');
+ C.forEach(function(c,i){var b=document.createElement('button');b.style.background=c[3];b.title=c[0];b.setAttribute('aria-label',c[0]);if(!i)b.className='on';
+  b.onclick=function(){[].forEach.call(sw.children,function(x){x.classList.remove('on')});b.classList.add('on');img.style.filter=c[2];nm.innerHTML=c[0]+'<small>'+c[1]+'</small>';};sw.appendChild(b);});
+})();
+</script>
+</body>
+</html>
