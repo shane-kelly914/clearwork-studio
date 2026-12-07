@@ -66,6 +66,7 @@ h1,h2,h3{font-family:Archivo,Inter,sans-serif;font-weight:900;letter-spacing:-.0
 /* before/after */
 .ba{background:var(--coal);color:#fff}
 .ba .head p{color:#b9b4aa}
+.whys{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.whys div{border:1px solid #2e2e2e;border-radius:12px;padding:28px;background:#141414}.whys b{font:700 12px var(--mono),monospace;color:var(--y);letter-spacing:.14em}.whys h3{font-size:26px;margin:12px 0 8px}.whys p{color:#b9b4aa;font-size:15px}
 .cmp{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:16/8;user-select:none;cursor:ew-resize;touch-action:pan-y}
 .cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .cmp .after{clip-path:inset(0 0 0 50%)}
@@ -111,7 +112,7 @@ input[type=range]{width:100%;accent-color:var(--yd)}
 .steps p{color:var(--mut);font-size:15px}
 /* area + quote */
 .qa{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:start}
-.qa h2{font-size:clamp(44px,6vw,92px);margin-top:14px}
+.qa h2{font-size:clamp(40px,4.6vw,68px);margin-top:14px}
 .towns{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
 .towns span{border:1.5px solid var(--line);padding:9px 14px;border-radius:999px;font-weight:600;font-size:14px}
 .contact{margin-top:28px;display:grid;gap:12px;font-weight:600}
@@ -131,8 +132,8 @@ form .btn{grid-column:1/-1;justify-content:center;border:0;cursor:pointer}
 footer{background:var(--ink);color:#a9a49a;padding:40px var(--pad);display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:14px}
 footer b{color:#fff}
 .mbar{display:none}
-@media (max-width:960px){.nav a:not(.q){display:none}.svc{grid-template-columns:1fr 1fr}.eg,.plow,.qa{grid-template-columns:1fr}.plow img{height:56vw}.steps{grid-template-columns:1fr 1fr}.out{position:static}.cmp{aspect-ratio:4/3}.meter{top:80px}}
-@media (max-width:640px){.svc{grid-template-columns:1fr}.card{aspect-ratio:4/3}form{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60}.mbar a{padding:16px;text-align:center;font:800 15px Archivo,sans-serif}.mbar a:first-child{background:var(--ink);color:#fff}.mbar a:last-child{background:var(--y);color:#111}body{padding-bottom:52px}}
+@media (max-width:960px){.nav a:not(.q){display:none}.svc,.whys{grid-template-columns:1fr 1fr}.eg,.plow,.qa{grid-template-columns:1fr}.plow img{height:56vw}.steps{grid-template-columns:1fr 1fr}.out{position:static}.cmp{aspect-ratio:4/3}.meter{top:80px}}
+@media (max-width:640px){.svc,.whys{grid-template-columns:1fr}.card{aspect-ratio:4/3}form{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60}.mbar a{padding:16px;text-align:center;font:800 15px Archivo,sans-serif}.mbar a:first-child{background:var(--ink);color:#fff}.mbar a:last-child{background:var(--y);color:#111}body{padding-bottom:52px}}
 </style>
 </head>
 <body>
@@ -165,7 +166,7 @@ footer b{color:#fff}
 <section class="sec" id="services">
  <div class="head"><div><div class="lab rv">What we do</div><h2 class="rv d1 wd">Driveway care,<br>start to finish.</h2></div><p class="rv d2">One family crew for the whole job: cleaning, repairs, sealing and, when the snow comes, plowing.</p></div>
  <div class="svc">
-  <div class="card rv"><img src="https://images.unsplash.com/photo-1771150927123-35b0cf508f6b?auto=format&fit=crop&w=900&q=75" alt="Fresh black sealcoat"><div class="b"><b>01</b><h3>Sealcoating</h3><p>A deep black finish that protects and lasts.</p></div></div>
+  <div class="card rv"><img src="https://images.unsplash.com/photo-1766203400762-577964e2b9ca?auto=format&fit=crop&w=900&q=75" alt="Fresh black sealcoat"><div class="b"><b>01</b><h3>Sealcoating</h3><p>A deep black finish that protects and lasts.</p></div></div>
   <div class="card rv d1"><img src="https://images.unsplash.com/photo-1773118330236-d812832b5b71?auto=format&fit=crop&w=900&q=75" alt="Hot crack filling"><div class="b"><b>02</b><h3>Crack filling</h3><p>Hot-applied filler that stops cracks spreading.</p></div></div>
   <div class="card rv d2"><img src="https://images.unsplash.com/photo-1784454936344-e310462059b8?auto=format&fit=crop&w=900&q=75" alt="Fresh asphalt being rolled"><div class="b"><b>03</b><h3>Patching</h3><p>Potholes and broken edges made smooth again.</p></div></div>
   <div class="card rv d3"><img src="https://images.unsplash.com/photo-1765237908782-1c5573273b6f?auto=format&fit=crop&w=900&q=75" alt="Snow being plowed"><div class="b"><b>04</b><h3>Snow plowing</h3><p>Cleared after every storm, all winter long.</p></div></div>
@@ -173,13 +174,12 @@ footer b{color:#fff}
 </section>
 
 <section class="sec ba">
- <div class="head"><div><div class="lab rv" style="color:var(--y)">Before &amp; after</div><h2 class="rv d1 wd">Drag to see<br>the difference.</h2></div><p class="rv d2">Sealcoating turns a worn gray driveway into a rich, even black, and it protects it for years.</p></div>
- <div class="cmp rv" id="cmp">
-  <img src="https://images.unsplash.com/photo-1792630862983-e7a2b2920352?auto=format&fit=crop&w=1800&q=80" alt="Driveway before sealcoating" style="filter:saturate(.7) brightness(1.05)">
-  <img class="after" src="https://images.unsplash.com/photo-1792630862983-e7a2b2920352?auto=format&fit=crop&w=1800&q=80" alt="The same driveway after sealcoating" id="aft">
-  <canvas id="seal" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none"></canvas>
-  <div class="h" id="hdl"></div>
-  <span class="t l">BEFORE</span><span class="t r">AFTER</span>
+ <div class="head"><div><div class="lab rv" style="color:var(--y)">Why sealcoat</div><h2 class="rv d1 wd">Protect it now.<br>Skip repaving later.</h2></div><p class="rv d2">Asphalt dries out and cracks under sun, salt and freeze-thaw. A fresh seal every couple of years keeps it strong.</p></div>
+ <div class="whys">
+  <div class="rv"><b>01</b><h3>Keeps water out</h3><p>Rain and melting snow can't soak in, freeze and split the asphalt.</p></div>
+  <div class="rv d1"><b>02</b><h3>Blocks sun &amp; salt</h3><p>UV, road salt, gas and oil hit the sealer instead of your driveway.</p></div>
+  <div class="rv d2"><b>03</b><h3>Deep black finish</h3><p>A rich, even color that lifts the look of your whole home.</p></div>
+  <div class="rv d3"><b>04</b><h3>Saves money</h3><p>Sealing costs a fraction of tearing out and repaving.</p></div>
  </div>
 </section>
 
@@ -266,16 +266,6 @@ footer b{color:#fff}
  addEventListener('scroll',function(){hd.classList.toggle('solid',scrollY>top.offsetTop+top.offsetHeight-80)},{passive:true});
  var S=['Before','Crack filling','Patching','Sealing','After'],stg=document.getElementById('stg'),last=-1;
  document.addEventListener('story',function(e){var i=Math.max(0,Math.min(4,Math.round(e.detail.pos)));if(i!==last){last=i;stg.textContent=S[i];}});
- /* before/after: the "after" is the same photo with the driveway area darkened to sealcoat black */
- var aft=document.getElementById('aft');aft.style.filter='contrast(1.15) saturate(1.1)';
- var cv=document.getElementById('seal'),cmp=document.getElementById('cmp'),hdl=document.getElementById('hdl');
- function paint(){var r=cmp.getBoundingClientRect();cv.width=r.width;cv.height=r.height;var c=cv.getContext('2d');c.clearRect(0,0,r.width,r.height);
-  c.fillStyle='rgba(14,14,15,.86)';c.beginPath();c.moveTo(0,r.height);c.lineTo(r.width*0.08,r.height*0.70);c.lineTo(r.width*0.97,r.height*0.70);c.lineTo(r.width,r.height*0.74);c.lineTo(r.width,r.height);c.closePath();c.fill();
-  setP(curP);}
- var curP=50;function setP(p){curP=p;aft.style.clipPath='inset(0 0 0 '+p+'%)';cv.style.clipPath='inset(0 0 0 '+p+'%)';hdl.style.left=p+'%';}
- function mv(x){var r=cmp.getBoundingClientRect();setP(Math.max(0,Math.min(100,(x-r.left)/r.width*100)));}
- var drag=false;cmp.addEventListener('pointerdown',function(e){drag=true;mv(e.clientX);});addEventListener('pointerup',function(){drag=false});addEventListener('pointermove',function(e){if(drag)mv(e.clientX)});
- addEventListener('resize',paint);if(aft.complete)paint();else aft.onload=paint;paint();
  /* estimator */
  var sz=document.getElementById('sz');
  function f(n){return '$'+(Math.round(n/25)*25).toLocaleString('en-US')}
