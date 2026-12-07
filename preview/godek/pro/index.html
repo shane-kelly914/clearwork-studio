@@ -142,19 +142,13 @@ footer b{color:#fff}
 
 <section class="story" id="top" data-len="6">
  <div class="stage">
-  <!--SCENES-->
-  <div class="scene" data-z="1.0,1.16"><img src="https://images.unsplash.com/photo-1792630862983-e7a2b2920352?auto=format&fit=crop&w=2000&q=80" alt="A cracked, faded driveway in front of a garage"></div>
-  <div class="scene" data-z="1.15,1.02" data-x="2,-2"><img src="https://images.unsplash.com/photo-1773118330236-d812832b5b71?auto=format&fit=crop&w=2000&q=80" alt="Hot crack filler going into asphalt cracks"></div>
-  <div class="scene" data-z="1.02,1.16" data-x="-2,1"><img src="https://images.unsplash.com/photo-1693019108307-25453cd99978?auto=format&fit=crop&w=2000&q=80" alt="A patch being rolled smooth"></div>
-  <div class="scene" data-z="1.0,1.22"><img src="https://images.unsplash.com/photo-1766203400762-577964e2b9ca?auto=format&fit=crop&w=2000&q=80" alt="Fresh black sealcoat catching the light"></div>
-  <div class="scene" data-z="1.14,1.0"><img src="https://images.unsplash.com/photo-1760648984277-2c7ea436a10b?auto=format&fit=crop&w=2000&q=80" alt="A home with a deep black, freshly sealed driveway"></div>
-  <!--/SCENES-->
+  <video class="hv" data-hd="hero.mp4" data-sd="hero-720.mp4" poster="hero.jpg" muted playsinline preload="auto" disablepictureinpicture aria-hidden="true"></video>
   <div class="shade"></div>
-  <div class="meter"><div class="lab">Your driveway</div><b id="stg">Before</b></div>
-  <div class="cap" data-i="0"><div class="lab">Godek &amp; Son · Bridgewater, MA</div><h1>Cracked. Faded.<br><span>Gray.</span></h1><p>Sun, salt and New England winters wear every driveway down. Here's how we bring yours back.</p></div>
-  <div class="cap" data-i="1"><h2>We fill<br>every <span>crack.</span></h2><p>Hot crack sealing keeps water from getting under your asphalt and freezing.</p></div>
-  <div class="cap" data-i="2"><h2>Patch it.<br><span>Roll it smooth.</span></h2><p>Potholes and soft spots cut out, filled and leveled before we seal.</p></div>
-  <div class="cap" data-i="3"><h2>Then seal it<br><span>deep black.</span></h2><p>An even coat that protects against sun, rain, oil and salt.</p></div>
+  <div class="meter"><div class="lab">Your driveway</div><b id="stg">Prep</b></div>
+  <div class="cap" data-i="0"><div class="lab">Godek &amp; Son · Bridgewater, MA</div><h1>Your driveway,<br><span>done right.</span></h1><p>Sealcoating, crack filling, patching and snow plowing for Bridgewater and the South Shore.</p></div>
+  <div class="cap" data-i="1"><h2>Every crack<br><span>filled.</span></h2><p>Hot crack sealing keeps water from getting under your asphalt and freezing.</p></div>
+  <div class="cap" data-i="2"><h2>Every patch<br><span>smooth.</span></h2><p>Potholes and soft spots cut out, filled and leveled before we seal.</p></div>
+  <div class="cap" data-i="3"><h2>Then sealed<br><span>deep black.</span></h2><p>An even coat that protects against sun, rain, oil and salt.</p></div>
   <div class="cap" data-i="4"><h2>Looks<br><span>brand new.</span></h2><div class="btns"><a class="btn y" href="#estimate">Estimate my driveway</a><a class="btn o" href="tel:+15088400082">Call (508) 840-0082</a></div></div>
   <div class="cue">Scroll</div>
   <div class="prog"><i></i></div><div class="cnt" style="color:#fff"><b>01</b> / 05</div>
@@ -264,7 +258,7 @@ footer b{color:#fff}
 (function(){
  var hd=document.getElementById('hd'),top=document.getElementById('top');
  addEventListener('scroll',function(){hd.classList.toggle('solid',scrollY>top.offsetTop+top.offsetHeight-80)},{passive:true});
- var S=['Before','Crack filling','Patching','Sealing','After'],stg=document.getElementById('stg'),last=-1;
+ var S=['Prep','Crack filling','Patching','Sealing','Done'],stg=document.getElementById('stg'),last=-1;
  document.addEventListener('story',function(e){var i=Math.max(0,Math.min(4,Math.round(e.detail.pos)));if(i!==last){last=i;stg.textContent=S[i];}});
  /* estimator */
  var sz=document.getElementById('sz');
