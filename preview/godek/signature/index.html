@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Godek &amp; Son Sealcoating · Driveway Sealcoating &amp; Repair · Bridgewater, MA</title>
+<meta name="description" content="Family-owned driveway sealcoating, crack filling, patching and snow plowing in Bridgewater and the South Shore. Call (508) 840-0082 for a free quote.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#121212;--coal:#1b1b1b;--y:#f5b800;--yd:#d99f00;--bg:#f5f3ef;--mut:#5e5a54;--line:#e3dfd8;--pad:clamp(20px,5vw,64px)}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased;line-height:1.55}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;letter-spacing:-.025em;line-height:1.02}
+.wrap{max-width:1200px;margin:0 auto;padding:0 var(--pad)}
+.lab{font:700 12px/1 Archivo,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--yd)}
+.btn{display:inline-flex;align-items:center;gap:10px;font:700 15px Archivo,sans-serif;padding:16px 24px;border-radius:6px;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.y{background:var(--y);color:#111}.btn.y:hover{background:#ffc61a}
+.btn.o{border:2px solid rgba(255,255,255,.7);color:#fff}
+.btn.d{background:var(--ink);color:#fff}
+/* top bar + header */
+.bar{background:var(--y);color:#111;font:600 13px Inter;text-align:center;padding:8px var(--pad)}
+.hd{position:sticky;top:0;z-index:40;background:rgba(18,18,18,.96);backdrop-filter:blur(8px);color:#fff}
+.hd .wrap{display:flex;justify-content:space-between;align-items:center;height:72px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo i{width:38px;height:38px;border-radius:6px;background:var(--y);display:grid;place-items:center;font:900 15px Archivo;color:#111;font-style:normal}
+.logo b{font:800 19px Archivo;letter-spacing:-.02em;display:block;line-height:1.1}
+.logo small{font:600 10.5px Inter;letter-spacing:.14em;text-transform:uppercase;color:#bdb8ae}
+.nav{display:flex;gap:28px;align-items:center;font-size:14px;font-weight:500;color:#ddd}
+.nav a:hover{color:#fff}
+.nav .btn{padding:12px 18px;font-size:14px}
+/* hero */
+.hero{position:relative;min-height:min(88vh,820px);display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,10,10,.82),rgba(10,10,10,.35) 60%,rgba(10,10,10,.1)),linear-gradient(0deg,rgba(10,10,10,.6),rgba(10,10,10,0) 40%)}
+.hero .wrap{position:relative;z-index:1;padding-bottom:clamp(60px,10vh,110px);width:100%}
+.hero h1{font-size:clamp(44px,6.6vw,92px);font-weight:900;max-width:820px}
+.hero h1 span{color:var(--y)}
+.hero p{font-size:19px;color:#e6e2da;max-width:540px;margin-top:20px}
+.hero .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px}
+.chips span{font:600 13px Inter;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);padding:8px 14px;border-radius:999px}
+/* sections */
+.sec{padding:clamp(70px,9vw,120px) 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:44px}
+.head h2{font-size:clamp(36px,4.6vw,60px);font-weight:900;margin-top:12px;max-width:640px}
+.head p{color:var(--mut);max-width:420px}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.card .b{padding:22px;flex:1;display:flex;flex-direction:column}
+.card h3{font-size:22px;font-weight:800}
+.card p{color:var(--mut);font-size:15px;margin-top:8px;flex:1}
+.card .tag{display:inline-block;margin-top:14px;font:700 12px Archivo;letter-spacing:.1em;text-transform:uppercase;color:var(--yd)}
+/* why */
+.why{background:var(--coal);color:#fff}
+.why .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,80px);align-items:center}
+.why img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:10px}
+.why h2{font-size:clamp(36px,4.6vw,58px);font-weight:900;margin-top:12px}
+.why ul{list-style:none;margin-top:28px;display:grid;gap:18px}
+.why li{display:grid;grid-template-columns:40px 1fr;gap:14px}
+.why li b{width:40px;height:40px;border-radius:8px;background:var(--y);color:#111;display:grid;place-items:center;font:900 15px Archivo}
+.why li strong{display:block;font:800 18px Archivo}
+.why li span{color:#bdb8ae;font-size:15px}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.step{background:var(--bg);border-radius:10px;padding:30px}
+.step b{font:900 44px Archivo;color:var(--y);-webkit-text-stroke:1px #c99400}
+.step h3{font-size:22px;margin-top:10px}
+.step p{color:var(--mut);margin-top:8px;font-size:15px}
+/* gallery */
+.gal{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:240px 240px;gap:12px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:10px}
+.gal img:first-child{grid-row:span 2}
+/* area */
+.area{background:var(--bg)}
+.area .grid{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(30px,6vw,80px);align-items:center}
+.towns{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.towns span{background:#fff;border:1px solid var(--line);padding:10px 16px;border-radius:999px;font-weight:600;font-size:14px}
+.map{border-radius:10px;overflow:hidden;border:1px solid var(--line);aspect-ratio:4/3}
+.map iframe{width:100%;height:100%;border:0}
+/* quote */
+.quote .grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(30px,6vw,80px);align-items:start}
+.quote h2{font-size:clamp(38px,5vw,64px);font-weight:900;margin-top:12px}
+.quote p.l{color:var(--mut);margin-top:16px;max-width:420px}
+.contact{margin-top:28px;display:grid;gap:14px}
+.contact a,.contact div{display:flex;gap:14px;align-items:center;font-weight:600}
+.contact i{width:44px;height:44px;border-radius:8px;background:var(--ink);color:var(--y);display:grid;place-items:center;font-style:normal;font-size:18px}
+form{background:#fff;border:1px solid var(--line);border-radius:12px;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:14px;box-shadow:0 20px 50px rgba(0,0,0,.06)}
+label{display:grid;gap:6px;font:600 13px Inter;color:#3c3934}
+label.w{grid-column:1/-1}
+input,select,textarea{font:400 15px Inter;padding:13px 14px;border:1.5px solid var(--line);border-radius:8px;background:#fcfbf9;color:var(--ink);outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--y)}
+form .btn{grid-column:1/-1;justify-content:center;border:0;cursor:pointer}
+.ok{grid-column:1/-1;display:none;background:#eef8ee;color:#1d6b2a;padding:12px 14px;border-radius:8px;font-weight:600}
+.cta{background:var(--y);text-align:center}
+.cta h2{font-size:clamp(36px,5vw,64px);font-weight:900}
+.cta p{margin-top:12px;font-size:18px}
+.cta .btns{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:26px}
+footer{background:var(--ink);color:#bdb8ae;padding:44px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer b{color:#fff}
+.mbar{display:none}
+@media (max-width:960px){.svc{grid-template-columns:1fr 1fr}.why .grid,.area .grid,.quote .grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr;grid-template-rows:200px 200px 200px}.gal img:first-child{grid-column:span 2;grid-row:auto}}
+@media (max-width:760px){.nav a:not(.btn){display:none}.svc{grid-template-columns:1fr}form{grid-template-columns:1fr}.mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;bottom:0;left:0;right:0;z-index:50}.mbar a{padding:16px;text-align:center;font:800 15px Archivo}.mbar a:first-child{background:var(--ink);color:#fff}.mbar a:last-child{background:var(--y);color:#111}body{padding-bottom:52px}.bar{font-size:12px}}
+</style>
+</head>
+<body>
+<div class="bar">Now booking spring sealcoating · Snow plowing available all winter</div>
+<header class="hd"><div class="wrap">
+ <a class="logo" href="#top"><i>G&amp;S</i><span><b>Godek &amp; Son</b><small>Sealcoating</small></span></a>
+ <nav class="nav"><a href="#services">Services</a><a href="#why">Why sealcoat</a><a href="#area">Service area</a><a class="btn y" href="tel:+15088400082">(508) 840-0082</a></nav>
+</div></header>
+
+<section class="hero" id="top">
+ <img src="https://images.unsplash.com/photo-1760648984277-2c7ea436a10b?auto=format&fit=crop&w=2200&q=80" alt="Home with a freshly sealed black asphalt driveway">
+ <div class="wrap">
+  <div class="lab" style="color:var(--y)">Bridgewater · South Shore</div>
+  <h1 style="margin-top:16px">Make your driveway look <span>brand new</span> again.</h1>
+  <p>Family-owned driveway sealcoating, crack filling and repair, plus dependable snow plowing all winter.</p>
+  <div class="btns"><a class="btn y" href="#quote">Get a free quote</a><a class="btn o" href="tel:+15088400082">Call (508) 840-0082</a></div>
+  <div class="chips"><span>Family owned</span><span>Local to Bridgewater</span><span>Driveways &amp; lots</span><span>Snow plowing</span></div>
+ </div>
+</section>
+
+<section class="sec" id="services"><div class="wrap">
+ <div class="head"><div><div class="lab">What we do</div><h2>Driveway care, start to finish.</h2></div><p>From a fresh coat of sealer to fixing cracks and potholes, we keep your asphalt looking sharp and lasting longer.</p></div>
+ <div class="svc">
+  <div class="card"><img src="https://images.unsplash.com/photo-1766203400762-577964e2b9ca?auto=format&fit=crop&w=900&q=75" alt="Fresh sealcoat on asphalt"><div class="b"><h3>Sealcoating</h3><p>A deep black finish that protects your driveway from sun, rain, oil and salt.</p><span class="tag">Most popular</span></div></div>
+  <div class="card"><img src="https://images.unsplash.com/photo-1773118330236-d812832b5b71?auto=format&fit=crop&w=900&q=75" alt="Hot crack filling on asphalt"><div class="b"><h3>Crack filling</h3><p>Hot crack sealing stops water from getting under your asphalt and making cracks worse.</p><span class="tag">Stops damage early</span></div></div>
+  <div class="card"><img src="https://images.unsplash.com/photo-1693019108307-25453cd99978?auto=format&fit=crop&w=900&q=75" alt="Asphalt patch being rolled smooth"><div class="b"><h3>Patching &amp; repair</h3><p>Potholes, sunken spots and broken edges cut out, filled and rolled smooth.</p><span class="tag">Smooth &amp; level</span></div></div>
+  <div class="card"><img src="https://images.unsplash.com/photo-1765237908782-1c5573273b6f?auto=format&fit=crop&w=900&q=75" alt="Plowing snow"><div class="b"><h3>Snow plowing</h3><p>Driveways cleared after every storm so you can get out in the morning.</p><span class="tag">All winter long</span></div></div>
+ </div>
+</div></section>
+
+<section class="sec why" id="why"><div class="wrap grid">
+ <img src="https://images.unsplash.com/photo-1771150927123-35b0cf508f6b?auto=format&fit=crop&w=1200&q=80" alt="Freshly sealed black asphalt">
+ <div>
+  <div class="lab" style="color:var(--y)">Why sealcoat</div>
+  <h2>Protect it now. Avoid repaving later.</h2>
+  <ul>
+   <li><b>1</b><div><strong>Keeps water out</strong><span>Sealer fills the surface so rain and melting snow can't soak in and freeze.</span></div></li>
+   <li><b>2</b><div><strong>Blocks sun, oil and salt</strong><span>UV, gas, oil and road salt break asphalt down. Sealcoat takes the hit instead.</span></div></li>
+   <li><b>3</b><div><strong>Looks brand new</strong><span>A rich, even black finish gives your whole home better curb appeal.</span></div></li>
+   <li><b>4</b><div><strong>Saves you money</strong><span>Regular sealcoating costs far less than tearing out and repaving.</span></div></li>
+  </ul>
+ </div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+ <div class="head"><div><div class="lab">How it works</div><h2>Three simple steps.</h2></div></div>
+ <div class="steps">
+  <div class="step"><b>01</b><h3>Free quote</h3><p>Call, text or send the form. We'll look at your driveway and give you a clear price.</p></div>
+  <div class="step"><b>02</b><h3>Clean &amp; repair</h3><p>We clean the surface, fill cracks and patch any problem spots before sealing.</p></div>
+  <div class="step"><b>03</b><h3>Seal &amp; done</h3><p>A fresh, even coat goes down. Keep cars off for about a day and it's ready to go.</p></div>
+ </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+ <div class="head"><div><div class="lab">Our work</div><h2>Clean lines. Deep black finish.</h2></div></div>
+ <div class="gal">
+  <img src="https://images.unsplash.com/photo-1760648984277-2c7ea436a10b?auto=format&fit=crop&w=1400&q=75" alt="Curved black asphalt driveway in front of a home">
+  <img src="https://images.unsplash.com/photo-1784454936344-e310462059b8?auto=format&fit=crop&w=800&q=75" alt="Rollers finishing fresh asphalt">
+  <img src="https://images.unsplash.com/photo-1611857822111-b803e17cc5c3?auto=format&fit=crop&w=800&q=75" alt="Black asphalt surface">
+  <img src="https://images.unsplash.com/photo-1697981027675-3770d1b8ee6d?auto=format&fit=crop&w=800&q=75" alt="Sealed lot with fresh yellow lines">
+  <img src="https://images.unsplash.com/photo-1771547733567-db0d92768db6?auto=format&fit=crop&w=800&q=75" alt="Snow being cleared">
+ </div>
+</div></section>
+
+<section class="sec area" id="area"><div class="wrap grid">
+ <div>
+  <div class="lab">Service area</div>
+  <h2 style="font-size:clamp(36px,4.6vw,58px);font-weight:900;margin-top:12px">Based in Bridgewater. Serving the South Shore.</h2>
+  <div class="towns"><span>Bridgewater</span><span>East Bridgewater</span><span>West Bridgewater</span><span>Raynham</span><span>Middleborough</span><span>Halifax</span><span>Hanson</span><span>Whitman</span><span>Brockton</span><span>Taunton</span><span>Easton</span><span>Plymouth County</span></div>
+  <p style="color:var(--mut);margin-top:20px">Not sure if we cover your town? Just call or text.</p>
+ </div>
+ <div class="map"><iframe loading="lazy" title="Map of 402 Main St, Bridgewater, MA" src="https://www.google.com/maps?q=402%20Main%20St%2C%20Bridgewater%2C%20MA%2002324&output=embed"></iframe></div>
+</div></section>
+
+<section class="sec quote" id="quote"><div class="wrap grid">
+ <div>
+  <div class="lab">Free quote</div>
+  <h2>Let's take a look at your driveway.</h2>
+  <p class="l">Tell us a little about the job and we'll get back to you with a price, usually the same day.</p>
+  <div class="contact">
+   <a href="tel:+15088400082"><i>☎</i>(508) 840-0082</a>
+   <a href="sms:+15088400082"><i>✉</i>Text us a photo of your driveway</a>
+   <div><i>⌂</i>402 Main St, Bridgewater, MA 02324</div>
+  </div>
+ </div>
+ <form onsubmit="event.preventDefault();this.querySelector('.ok').style.display='block';this.querySelector('button').textContent='Sent ✓'">
+  <label>Name<input required placeholder="Your name"></label>
+  <label>Phone<input required type="tel" placeholder="(508) 555-0100"></label>
+  <label class="w">Address<input required placeholder="Street, town"></label>
+  <label class="w">Service<select><option>Driveway sealcoating</option><option>Crack filling</option><option>Patching &amp; repair</option><option>Snow plowing</option><option>Not sure yet</option></select></label>
+  <label class="w">Anything else?<textarea rows="3" placeholder="Size of driveway, cracks, timing..."></textarea></label>
+  <button class="btn y" type="submit">Get my free quote</button>
+  <div class="ok">Thanks! We'll be in touch shortly.</div>
+ </form>
+</div></section>
+
+<section class="sec cta"><div class="wrap">
+ <h2>Ready for a driveway that looks new?</h2>
+ <p>Call or text Godek &amp; Son for a free quote.</p>
+ <div class="btns"><a class="btn d" href="tel:+15088400082">Call (508) 840-0082</a><a class="btn d" href="#quote" style="background:#fff;color:#111">Request a quote</a></div>
+</div></section>
+
+<footer><div class="wrap">
+ <div><b>Godek &amp; Son Sealcoating</b><br>402 Main St, Bridgewater, MA 02324<br>(508) 840-0082</div>
+ <div>Sealcoating · Crack filling · Patching · Snow plowing</div>
+ <div>© Godek &amp; Son Sealcoating</div>
+</div></footer>
+<div class="mbar"><a href="tel:+15088400082">Call</a><a href="#quote">Free quote</a></div>
+</body>
+</html>
